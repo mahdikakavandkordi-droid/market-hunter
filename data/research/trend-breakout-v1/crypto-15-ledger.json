@@ -1,7 +1,7 @@
 {
   "version": "trend-breakout-v1",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "updatedAt": "2026-11-29T12:23:08.288Z",
+  "updatedAt": "2026-11-29T20:47:29.931Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "trades": [
     {
@@ -3986,9 +3986,9 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.14977356152875082,
       "bestClose": 0.1420699954032898,
-      "holdingBars": 21,
+      "holdingBars": 23,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z"
     },
     {
       "symbol": "AVAX-USD",
@@ -4024,9 +4024,9 @@
       "entryObservationClass": "prospective",
       "currentStop": 6.636999675205776,
       "bestClose": 6.324999809265137,
-      "holdingBars": 21,
+      "holdingBars": 23,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z"
     },
     {
       "symbol": "DOGE-USD",
@@ -4109,15 +4109,15 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.6631643176078796,
       "bestClose": 0.628000020980835,
-      "holdingBars": 21,
+      "holdingBars": 23,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z"
     },
     {
       "symbol": "SHIB-USD",
       "signalT": "2026-11-25T08:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-11-25T12:00:00.000Z",
         "dailyAsOf": "2026-11-24",
@@ -4133,8 +4133,8 @@
       "stop": 0.000003758571503047798,
       "target": null,
       "risk": 1.6857149733238786e-7,
-      "R": null,
-      "exitT": null,
+      "R": -0.4152538192499478,
+      "exitT": "2026-11-29T20:00:00.000Z",
       "decisionId": "SHIB-USD|2026-11-25T08:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-11-25T20:03:31.385Z",
@@ -4147,9 +4147,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.0000036599999637993667,
       "bestClose": 0.0000035099999422527617,
-      "holdingBars": 21,
+      "holdingBars": 23,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z",
+      "exitPriceAssumed": 0.0000036599999637993667,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-11-29T16:00:00.000Z",
+        "exitBarEndT": "2026-11-29T20:00:00.000Z"
+      }
     },
     {
       "symbol": "XLM-USD",
@@ -4185,9 +4194,9 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.12722800033433096,
       "bestClose": 0.12150099873542786,
-      "holdingBars": 21,
+      "holdingBars": 23,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z"
     },
     {
       "symbol": "XRP-USD",
@@ -4223,9 +4232,9 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.9676714369228908,
       "bestClose": 0.9264000058174133,
-      "holdingBars": 21,
+      "holdingBars": 23,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z"
     },
     {
       "symbol": "TRX-USD",
@@ -4261,9 +4270,9 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.3018564262560436,
       "bestClose": 0.29755669832229614,
-      "holdingBars": 15,
+      "holdingBars": 17,
       "entryObservedAt": "2026-11-27T04:26:05.768Z",
-      "lastEvaluatedEndT": "2026-11-29T12:00:00.000Z"
+      "lastEvaluatedEndT": "2026-11-29T20:00:00.000Z"
     }
   ],
   "runLog": [
@@ -6186,6 +6195,12 @@
     {
       "runKey": "trend-breakout-v1|46261931930|1",
       "observedAt": "2026-11-29T12:23:08.288Z",
+      "failures": [],
+      "diagnosticCount": 30
+    },
+    {
+      "runKey": "trend-breakout-v1|46308428565|1",
+      "observedAt": "2026-11-29T20:47:29.931Z",
       "failures": [],
       "diagnosticCount": 30
     }
@@ -8897,6 +8912,15 @@
       "quality": "fresh",
       "markedEquity": 937.5895375742717,
       "totalUnrealizedPnl": 8.950350221069744,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "trend-breakout-v1|46308428565|1",
+      "observedAt": "2026-11-29T20:47:29.931Z",
+      "quality": "fresh",
+      "markedEquity": 932.7461869704624,
+      "totalUnrealizedPnl": 4.106999617260398,
       "missingSymbols": [],
       "staleSymbols": []
     }
