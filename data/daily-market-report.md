@@ -1,24 +1,24 @@
 # Market Hunter — Daily Market Report
 
-**As of:** 2026-11-27 to 2026-11-28 (TSX 2026-11-27 · SP500 2026-11-27 · NASDAQ100 2026-11-27 · GOLD 2026-11-27 · SILVER 2026-11-27 · BTC 2026-11-28 · ETH 2026-11-28)
+**As of:** 2026-11-27 to 2026-11-29 (TSX 2026-11-27 · SP500 2026-11-27 · NASDAQ100 2026-11-27 · GOLD 2026-11-27 · SILVER 2026-11-27 · BTC 2026-11-29 · ETH 2026-11-29)
 
 ## Executive read
 
-- Current cross-market assessment is incomplete; some inputs require an update.
-- Completed-session dates differ by instrument: TSX 2026-11-27 · SP500 2026-11-27 · NASDAQ100 2026-11-27 · GOLD 2026-11-27 · SILVER 2026-11-27 · BTC 2026-11-28 · ETH 2026-11-28.
+- Mixed cross-market environment.
+- Completed-session dates differ by instrument: TSX 2026-11-27 · SP500 2026-11-27 · NASDAQ100 2026-11-27 · GOLD 2026-11-27 · SILVER 2026-11-27 · BTC 2026-11-29 · ETH 2026-11-29.
 - The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets.
 
 ## Key developments
 
-- **Watch:** Bitcoin: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now.
 - **Watch:** Silver: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now.
 - **Move:** Gold: 1D +2.9%, 5D -1.3%, 20D -9.7% — Strong Bear / Recovery Attempt
+- **Move:** Nasdaq-100: 1D +2.6%, 5D +0.8%, 20D -9.1% — Bear / Recovery Attempt
 
 ## Group read
 
 - **Equities: Mixed** — Signals are mixed across the tracked markets.
 - **Metals: Weakening** — Most tracked markets in this group show weakening short-term conditions.
-- **Crypto: Update required** — Current assessment unavailable; one or more completed-session inputs are not verified fresh.
+- **Crypto: Mixed** — Signals are mixed across the tracked markets.
 
 ## Key divergences
 
@@ -27,9 +27,9 @@
 ## What to watch next
 
 - **Gold:** bullish continuation above 4097.2 · trend warning near 3851.79 · structure risk below 3502.9.
-- **Bitcoin:** bullish continuation above 64478.36 · trend warning near 64382.32 · structure risk below 57241.84.
-- **Ethereum:** bullish continuation above 1842.19 · trend warning near 1802.68 · structure risk below 1607.6.
+- **Ethereum:** bullish continuation above 1750.48 · trend warning near 1778.84 · structure risk below 1607.6.
 - **Nasdaq-100:** bullish continuation above 27749.35 · trend warning near 27273.11 · structure risk below 26606.43.
+- **Bitcoin:** bullish continuation above 62104.9 · trend warning near 63619.14 · structure risk below 57241.84.
 - **Silver:** bullish continuation above 53.21 · trend warning near 47.58 · structure risk below 48.55.
 
 ## Market detail
@@ -75,20 +75,20 @@
 - **Watch next:** bullish continuation above 53.21 · trend warning near 47.58 · structure risk below 48.55.
 
 ### Bitcoin
-- **State:** Bear / Weakening
-- **Returns:** 1D -0.9% · 5D -3.1% · 20D -20.5% · 60D -29.1%
-- **Historical read:** 5 sessions: Mixed · 10: Cautious · 20: Cautious
-- **Framing:** Historical analogs cautious
-- **Outlook:** Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.
-- **Watch next:** bullish continuation above 64478.36 · trend warning near 64382.32 · structure risk below 57241.84.
+- **State:** Bear / Recovery Attempt
+- **Returns:** 1D +1.1% · 5D +0.3% · 20D -20.3% · 60D -28.2%
+- **Historical read:** 5 sessions: Mixed · 10: Improving, longer-term caution · 20: Improving, longer-term caution
+- **Framing:** Two-sided / evidence mixed
+- **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
+- **Watch next:** bullish continuation above 62104.9 · trend warning near 63619.14 · structure risk below 57241.84.
 
 ### Ethereum
 - **State:** Bear / Recovery Attempt
-- **Returns:** 1D -0.9% · 5D -3.7% · 20D -22.4% · 60D -38.5%
+- **Returns:** 1D +0.5% · 5D -1.4% · 20D -22.4% · 60D -38.3%
 - **Historical read:** 5 sessions: Mixed · 10: Mixed · 20: Cautious
 - **Framing:** Two-sided / evidence mixed
 - **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
-- **Watch next:** bullish continuation above 1842.19 · trend warning near 1802.68 · structure risk below 1607.6.
+- **Watch next:** bullish continuation above 1750.48 · trend warning near 1778.84 · structure risk below 1607.6.
 
 
 ## Hunter context
