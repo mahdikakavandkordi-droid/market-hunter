@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-11-28T04:49:38.114Z
+Generated: 2026-12-01T11:59:29.413Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -9,17 +9,17 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 
 | Metric | Raw | +0.03R cost | +0.05R cost |
 |---|---:|---:|---:|
-| Closed trades | 16 | 16 | 16 |
-| Win rate | 50.0% | 50.0% | 50.0% |
-| PF | 0.950 | 0.887 | 0.847 |
-| Avg R | -0.023 | -0.053 | -0.073 |
+| Closed trades | 17 | 17 | 17 |
+| Win rate | 47.1% | 47.1% | 47.1% |
+| PF | 0.930 | 0.866 | 0.825 |
+| Avg R | -0.030 | -0.060 | -0.080 |
 
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $983.74; realized return: -1.6%.
-Marked equity: $983.24; marked return: -1.7%; mark quality: fresh.
-Unrealized P/L: $-0.50.
-Realized-event max drawdown: -4.2%; observed marked max drawdown: -3.5%.
+Marked equity: $980.55; marked return: -1.9%; mark quality: fresh.
+Unrealized P/L: $-3.19.
+Realized-event max drawdown: -4.2%; observed marked max drawdown: -3.8%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -28,7 +28,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| WCN.TO | Long | 266.610 | 265.920 | 2026-11-27T21:30:00.000Z | fresh | $-0.50 |
+| WCN.TO | Long | 266.610 | 262.230 | 2026-11-30T21:30:00.000Z | fresh | $-3.19 |
 
 ## Evidence integrity
 
@@ -41,14 +41,14 @@ This run discrepancies: 10; prior records not re-observed: 1; candle/data diagno
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
 | prospective | 2 | 50.0% | -0.130 | 0.753 |
-| reconstructed | 12 | 50.0% | -0.150 | 0.672 |
+| reconstructed | 13 | 46.2% | -0.154 | 0.649 |
 | legacy unprovenanced | 2 | 50.0% | 0.450 | 1.857 |
 
 ## Momentum shadow (observational only)
 
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
-| high | 5 | 40.0% | 0.058 | 1.124 |
+| high | 6 | 33.3% | 0.015 | 1.035 |
 | medium | 5 | 60.0% | -0.028 | 0.933 |
 | low | 6 | 50.0% | -0.219 | 0.584 |
 | unavailable | 0 | n/a | n/a | n/a |
