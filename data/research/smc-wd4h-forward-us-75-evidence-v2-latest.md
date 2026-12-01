@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — us-75 — Corrected Evidence v2
 
-Generated: 2026-11-28T04:59:30.278Z; forward start: 2026-10-01; universe: 75.
+Generated: 2026-12-01T12:17:41.016Z; forward start: 2026-10-01; universe: 75.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $978.30; return -2.2%; realized-event max DD -3.1%.
-Marked equity $984.76; return -1.5%; observed marked max DD -3.0%; quality fresh.
+Marked equity $978.26; return -2.2%; observed marked max DD -3.0%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:54.783Z; first complete marked-equity observation 2026-10-04T14:55:54.783Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,15 +23,15 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| AXP | Short | 315.700 | 312.560 | fresh | $2.35 |
-| TGT | Long | 170.655 | 172.160 | fresh | $1.12 |
-| AVGO | Short | 306.990 | 300.490 | fresh | $1.00 |
-| LOW | Long | 231.395 | 235.660 | fresh | $2.00 |
+| AXP | Short | 315.700 | 315.770 | fresh | $-0.05 |
+| TGT | Long | 170.655 | 170.930 | fresh | $0.20 |
+| AVGO | Short | 306.990 | 324.220 | fresh | $-2.65 |
+| LOW | Long | 231.395 | 236.630 | fresh | $2.45 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 1; prospective 6; reconstructed 37; pending 0.
-This run discrepancies 30; prior not re-observed 1; candle/data diagnostics 150.
+Legacy provenance unknown 1; prospective 6; reconstructed 39; pending 0.
+This run discrepancies 37; prior not re-observed 1; candle/data diagnostics 150.
 
 ### Performance by evidence provenance
 
