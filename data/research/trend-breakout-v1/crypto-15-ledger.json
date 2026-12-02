@@ -1,7 +1,7 @@
 {
   "version": "trend-breakout-v1",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "updatedAt": "2026-12-02T00:11:09.849Z",
+  "updatedAt": "2026-12-02T21:54:07.260Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "trades": [
     {
@@ -4268,15 +4268,15 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.9645857470376151,
       "bestClose": 0.9232000112533569,
-      "holdingBars": 35,
+      "holdingBars": 41,
       "entryObservedAt": "2026-11-26T13:00:15.709Z",
-      "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-02T20:00:00.000Z"
     },
     {
       "symbol": "TRX-USD",
       "signalT": "2026-11-26T12:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-11-26T16:00:00.000Z",
         "dailyAsOf": "2026-11-25",
@@ -4292,8 +4292,8 @@
       "stop": 0.30697534339768545,
       "target": null,
       "risk": 0.003335365227290562,
-      "R": null,
-      "exitT": null,
+      "R": 2.8597650795109586,
+      "exitT": "2026-12-02T12:00:00.000Z",
       "decisionId": "TRX-USD|2026-11-26T12:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-11-26T22:30:18.053Z",
@@ -4306,9 +4306,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.2941016171659742,
       "bestClose": 0.2880987823009491,
-      "holdingBars": 29,
+      "holdingBars": 33,
       "entryObservedAt": "2026-11-27T04:26:05.768Z",
-      "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-02T12:00:00.000Z",
+      "exitPriceAssumed": 0.2941016171659742,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-12-02T08:00:00.000Z",
+        "exitBarEndT": "2026-12-02T12:00:00.000Z"
+      }
     },
     {
       "symbol": "BTC-USD",
@@ -4343,10 +4352,43 @@
       },
       "entryObservationClass": "prospective",
       "currentStop": 62477.77399553572,
-      "bestClose": 60620.3203125,
-      "holdingBars": 3,
+      "bestClose": 59633.1484375,
+      "holdingBars": 9,
       "entryObservedAt": "2026-12-02T00:11:09.849Z",
-      "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-02T20:00:00.000Z"
+    },
+    {
+      "symbol": "LINK-USD",
+      "signalT": "2026-12-01T20:00:00.000Z",
+      "dir": -1,
+      "status": "pending_entry",
+      "signalSnapshot": {
+        "signalCompletedAt": "2026-12-02T00:00:00.000Z",
+        "dailyAsOf": "2026-11-30",
+        "dailyClose": 9.218340873718262,
+        "dailySma": 10.035165944099425,
+        "breakoutHigh": 9.447999954223633,
+        "breakoutLow": 8.958000183105469,
+        "atr14": 0.19957147325788224,
+        "signalClose": 8.902999877929688
+      },
+      "entryT": null,
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "risk": null,
+      "R": null,
+      "exitT": null,
+      "decisionId": "LINK-USD|2026-12-01T20:00:00.000Z|-1",
+      "historicalDiagnostic": false,
+      "decisionAvailableAt": "2026-12-02T21:54:07.260Z",
+      "firstObservedAt": "2026-12-02T21:54:07.260Z",
+      "firstObservedProvenance": {
+        "tracker": "trend-breakout-v1",
+        "runKey": "trend-breakout-v1|46979186436|1",
+        "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+      },
+      "entryObservationClass": "pending"
     }
   ],
   "runLog": [
@@ -6301,6 +6343,12 @@
       "observedAt": "2026-12-02T00:11:09.849Z",
       "failures": [],
       "diagnosticCount": 30
+    },
+    {
+      "runKey": "trend-breakout-v1|46979186436|1",
+      "observedAt": "2026-12-02T21:54:07.260Z",
+      "failures": [],
+      "diagnosticCount": 17
     }
   ],
   "markedEquitySeries": [
@@ -9055,6 +9103,15 @@
       "quality": "fresh",
       "markedEquity": 934.3017821127015,
       "totalUnrealizedPnl": 10.891995950383645,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "trend-breakout-v1|46979186436|1",
+      "observedAt": "2026-12-02T21:54:07.260Z",
+      "quality": "fresh",
+      "markedEquity": 933.9530940327295,
+      "totalUnrealizedPnl": 3.3778908512526984,
       "missingSymbols": [],
       "staleSymbols": []
     }
