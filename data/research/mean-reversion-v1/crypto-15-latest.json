@@ -2,7 +2,7 @@
   "version": "mean-reversion-v1",
   "mode": "forward_shadow",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "generatedAt": "2026-12-01T05:10:33.467Z",
+  "generatedAt": "2026-12-02T00:26:12.201Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "cohort": "crypto-15",
   "universe": 15,
@@ -24,7 +24,7 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "SOL-USD",
+      "symbol": "DOGE-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -32,11 +32,7 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "ADA-USD",
-      "error": "invalid_source_quotes_require_review"
-    },
-    {
-      "symbol": "DOGE-USD",
+      "symbol": "LINK-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -48,11 +44,19 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "LINK-USD",
+      "symbol": "SOL-USD",
+      "error": "invalid_source_quotes_require_review"
+    },
+    {
+      "symbol": "ADA-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
       "symbol": "LTC-USD",
+      "error": "invalid_source_quotes_require_review"
+    },
+    {
+      "symbol": "DOT-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -61,10 +65,6 @@
     },
     {
       "symbol": "SHIB-USD",
-      "error": "invalid_source_quotes_require_review"
-    },
-    {
-      "symbol": "DOT-USD",
       "error": "invalid_source_quotes_require_review"
     }
   ],
@@ -1164,8 +1164,8 @@
     "markedCurrentEquity": 926.2245806797471,
     "markedReturnPct": -0.07377541932025289,
     "markedObservation": {
-      "runKey": "mean-reversion-v1|46580923164|1",
-      "observedAt": "2026-12-01T05:10:33.467Z",
+      "runKey": "mean-reversion-v1|46778749389|1",
+      "observedAt": "2026-12-02T00:26:12.201Z",
       "quality": "fresh",
       "markedEquity": 926.2245806797471,
       "totalUnrealizedPnl": 0,
@@ -3821,6 +3821,15 @@
         "totalUnrealizedPnl": 0,
         "missingSymbols": [],
         "staleSymbols": []
+      },
+      {
+        "runKey": "mean-reversion-v1|46778749389|1",
+        "observedAt": "2026-12-02T00:26:12.201Z",
+        "quality": "fresh",
+        "markedEquity": 926.2245806797471,
+        "totalUnrealizedPnl": 0,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T20:32:03.844Z",
@@ -4811,7 +4820,7 @@
     ]
   },
   "comparison": {
-    "trendLedgerAsOf": "2026-12-01T04:52:31.805Z",
+    "trendLedgerAsOf": "2026-12-02T00:11:09.849Z",
     "trendStale": false,
     "trend": {
       "raw": {
@@ -4848,7 +4857,7 @@
             "sumR": 4.672990915080253,
             "maxDD": -37.95523744624214
           },
-          "open": 2
+          "open": 3
         },
         "reconstructed": {
           "raw": {
@@ -4938,9 +4947,9 @@
           "fractionalShares": true
         },
         "startingCapital": 1000,
-        "cash": 691.2499893240173,
-        "reservedEntryNotional": 232.1597968383005,
-        "openRiskAmount": 2.5501836688802904,
+        "cash": 460.39754278343787,
+        "reservedEntryNotional": 463.01224337887993,
+        "openRiskAmount": 9.623681876315295,
         "realizedCurrentEquity": 923.4097861623178,
         "realizedReturnPct": -0.07659021383768216,
         "realizedMaxDrawdownPct": -0.1558776452522942,
@@ -5392,18 +5401,23 @@
           {
             "t": "2026-12-01T04:00:00.000Z",
             "equity": 923.4097861623178
+          },
+          {
+            "t": "2026-12-01T08:00:00.000Z",
+            "equity": 923.4097861623178
           }
         ],
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|46580923164|1",
-          "observedAt": "2026-12-01T05:10:33.467Z",
+          "runKey": "mean-reversion-v1|46778749389|1",
+          "observedAt": "2026-12-02T00:26:12.201Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
           "missingSymbols": [
-            "TRX-USD"
+            "TRX-USD",
+            "BTC-USD"
           ],
           "staleSymbols": [],
           "invalidMarkSymbols": [],
@@ -5442,9 +5456,9 @@
               "entryObservationClass": "prospective",
               "currentStop": 0.2941016171659742,
               "bestClose": 0.2880987823009491,
-              "holdingBars": 25,
+              "holdingBars": 29,
               "entryObservedAt": "2026-11-27T04:26:05.768Z",
-              "lastEvaluatedEndT": "2026-12-01T04:00:00.000Z",
+              "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
               "accountEquityBefore": 928.639187353202,
               "notional": 232.1597968383005,
               "allocationPct": 0.25,
@@ -5461,23 +5475,78 @@
               "markStatus": "missing",
               "unrealizedPnl": null,
               "markedPositionValue": null
+            },
+            {
+              "symbol": "BTC-USD",
+              "signalT": "2026-11-30T16:00:00.000Z",
+              "dir": -1,
+              "status": "open",
+              "signalSnapshot": {
+                "signalCompletedAt": "2026-11-30T20:00:00.000Z",
+                "dailyAsOf": "2026-11-29",
+                "dailyClose": 59959.484375,
+                "dailySma": 71608.5597265625,
+                "breakoutHigh": 62099.98828125,
+                "breakoutLow": 58229.23046875,
+                "atr14": 928.7268415178571,
+                "signalClose": 58015.9296875
+              },
+              "entryT": "2026-12-01T08:00:00.000Z",
+              "entry": 60620.3203125,
+              "stop": 62477.77399553572,
+              "target": null,
+              "risk": 1857.4536830357142,
+              "R": null,
+              "exitT": null,
+              "decisionId": "BTC-USD|2026-11-30T16:00:00.000Z|-1",
+              "historicalDiagnostic": false,
+              "decisionAvailableAt": "2026-12-01T04:52:31.805Z",
+              "firstObservedAt": "2026-12-01T04:52:31.805Z",
+              "firstObservedProvenance": {
+                "tracker": "trend-breakout-v1",
+                "runKey": "trend-breakout-v1|46578804320|1",
+                "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+              },
+              "entryObservationClass": "prospective",
+              "currentStop": 62477.77399553572,
+              "bestClose": 60620.3203125,
+              "holdingBars": 3,
+              "entryObservedAt": "2026-12-02T00:11:09.849Z",
+              "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
+              "accountEquityBefore": 923.4097861623178,
+              "notional": 230.85244654057945,
+              "allocationPct": 0.25,
+              "quantity": 0.00380816936219615,
+              "stopPct": 0.030640776450214575,
+              "riskAmount": 7.073498207435006,
+              "riskPctEquity": 0.007660194112553644,
+              "pnl": null,
+              "portfolioStatus": "open",
+              "effectiveExitMs": null,
+              "legacyExitTimingAdjusted": false,
+              "markPrice": null,
+              "markT": null,
+              "markStatus": "missing",
+              "unrealizedPnl": null,
+              "markedPositionValue": null
             }
           ]
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|46580923164|1",
-            "observedAt": "2026-12-01T05:10:33.467Z",
+            "runKey": "mean-reversion-v1|46778749389|1",
+            "observedAt": "2026-12-02T00:26:12.201Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
             "missingSymbols": [
-              "TRX-USD"
+              "TRX-USD",
+              "BTC-USD"
             ],
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-01T05:10:33.467Z",
+        "markedSeriesCoverageStartAt": "2026-12-02T00:26:12.201Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
@@ -5490,9 +5559,9 @@
           "markedEquity": "cash + marked open position values",
           "missingOrInvalidMarkMakesTotalMarkedEquityNull": true
         },
-        "enteredCount": 56,
+        "enteredCount": 57,
         "closedCount": 55,
-        "openCount": 1,
+        "openCount": 2,
         "skippedCount": 36,
         "entered": [
           {
@@ -8774,9 +8843,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.2941016171659742,
             "bestClose": 0.2880987823009491,
-            "holdingBars": 25,
+            "holdingBars": 29,
             "entryObservedAt": "2026-11-27T04:26:05.768Z",
-            "lastEvaluatedEndT": "2026-12-01T04:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
             "accountEquityBefore": 928.639187353202,
             "notional": 232.1597968383005,
             "allocationPct": 0.25,
@@ -8784,6 +8853,55 @@
             "stopPct": 0.010984605016072164,
             "riskAmount": 2.5501836688802904,
             "riskPctEquity": 0.002746151254018041,
+            "pnl": null,
+            "portfolioStatus": "open",
+            "effectiveExitMs": null,
+            "legacyExitTimingAdjusted": false
+          },
+          {
+            "symbol": "BTC-USD",
+            "signalT": "2026-11-30T16:00:00.000Z",
+            "dir": -1,
+            "status": "open",
+            "signalSnapshot": {
+              "signalCompletedAt": "2026-11-30T20:00:00.000Z",
+              "dailyAsOf": "2026-11-29",
+              "dailyClose": 59959.484375,
+              "dailySma": 71608.5597265625,
+              "breakoutHigh": 62099.98828125,
+              "breakoutLow": 58229.23046875,
+              "atr14": 928.7268415178571,
+              "signalClose": 58015.9296875
+            },
+            "entryT": "2026-12-01T08:00:00.000Z",
+            "entry": 60620.3203125,
+            "stop": 62477.77399553572,
+            "target": null,
+            "risk": 1857.4536830357142,
+            "R": null,
+            "exitT": null,
+            "decisionId": "BTC-USD|2026-11-30T16:00:00.000Z|-1",
+            "historicalDiagnostic": false,
+            "decisionAvailableAt": "2026-12-01T04:52:31.805Z",
+            "firstObservedAt": "2026-12-01T04:52:31.805Z",
+            "firstObservedProvenance": {
+              "tracker": "trend-breakout-v1",
+              "runKey": "trend-breakout-v1|46578804320|1",
+              "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+            },
+            "entryObservationClass": "prospective",
+            "currentStop": 62477.77399553572,
+            "bestClose": 60620.3203125,
+            "holdingBars": 3,
+            "entryObservedAt": "2026-12-02T00:11:09.849Z",
+            "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
+            "accountEquityBefore": 923.4097861623178,
+            "notional": 230.85244654057945,
+            "allocationPct": 0.25,
+            "quantity": 0.00380816936219615,
+            "stopPct": 0.030640776450214575,
+            "riskAmount": 7.073498207435006,
+            "riskPctEquity": 0.007660194112553644,
             "pnl": null,
             "portfolioStatus": "open",
             "effectiveExitMs": null,
@@ -8825,9 +8943,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.2941016171659742,
             "bestClose": 0.2880987823009491,
-            "holdingBars": 25,
+            "holdingBars": 29,
             "entryObservedAt": "2026-11-27T04:26:05.768Z",
-            "lastEvaluatedEndT": "2026-12-01T04:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
             "accountEquityBefore": 928.639187353202,
             "notional": 232.1597968383005,
             "allocationPct": 0.25,
@@ -8835,6 +8953,60 @@
             "stopPct": 0.010984605016072164,
             "riskAmount": 2.5501836688802904,
             "riskPctEquity": 0.002746151254018041,
+            "pnl": null,
+            "portfolioStatus": "open",
+            "effectiveExitMs": null,
+            "legacyExitTimingAdjusted": false,
+            "markPrice": null,
+            "markT": null,
+            "markStatus": "missing",
+            "unrealizedPnl": null,
+            "markedPositionValue": null
+          },
+          {
+            "symbol": "BTC-USD",
+            "signalT": "2026-11-30T16:00:00.000Z",
+            "dir": -1,
+            "status": "open",
+            "signalSnapshot": {
+              "signalCompletedAt": "2026-11-30T20:00:00.000Z",
+              "dailyAsOf": "2026-11-29",
+              "dailyClose": 59959.484375,
+              "dailySma": 71608.5597265625,
+              "breakoutHigh": 62099.98828125,
+              "breakoutLow": 58229.23046875,
+              "atr14": 928.7268415178571,
+              "signalClose": 58015.9296875
+            },
+            "entryT": "2026-12-01T08:00:00.000Z",
+            "entry": 60620.3203125,
+            "stop": 62477.77399553572,
+            "target": null,
+            "risk": 1857.4536830357142,
+            "R": null,
+            "exitT": null,
+            "decisionId": "BTC-USD|2026-11-30T16:00:00.000Z|-1",
+            "historicalDiagnostic": false,
+            "decisionAvailableAt": "2026-12-01T04:52:31.805Z",
+            "firstObservedAt": "2026-12-01T04:52:31.805Z",
+            "firstObservedProvenance": {
+              "tracker": "trend-breakout-v1",
+              "runKey": "trend-breakout-v1|46578804320|1",
+              "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+            },
+            "entryObservationClass": "prospective",
+            "currentStop": 62477.77399553572,
+            "bestClose": 60620.3203125,
+            "holdingBars": 3,
+            "entryObservedAt": "2026-12-02T00:11:09.849Z",
+            "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
+            "accountEquityBefore": 923.4097861623178,
+            "notional": 230.85244654057945,
+            "allocationPct": 0.25,
+            "quantity": 0.00380816936219615,
+            "stopPct": 0.030640776450214575,
+            "riskAmount": 7.073498207435006,
+            "riskPctEquity": 0.007660194112553644,
             "pnl": null,
             "portfolioStatus": "open",
             "effectiveExitMs": null,
@@ -10561,34 +10733,34 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.9645857470376151,
             "bestClose": 0.9232000112533569,
-            "holdingBars": 31,
+            "holdingBars": 35,
             "entryObservedAt": "2026-11-26T13:00:15.709Z",
-            "lastEvaluatedEndT": "2026-12-01T04:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-01T20:00:00.000Z",
             "reason": "max_positions"
           }
         ]
       }
     },
     "commonStart": "2026-10-04T20:24:23.948534+00:00",
-    "smcLedgerAsOf": "2026-11-30T08:06:58.176Z",
-    "smcStale": true,
+    "smcLedgerAsOf": "2026-12-01T15:58:40.456Z",
+    "smcStale": false,
     "description": "New entries in the common forward window only; existing SMC and Trend positions before launch are excluded. Baseline source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules and holding horizons. Comparisons include newly entered positions only, even if the baseline signal predates launch; they are parallel observational evidence, not matched-price replay.",
     "smc": {
       "raw": {
-        "n": 40,
-        "wr": 0.35,
-        "pf": 0.6788181290682946,
-        "avgR": -0.10554277579866637,
-        "sumR": -4.221711031946655,
-        "maxDD": -5.475742872043624
+        "n": 43,
+        "wr": 0.32558139534883723,
+        "pf": 0.5698623368289414,
+        "avgR": -0.15662459943518653,
+        "sumR": -6.734857775713021,
+        "maxDD": -7.174232741744887
       },
       "afterCost": {
-        "n": 40,
-        "wr": 0.325,
-        "pf": 0.5702534295171634,
-        "avgR": -0.15554277579866638,
-        "sumR": -6.221711031946655,
-        "maxDD": -6.465269873214263
+        "n": 43,
+        "wr": 0.3023255813953488,
+        "pf": 0.4816536680542966,
+        "avgR": -0.20662459943518655,
+        "sumR": -8.884857775713021,
+        "maxDD": -8.884857775713021
       },
       "provenance": {
         "prospective": {
@@ -10612,22 +10784,22 @@
         },
         "reconstructed": {
           "raw": {
-            "n": 40,
-            "wr": 0.35,
-            "pf": 0.6788181290682946,
-            "avgR": -0.10554277579866637,
-            "sumR": -4.221711031946655,
-            "maxDD": -5.475742872043624
+            "n": 43,
+            "wr": 0.32558139534883723,
+            "pf": 0.5698623368289414,
+            "avgR": -0.15662459943518653,
+            "sumR": -6.734857775713021,
+            "maxDD": -7.174232741744887
           },
           "afterCost": {
-            "n": 40,
-            "wr": 0.325,
-            "pf": 0.5702534295171634,
-            "avgR": -0.15554277579866638,
-            "sumR": -6.221711031946655,
-            "maxDD": -6.465269873214263
+            "n": 43,
+            "wr": 0.3023255813953488,
+            "pf": 0.4816536680542966,
+            "avgR": -0.20662459943518655,
+            "sumR": -8.884857775713021,
+            "maxDD": -8.884857775713021
           },
-          "open": 3
+          "open": 2
         },
         "historical_simulated": {
           "raw": {
@@ -10698,12 +10870,12 @@
           "fractionalShares": true
         },
         "startingCapital": 1000,
-        "cash": 453.6812059428452,
-        "reservedEntryNotional": 535.8626263460831,
-        "openRiskAmount": 29.68631496866785,
-        "realizedCurrentEquity": 989.5438322889283,
-        "realizedReturnPct": -0.010456167711071607,
-        "realizedMaxDrawdownPct": -0.04426136150975779,
+        "cash": 800.323557868444,
+        "reservedEntryNotional": 162.86727007274072,
+        "openRiskAmount": 9.895438322889284,
+        "realizedCurrentEquity": 963.1908279411848,
+        "realizedReturnPct": -0.036809172058815176,
+        "realizedMaxDrawdownPct": -0.045112928880253755,
         "realizedEquityCurve": [
           {
             "t": "start",
@@ -10952,242 +11124,38 @@
           {
             "t": "2026-11-29T08:00:00.000Z",
             "equity": 989.5438322889283
+          },
+          {
+            "t": "2026-11-30T20:00:00.000Z",
+            "equity": 989.5438322889283
+          },
+          {
+            "t": "2026-12-01T00:00:00.000Z",
+            "equity": 979.1536220498946
+          },
+          {
+            "t": "2026-12-01T08:00:00.000Z",
+            "equity": 973.5810381802185
+          },
+          {
+            "t": "2026-12-01T08:00:00.000Z",
+            "equity": 963.1908279411848
           }
         ],
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|46580923164|1",
-          "observedAt": "2026-12-01T05:10:33.467Z",
+          "runKey": "mean-reversion-v1|46778749389|1",
+          "observedAt": "2026-12-02T00:26:12.201Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
           "missingSymbols": [
-            "AVAX-USD",
-            "SHIB-USD",
             "XRP-USD"
           ],
           "staleSymbols": [],
           "invalidMarkSymbols": [],
           "positions": [
-            {
-              "symbol": "AVAX-USD",
-              "signalT": "2026-11-28T12:00:00.000Z",
-              "entryT": "2026-11-28T16:00:00.000Z",
-              "dir": -1,
-              "entry": 6.454999923706055,
-              "stop": 6.825264491353717,
-              "target": 5.714470788410731,
-              "risk": 0.3702645676476619,
-              "status": "open",
-              "R": null,
-              "exitT": null,
-              "mode": "crypto",
-              "momentumShadow": {
-                "available": true,
-                "score": 85.1,
-                "bucket": "high",
-                "asOfDate": "2026-11-27",
-                "direction": "short",
-                "ret20": -0.19667032297549303,
-                "ret60": -0.37653018580547903,
-                "rsi14": 23.700812517725154,
-                "ma20": 7.285448336601258,
-                "ma50": 8.471672964096069,
-                "ma20Slope5": -0.057026610033018454,
-                "volumeRatio20": 0.8860905672346937,
-                "benchmarkSymbol": "BTC-USD",
-                "benchmarkRet20": -0.20965960132801276,
-                "benchmarkRet60": -0.28305987631000307,
-                "rs20": 0.012989278352519729,
-                "rs60": -0.09347030949547597,
-                "components": {
-                  "return20": {
-                    "score": 100,
-                    "weight": 20
-                  },
-                  "return60": {
-                    "score": 100,
-                    "weight": 20
-                  },
-                  "rsi14": {
-                    "score": 100,
-                    "weight": 15
-                  },
-                  "price_vs_ma20": {
-                    "score": 100,
-                    "weight": 7
-                  },
-                  "ma20_vs_ma50": {
-                    "score": 100,
-                    "weight": 7
-                  },
-                  "ma20_slope5": {
-                    "score": 100,
-                    "weight": 6
-                  },
-                  "volume_ratio20": {
-                    "score": 10.9,
-                    "weight": 10
-                  },
-                  "relative_strength20": {
-                    "score": 41.9,
-                    "weight": 8
-                  },
-                  "relative_strength60": {
-                    "score": 81.2,
-                    "weight": 7
-                  }
-                }
-              },
-              "signalSnapshot": {
-                "opposingSwing": 6.813000202178955,
-                "atr14": 0.12264289174761091,
-                "signalCompletedAt": "2026-11-28T16:00:00.000Z",
-                "candleConvention": "four complete UTC hourly sources"
-              },
-              "decisionId": "AVAX-USD|2026-11-28T12:00:00.000Z|-1",
-              "firstObservedAt": "2026-11-29T07:16:59.237Z",
-              "firstObservedProvenance": {
-                "tracker": "smc-forward-alternatives",
-                "cohort": "crypto-15",
-                "marketDataSource": "Yahoo Finance chart API",
-                "github": {
-                  "runId": "46237234920",
-                  "runAttempt": "1",
-                  "sha": "7c2b45d80e66b7a068b8a0180c60f9afeadd43b8",
-                  "workflow": "SMC Crypto and Metals Forward",
-                  "ref": "refs/heads/main"
-                }
-              },
-              "entryObservationClass": "reconstructed",
-              "lifecycleRefreshSource": "recorded_immutable_fields",
-              "accountEquityBefore": 989.5438322889283,
-              "notional": 172.5119257969907,
-              "allocationPct": 0.1743347997005356,
-              "quantity": 26.725318022613582,
-              "stopPct": 0.057360894194260395,
-              "riskAmount": 9.895438322889284,
-              "riskPctEquity": 0.01,
-              "pnl": null,
-              "portfolioStatus": "open",
-              "effectiveExitMs": null,
-              "legacyExitTimingAdjusted": false,
-              "markPrice": null,
-              "markT": null,
-              "markStatus": "missing",
-              "unrealizedPnl": null,
-              "markedPositionValue": null
-            },
-            {
-              "symbol": "SHIB-USD",
-              "signalT": "2026-11-28T16:00:00.000Z",
-              "entryT": "2026-11-28T20:00:00.000Z",
-              "dir": -1,
-              "entry": 0.0000035600000956037547,
-              "stop": 0.0000037357141747764086,
-              "target": 0.000003208571937258447,
-              "risk": 1.757140791726539e-7,
-              "status": "open",
-              "R": null,
-              "exitT": null,
-              "mode": "crypto",
-              "momentumShadow": {
-                "available": true,
-                "score": 63.4,
-                "bucket": "medium",
-                "asOfDate": "2026-11-27",
-                "direction": "short",
-                "ret20": 0,
-                "ret60": -0.33333335859707414,
-                "rsi14": 50,
-                "ma20": 0.000003999999989900971,
-                "ma50": 0.000004579999922498246,
-                "ma20Slope5": -0.04761904246318194,
-                "volumeRatio20": 0.8975033315065342,
-                "benchmarkSymbol": "BTC-USD",
-                "benchmarkRet20": -0.20965960132801276,
-                "benchmarkRet60": -0.28305987631000307,
-                "rs20": 0.20965960132801276,
-                "rs60": -0.05027348228707107,
-                "components": {
-                  "return20": {
-                    "score": 50,
-                    "weight": 20
-                  },
-                  "return60": {
-                    "score": 100,
-                    "weight": 20
-                  },
-                  "rsi14": {
-                    "score": 50,
-                    "weight": 15
-                  },
-                  "price_vs_ma20": {
-                    "score": 100,
-                    "weight": 7
-                  },
-                  "ma20_vs_ma50": {
-                    "score": 100,
-                    "weight": 7
-                  },
-                  "ma20_slope5": {
-                    "score": 100,
-                    "weight": 6
-                  },
-                  "volume_ratio20": {
-                    "score": 11.8,
-                    "weight": 10
-                  },
-                  "relative_strength20": {
-                    "score": 0,
-                    "weight": 8
-                  },
-                  "relative_strength60": {
-                    "score": 66.8,
-                    "weight": 7
-                  }
-                }
-              },
-              "signalSnapshot": {
-                "opposingSwing": 0.0000037299998894013697,
-                "atr14": 5.7142853750389936e-8,
-                "signalCompletedAt": "2026-11-28T20:00:00.000Z",
-                "candleConvention": "four complete UTC hourly sources"
-              },
-              "decisionId": "SHIB-USD|2026-11-28T16:00:00.000Z|-1",
-              "firstObservedAt": "2026-11-29T07:16:59.237Z",
-              "firstObservedProvenance": {
-                "tracker": "smc-forward-alternatives",
-                "cohort": "crypto-15",
-                "marketDataSource": "Yahoo Finance chart API",
-                "github": {
-                  "runId": "46237234920",
-                  "runAttempt": "1",
-                  "sha": "7c2b45d80e66b7a068b8a0180c60f9afeadd43b8",
-                  "workflow": "SMC Crypto and Metals Forward",
-                  "ref": "refs/heads/main"
-                }
-              },
-              "entryObservationClass": "reconstructed",
-              "lifecycleRefreshSource": "recorded_immutable_fields",
-              "accountEquityBefore": 989.5438322889283,
-              "notional": 200.48343047635166,
-              "allocationPct": 0.20260186960350254,
-              "quantity": 56315568.84617186,
-              "stopPct": 0.04935788608254345,
-              "riskAmount": 9.895438322889284,
-              "riskPctEquity": 0.01,
-              "pnl": null,
-              "portfolioStatus": "open",
-              "effectiveExitMs": null,
-              "legacyExitTimingAdjusted": false,
-              "markPrice": null,
-              "markT": null,
-              "markStatus": "missing",
-              "unrealizedPnl": null,
-              "markedPositionValue": null
-            },
             {
               "symbol": "XRP-USD",
               "signalT": "2026-11-29T04:00:00.000Z",
@@ -11279,6 +11247,7 @@
                 }
               },
               "entryObservationClass": "reconstructed",
+              "lifecycleRefreshSource": "recorded_immutable_fields",
               "accountEquityBefore": 989.5438322889283,
               "notional": 162.86727007274072,
               "allocationPct": 0.16458823223222974,
@@ -11300,20 +11269,18 @@
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|46580923164|1",
-            "observedAt": "2026-12-01T05:10:33.467Z",
+            "runKey": "mean-reversion-v1|46778749389|1",
+            "observedAt": "2026-12-02T00:26:12.201Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
             "missingSymbols": [
-              "AVAX-USD",
-              "SHIB-USD",
               "XRP-USD"
             ],
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-01T05:10:33.467Z",
+        "markedSeriesCoverageStartAt": "2026-12-02T00:26:12.201Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
@@ -11326,10 +11293,10 @@
           "markedEquity": "cash + marked open position values",
           "missingOrInvalidMarkMakesTotalMarkedEquityNull": true
         },
-        "enteredCount": 32,
-        "closedCount": 29,
-        "openCount": 3,
-        "skippedCount": 11,
+        "enteredCount": 33,
+        "closedCount": 32,
+        "openCount": 1,
+        "skippedCount": 12,
         "entered": [
           {
             "symbol": "LINK-USD",
@@ -14740,9 +14707,9 @@
             "stop": 6.825264491353717,
             "target": 5.714470788410731,
             "risk": 0.3702645676476619,
-            "status": "open",
-            "R": null,
-            "exitT": null,
+            "status": "closed",
+            "R": -0.5131467437663658,
+            "exitT": "2026-12-01T08:00:00.000Z",
             "mode": "crypto",
             "momentumShadow": {
               "available": true,
@@ -14823,6 +14790,18 @@
             },
             "entryObservationClass": "reconstructed",
             "lifecycleRefreshSource": "recorded_immutable_fields",
+            "exitReason": "max_hold_close",
+            "exitPriceAssumed": 6.644999980926514,
+            "exitTimeConvention": "bar_end",
+            "executionAudit": {
+              "stopTargetCollision": false,
+              "collisionPolicy": null,
+              "gapThroughStop": false,
+              "gapThroughTarget": false,
+              "gapFillAssumption": null,
+              "exitBarStartT": "2026-12-01T04:00:00.000Z",
+              "exitBarEndT": "2026-12-01T08:00:00.000Z"
+            },
             "accountEquityBefore": 989.5438322889283,
             "notional": 172.5119257969907,
             "allocationPct": 0.1743347997005356,
@@ -14830,10 +14809,11 @@
             "stopPct": 0.057360894194260395,
             "riskAmount": 9.895438322889284,
             "riskPctEquity": 0.01,
-            "pnl": null,
-            "portfolioStatus": "open",
-            "effectiveExitMs": null,
-            "legacyExitTimingAdjusted": false
+            "pnl": -5.572583869676008,
+            "portfolioStatus": "closed",
+            "effectiveExitMs": 1796112000000,
+            "legacyExitTimingAdjusted": false,
+            "accountEquityAfter": 973.5810381802185
           },
           {
             "symbol": "SHIB-USD",
@@ -14844,9 +14824,9 @@
             "stop": 0.0000037357141747764086,
             "target": 0.000003208571937258447,
             "risk": 1.757140791726539e-7,
-            "status": "open",
-            "R": null,
-            "exitT": null,
+            "status": "closed",
+            "R": -1,
+            "exitT": "2026-12-01T00:00:00.000Z",
             "mode": "crypto",
             "momentumShadow": {
               "available": true,
@@ -14927,6 +14907,19 @@
             },
             "entryObservationClass": "reconstructed",
             "lifecycleRefreshSource": "recorded_immutable_fields",
+            "exitReason": "stop",
+            "exitPriceAssumed": 0.0000037357141747764086,
+            "exitTimeConvention": "bar_end",
+            "executionAudit": {
+              "stopTargetCollision": false,
+              "collisionPolicy": null,
+              "gapThroughStop": false,
+              "gapThroughTarget": false,
+              "gapFillAssumption": null,
+              "gapOpenPrecedence": false,
+              "exitBarStartT": "2026-11-30T20:00:00.000Z",
+              "exitBarEndT": "2026-12-01T00:00:00.000Z"
+            },
             "accountEquityBefore": 989.5438322889283,
             "notional": 200.48343047635166,
             "allocationPct": 0.20260186960350254,
@@ -14934,10 +14927,11 @@
             "stopPct": 0.04935788608254345,
             "riskAmount": 9.895438322889284,
             "riskPctEquity": 0.01,
-            "pnl": null,
-            "portfolioStatus": "open",
-            "effectiveExitMs": null,
-            "legacyExitTimingAdjusted": false
+            "pnl": -10.390210239033749,
+            "portfolioStatus": "closed",
+            "effectiveExitMs": 1796083200000,
+            "legacyExitTimingAdjusted": false,
+            "accountEquityAfter": 979.1536220498946
           },
           {
             "symbol": "XRP-USD",
@@ -15030,6 +15024,7 @@
               }
             },
             "entryObservationClass": "reconstructed",
+            "lifecycleRefreshSource": "recorded_immutable_fields",
             "accountEquityBefore": 989.5438322889283,
             "notional": 162.86727007274072,
             "allocationPct": 0.16458823223222974,
@@ -15041,227 +15036,126 @@
             "portfolioStatus": "open",
             "effectiveExitMs": null,
             "legacyExitTimingAdjusted": false
+          },
+          {
+            "symbol": "BTC-USD",
+            "signalT": "2026-11-30T16:00:00.000Z",
+            "entryT": "2026-11-30T20:00:00.000Z",
+            "dir": -1,
+            "entry": 58015.66015625,
+            "stop": 60638.639285714286,
+            "target": 52769.70189732143,
+            "risk": 2622.9791294642855,
+            "status": "closed",
+            "R": -1,
+            "exitT": "2026-12-01T08:00:00.000Z",
+            "exitReason": "stop",
+            "exitPriceAssumed": 60638.639285714286,
+            "exitTimeConvention": "bar_end",
+            "executionAudit": {
+              "stopTargetCollision": false,
+              "collisionPolicy": null,
+              "gapThroughStop": false,
+              "gapThroughTarget": false,
+              "gapFillAssumption": null,
+              "gapOpenPrecedence": false,
+              "exitBarStartT": "2026-12-01T04:00:00.000Z",
+              "exitBarEndT": "2026-12-01T08:00:00.000Z"
+            },
+            "mode": "crypto",
+            "momentumShadow": {
+              "available": true,
+              "score": 82.5,
+              "bucket": "high",
+              "asOfDate": "2026-11-29",
+              "direction": "short",
+              "ret20": -0.20291179483376698,
+              "ret60": -0.2823851533624506,
+              "rsi14": 29.465049402079075,
+              "ma20": 63619.13671875,
+              "ma50": 73318.7946875,
+              "ma20Slope5": -0.057219800674262355,
+              "volumeRatio20": 0.6493919159116225,
+              "benchmarkSymbol": "BTC-USD",
+              "benchmarkRet20": -0.20291179483376698,
+              "benchmarkRet60": -0.2823851533624506,
+              "rs20": 0,
+              "rs60": 0,
+              "components": {
+                "return20": {
+                  "score": 100,
+                  "weight": 20
+                },
+                "return60": {
+                  "score": 100,
+                  "weight": 20
+                },
+                "rsi14": {
+                  "score": 100,
+                  "weight": 15
+                },
+                "price_vs_ma20": {
+                  "score": 100,
+                  "weight": 7
+                },
+                "ma20_vs_ma50": {
+                  "score": 100,
+                  "weight": 7
+                },
+                "ma20_slope5": {
+                  "score": 100,
+                  "weight": 6
+                },
+                "volume_ratio20": {
+                  "score": 0,
+                  "weight": 10
+                },
+                "relative_strength20": {
+                  "score": 50,
+                  "weight": 8
+                },
+                "relative_strength60": {
+                  "score": 50,
+                  "weight": 7
+                }
+              }
+            },
+            "signalSnapshot": {
+              "opposingSwing": 60545.890625,
+              "atr14": 927.4866071428571,
+              "signalCompletedAt": "2026-11-30T20:00:00.000Z",
+              "candleConvention": "four complete UTC hourly sources"
+            },
+            "decisionId": "BTC-USD|2026-11-30T16:00:00.000Z|-1",
+            "firstObservedAt": "2026-12-01T15:58:40.456Z",
+            "firstObservedProvenance": {
+              "tracker": "smc-forward-alternatives",
+              "cohort": "crypto-15",
+              "marketDataSource": "Yahoo Finance chart API",
+              "github": {
+                "runId": "46685493556",
+                "runAttempt": "1",
+                "sha": "d8c5b3848c81d5d963fe7cfa1b61d2688b24d1e7",
+                "workflow": "SMC Crypto and Metals Forward",
+                "ref": "refs/heads/main"
+              }
+            },
+            "entryObservationClass": "reconstructed",
+            "accountEquityBefore": 989.5438322889283,
+            "notional": 218.86959769867812,
+            "allocationPct": 0.22118231710100972,
+            "quantity": 0.0037725951425737485,
+            "stopPct": 0.04521157084828437,
+            "riskAmount": 9.895438322889284,
+            "riskPctEquity": 0.01,
+            "pnl": -10.390210239033749,
+            "portfolioStatus": "closed",
+            "effectiveExitMs": 1796112000000,
+            "legacyExitTimingAdjusted": false,
+            "accountEquityAfter": 963.1908279411848
           }
         ],
         "open": [
-          {
-            "symbol": "AVAX-USD",
-            "signalT": "2026-11-28T12:00:00.000Z",
-            "entryT": "2026-11-28T16:00:00.000Z",
-            "dir": -1,
-            "entry": 6.454999923706055,
-            "stop": 6.825264491353717,
-            "target": 5.714470788410731,
-            "risk": 0.3702645676476619,
-            "status": "open",
-            "R": null,
-            "exitT": null,
-            "mode": "crypto",
-            "momentumShadow": {
-              "available": true,
-              "score": 85.1,
-              "bucket": "high",
-              "asOfDate": "2026-11-27",
-              "direction": "short",
-              "ret20": -0.19667032297549303,
-              "ret60": -0.37653018580547903,
-              "rsi14": 23.700812517725154,
-              "ma20": 7.285448336601258,
-              "ma50": 8.471672964096069,
-              "ma20Slope5": -0.057026610033018454,
-              "volumeRatio20": 0.8860905672346937,
-              "benchmarkSymbol": "BTC-USD",
-              "benchmarkRet20": -0.20965960132801276,
-              "benchmarkRet60": -0.28305987631000307,
-              "rs20": 0.012989278352519729,
-              "rs60": -0.09347030949547597,
-              "components": {
-                "return20": {
-                  "score": 100,
-                  "weight": 20
-                },
-                "return60": {
-                  "score": 100,
-                  "weight": 20
-                },
-                "rsi14": {
-                  "score": 100,
-                  "weight": 15
-                },
-                "price_vs_ma20": {
-                  "score": 100,
-                  "weight": 7
-                },
-                "ma20_vs_ma50": {
-                  "score": 100,
-                  "weight": 7
-                },
-                "ma20_slope5": {
-                  "score": 100,
-                  "weight": 6
-                },
-                "volume_ratio20": {
-                  "score": 10.9,
-                  "weight": 10
-                },
-                "relative_strength20": {
-                  "score": 41.9,
-                  "weight": 8
-                },
-                "relative_strength60": {
-                  "score": 81.2,
-                  "weight": 7
-                }
-              }
-            },
-            "signalSnapshot": {
-              "opposingSwing": 6.813000202178955,
-              "atr14": 0.12264289174761091,
-              "signalCompletedAt": "2026-11-28T16:00:00.000Z",
-              "candleConvention": "four complete UTC hourly sources"
-            },
-            "decisionId": "AVAX-USD|2026-11-28T12:00:00.000Z|-1",
-            "firstObservedAt": "2026-11-29T07:16:59.237Z",
-            "firstObservedProvenance": {
-              "tracker": "smc-forward-alternatives",
-              "cohort": "crypto-15",
-              "marketDataSource": "Yahoo Finance chart API",
-              "github": {
-                "runId": "46237234920",
-                "runAttempt": "1",
-                "sha": "7c2b45d80e66b7a068b8a0180c60f9afeadd43b8",
-                "workflow": "SMC Crypto and Metals Forward",
-                "ref": "refs/heads/main"
-              }
-            },
-            "entryObservationClass": "reconstructed",
-            "lifecycleRefreshSource": "recorded_immutable_fields",
-            "accountEquityBefore": 989.5438322889283,
-            "notional": 172.5119257969907,
-            "allocationPct": 0.1743347997005356,
-            "quantity": 26.725318022613582,
-            "stopPct": 0.057360894194260395,
-            "riskAmount": 9.895438322889284,
-            "riskPctEquity": 0.01,
-            "pnl": null,
-            "portfolioStatus": "open",
-            "effectiveExitMs": null,
-            "legacyExitTimingAdjusted": false,
-            "markPrice": null,
-            "markT": null,
-            "markStatus": "missing",
-            "unrealizedPnl": null,
-            "markedPositionValue": null
-          },
-          {
-            "symbol": "SHIB-USD",
-            "signalT": "2026-11-28T16:00:00.000Z",
-            "entryT": "2026-11-28T20:00:00.000Z",
-            "dir": -1,
-            "entry": 0.0000035600000956037547,
-            "stop": 0.0000037357141747764086,
-            "target": 0.000003208571937258447,
-            "risk": 1.757140791726539e-7,
-            "status": "open",
-            "R": null,
-            "exitT": null,
-            "mode": "crypto",
-            "momentumShadow": {
-              "available": true,
-              "score": 63.4,
-              "bucket": "medium",
-              "asOfDate": "2026-11-27",
-              "direction": "short",
-              "ret20": 0,
-              "ret60": -0.33333335859707414,
-              "rsi14": 50,
-              "ma20": 0.000003999999989900971,
-              "ma50": 0.000004579999922498246,
-              "ma20Slope5": -0.04761904246318194,
-              "volumeRatio20": 0.8975033315065342,
-              "benchmarkSymbol": "BTC-USD",
-              "benchmarkRet20": -0.20965960132801276,
-              "benchmarkRet60": -0.28305987631000307,
-              "rs20": 0.20965960132801276,
-              "rs60": -0.05027348228707107,
-              "components": {
-                "return20": {
-                  "score": 50,
-                  "weight": 20
-                },
-                "return60": {
-                  "score": 100,
-                  "weight": 20
-                },
-                "rsi14": {
-                  "score": 50,
-                  "weight": 15
-                },
-                "price_vs_ma20": {
-                  "score": 100,
-                  "weight": 7
-                },
-                "ma20_vs_ma50": {
-                  "score": 100,
-                  "weight": 7
-                },
-                "ma20_slope5": {
-                  "score": 100,
-                  "weight": 6
-                },
-                "volume_ratio20": {
-                  "score": 11.8,
-                  "weight": 10
-                },
-                "relative_strength20": {
-                  "score": 0,
-                  "weight": 8
-                },
-                "relative_strength60": {
-                  "score": 66.8,
-                  "weight": 7
-                }
-              }
-            },
-            "signalSnapshot": {
-              "opposingSwing": 0.0000037299998894013697,
-              "atr14": 5.7142853750389936e-8,
-              "signalCompletedAt": "2026-11-28T20:00:00.000Z",
-              "candleConvention": "four complete UTC hourly sources"
-            },
-            "decisionId": "SHIB-USD|2026-11-28T16:00:00.000Z|-1",
-            "firstObservedAt": "2026-11-29T07:16:59.237Z",
-            "firstObservedProvenance": {
-              "tracker": "smc-forward-alternatives",
-              "cohort": "crypto-15",
-              "marketDataSource": "Yahoo Finance chart API",
-              "github": {
-                "runId": "46237234920",
-                "runAttempt": "1",
-                "sha": "7c2b45d80e66b7a068b8a0180c60f9afeadd43b8",
-                "workflow": "SMC Crypto and Metals Forward",
-                "ref": "refs/heads/main"
-              }
-            },
-            "entryObservationClass": "reconstructed",
-            "lifecycleRefreshSource": "recorded_immutable_fields",
-            "accountEquityBefore": 989.5438322889283,
-            "notional": 200.48343047635166,
-            "allocationPct": 0.20260186960350254,
-            "quantity": 56315568.84617186,
-            "stopPct": 0.04935788608254345,
-            "riskAmount": 9.895438322889284,
-            "riskPctEquity": 0.01,
-            "pnl": null,
-            "portfolioStatus": "open",
-            "effectiveExitMs": null,
-            "legacyExitTimingAdjusted": false,
-            "markPrice": null,
-            "markT": null,
-            "markStatus": "missing",
-            "unrealizedPnl": null,
-            "markedPositionValue": null
-          },
           {
             "symbol": "XRP-USD",
             "signalT": "2026-11-29T04:00:00.000Z",
@@ -15353,6 +15247,7 @@
               }
             },
             "entryObservationClass": "reconstructed",
+            "lifecycleRefreshSource": "recorded_immutable_fields",
             "accountEquityBefore": 989.5438322889283,
             "notional": 162.86727007274072,
             "allocationPct": 0.16458823223222974,
@@ -16537,6 +16432,99 @@
               "exitBarStartT": "2026-11-28T04:00:00.000Z",
               "exitBarEndT": "2026-11-28T08:00:00.000Z"
             },
+            "reason": "max_positions"
+          },
+          {
+            "symbol": "LTC-USD",
+            "signalT": "2026-11-30T16:00:00.000Z",
+            "entryT": "2026-11-30T20:00:00.000Z",
+            "dir": -1,
+            "entry": 42.68899917602539,
+            "stop": 44.6465781893049,
+            "target": 38.77384114946638,
+            "risk": 1.9575790132795063,
+            "status": "open",
+            "R": null,
+            "exitT": null,
+            "mode": "crypto",
+            "momentumShadow": {
+              "available": true,
+              "score": 76.2,
+              "bucket": "high",
+              "asOfDate": "2026-11-29",
+              "direction": "short",
+              "ret20": -0.14942602668228422,
+              "ret60": -0.35038543204531136,
+              "rsi14": 43.94210223283732,
+              "ma20": 44.3933687210083,
+              "ma50": 52.02147079467773,
+              "ma20Slope5": -0.04153053654066763,
+              "volumeRatio20": 0.7395764257397897,
+              "benchmarkSymbol": "BTC-USD",
+              "benchmarkRet20": -0.20291179483376698,
+              "benchmarkRet60": -0.2823851533624506,
+              "rs20": 0.05348576815148276,
+              "rs60": -0.06800027868286074,
+              "components": {
+                "return20": {
+                  "score": 100,
+                  "weight": 20
+                },
+                "return60": {
+                  "score": 100,
+                  "weight": 20
+                },
+                "rsi14": {
+                  "score": 65.1,
+                  "weight": 15
+                },
+                "price_vs_ma20": {
+                  "score": 100,
+                  "weight": 7
+                },
+                "ma20_vs_ma50": {
+                  "score": 100,
+                  "weight": 7
+                },
+                "ma20_slope5": {
+                  "score": 100,
+                  "weight": 6
+                },
+                "volume_ratio20": {
+                  "score": 0,
+                  "weight": 10
+                },
+                "relative_strength20": {
+                  "score": 16.6,
+                  "weight": 8
+                },
+                "relative_strength60": {
+                  "score": 72.7,
+                  "weight": 7
+                }
+              }
+            },
+            "signalSnapshot": {
+              "opposingSwing": 44.56999969482422,
+              "atr14": 0.7657849448067802,
+              "signalCompletedAt": "2026-11-30T20:00:00.000Z",
+              "candleConvention": "four complete UTC hourly sources"
+            },
+            "decisionId": "LTC-USD|2026-11-30T16:00:00.000Z|-1",
+            "firstObservedAt": "2026-12-01T15:58:40.456Z",
+            "firstObservedProvenance": {
+              "tracker": "smc-forward-alternatives",
+              "cohort": "crypto-15",
+              "marketDataSource": "Yahoo Finance chart API",
+              "github": {
+                "runId": "46685493556",
+                "runAttempt": "1",
+                "sha": "d8c5b3848c81d5d963fe7cfa1b61d2688b24d1e7",
+                "workflow": "SMC Crypto and Metals Forward",
+                "ref": "refs/heads/main"
+              }
+            },
+            "entryObservationClass": "reconstructed",
             "reason": "max_positions"
           }
         ]

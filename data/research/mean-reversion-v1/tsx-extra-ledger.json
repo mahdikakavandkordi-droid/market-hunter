@@ -1,7 +1,7 @@
 {
   "version": "mean-reversion-v1",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "updatedAt": "2026-12-01T05:10:33.467Z",
+  "updatedAt": "2026-12-02T00:26:12.201Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "trades": [
     {
@@ -273,7 +273,7 @@
       "symbol": "OTEX.TO",
       "signalT": "2026-11-24T14:30:00.000Z",
       "dir": 1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-11-24T22:00:00.000Z",
         "dailyAsOf": "2026-11-24",
@@ -293,8 +293,8 @@
       "stop": 32.33214446476528,
       "target": 35.491500282287596,
       "risk": 0.7578556878226124,
-      "R": null,
-      "exitT": null,
+      "R": -0.09236546739569136,
+      "exitT": "2026-12-01T21:30:00.000Z",
       "decisionId": "OTEX.TO|2026-11-24T14:30:00.000Z|1",
       "entryWaitHours": 120,
       "historicalDiagnostic": false,
@@ -307,9 +307,20 @@
       },
       "entryObservationClass": "prospective",
       "currentStop": 32.33214446476528,
-      "holdingBars": 8,
-      "lastEvaluatedEndT": "2026-11-30T21:30:00.000Z",
-      "entryObservedAt": "2026-11-25T20:13:31.805Z"
+      "holdingBars": 10,
+      "lastEvaluatedEndT": "2026-12-01T21:30:00.000Z",
+      "entryObservedAt": "2026-11-25T20:13:31.805Z",
+      "exitPriceAssumed": 33.02000045776367,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "max_hold_close",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "stopTargetCollision": false,
+        "collisionPolicy": "stop_first",
+        "exitBarStartT": "2026-12-01T18:30:00.000Z",
+        "exitBarEndT": "2026-12-01T21:30:00.000Z"
+      }
     }
   ],
   "runLog": [
@@ -6821,6 +6832,33 @@
         }
       ],
       "diagnosticCount": 0
+    },
+    {
+      "runKey": "mean-reversion-v1|46778749389|1",
+      "observedAt": "2026-12-02T00:26:12.201Z",
+      "failures": [
+        {
+          "symbol": "ARX.TO",
+          "error": "no_quotes"
+        },
+        {
+          "symbol": "BIP-UN.TO",
+          "error": "invalid_source_quotes_require_review"
+        },
+        {
+          "symbol": "FM.TO",
+          "error": "invalid_source_quotes_require_review"
+        },
+        {
+          "symbol": "GSY.TO",
+          "error": "invalid_source_quotes_require_review"
+        },
+        {
+          "symbol": "WSP.TO",
+          "error": "invalid_source_quotes_require_review"
+        }
+      ],
+      "diagnosticCount": 0
     }
   ],
   "markedEquitySeries": [
@@ -9444,6 +9482,15 @@
       "quality": "fresh",
       "markedEquity": 997.0661973362512,
       "totalUnrealizedPnl": 7.699055182799657,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "mean-reversion-v1|46778749389|1",
+      "observedAt": "2026-12-02T00:26:12.201Z",
+      "quality": "fresh",
+      "markedEquity": 988.5606653226197,
+      "totalUnrealizedPnl": 0,
       "missingSymbols": [],
       "staleSymbols": []
     }
