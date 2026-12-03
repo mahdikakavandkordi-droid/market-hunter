@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:46:17.175Z",
+  "generatedAt": "2026-12-03T03:44:12.261Z",
   "status": "PASS",
   "decision": "Daily Market Report v0.2 is defensible for research use: deterministic summary from frozen Market Pulse evidence, explicit mixed timestamps, 7-market coverage, cross-market divergences, scenario watch levels, horizon evidence metadata, Hunter context, JSON + Markdown outputs, and Home rendering.",
   "checks": [
@@ -44,12 +44,12 @@
           "name": "Gold",
           "regime": "Strong Bear",
           "condition": "Recovery Attempt",
-          "text": "Gold: bullish continuation above 4097.2 · trend warning near 3823.04 · structure risk below 3502.9.",
+          "text": "Gold: bullish continuation above 3731.3 · trend warning near 3809.99 · structure risk below 3502.9.",
           "levels": {
             "support": 3502.9,
-            "resistance": 4097.2,
-            "bullishTrigger": 4097.2,
-            "warningLevel": 3823.04,
+            "resistance": 3731.3,
+            "bullishTrigger": 3731.3,
+            "warningLevel": 3809.99,
             "bearishTrigger": 3502.9
           }
         },
@@ -65,6 +65,20 @@
             "bullishTrigger": 62104.9,
             "warningLevel": 62192.77,
             "bearishTrigger": 57241.84
+          }
+        },
+        {
+          "market": "SILVER",
+          "name": "Silver",
+          "regime": "Strong Bear",
+          "condition": "Recovery Attempt",
+          "text": "Silver: bullish continuation above 44.6 · trend warning near 46.61 · structure risk below 40.05.",
+          "levels": {
+            "support": 40.05,
+            "resistance": 44.6,
+            "bullishTrigger": 44.6,
+            "warningLevel": 46.61,
+            "bearishTrigger": 40.05
           }
         },
         {
@@ -94,20 +108,6 @@
             "warningLevel": 1739.77,
             "bearishTrigger": 1607.6
           }
-        },
-        {
-          "market": "SILVER",
-          "name": "Silver",
-          "regime": "Strong Bear",
-          "condition": "Weakening",
-          "text": "Silver: bullish continuation above 53.21 · trend warning near 46.88 · structure risk below 40.05.",
-          "levels": {
-            "support": 40.05,
-            "resistance": 53.21,
-            "bullishTrigger": 53.21,
-            "warningLevel": 46.88,
-            "bearishTrigger": 40.05
-          }
         }
       ]
     },
@@ -117,21 +117,21 @@
       "detail": {
         "asOf": {
           "earliest": "2026-12-01",
-          "latest": "2026-12-01",
-          "mixedDates": false,
+          "latest": "2026-12-02",
+          "mixedDates": true,
           "byMarket": {
             "TSX": "2026-12-01",
             "SP500": "2026-12-01",
             "NASDAQ100": "2026-12-01",
-            "GOLD": "2026-12-01",
-            "SILVER": "2026-12-01",
+            "GOLD": "2026-12-02",
+            "SILVER": "2026-12-02",
             "BTC": "2026-12-01",
             "ETH": "2026-12-01"
           }
         },
         "summary": [
-          "Mixed cross-market environment.",
-          "All tracked markets are aligned to 2026-12-01.",
+          "Current cross-market assessment is incomplete; some inputs require an update.",
+          "Completed-session dates differ by instrument: TSX 2026-12-01 · SP500 2026-12-01 · NASDAQ100 2026-12-01 · GOLD 2026-12-02 · SILVER 2026-12-02 · BTC 2026-12-01 · ETH 2026-12-01.",
           "The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets."
         ]
       }
@@ -142,8 +142,8 @@
       "detail": [
         "GOLD",
         "BTC",
-        "NASDAQ100",
-        "ETH"
+        "SILVER",
+        "NASDAQ100"
       ]
     },
     {
@@ -229,16 +229,16 @@
       "name": "pulse_report_not_older_than_source",
       "pass": true,
       "detail": {
-        "pulseGeneratedAt": "2026-12-02T22:46:17.079Z",
-        "sourceGeneratedAt": "2026-12-02T22:46:17.007Z"
+        "pulseGeneratedAt": "2026-12-03T03:44:12.160Z",
+        "sourceGeneratedAt": "2026-12-03T03:44:12.088Z"
       }
     },
     {
       "name": "daily_report_not_older_than_inputs",
       "pass": true,
       "detail": {
-        "dailyGeneratedAt": "2026-12-02T22:46:17.129Z",
-        "pulseGeneratedAt": "2026-12-02T22:46:17.079Z",
+        "dailyGeneratedAt": "2026-12-03T03:44:12.214Z",
+        "pulseGeneratedAt": "2026-12-03T03:44:12.160Z",
         "hunterGeneratedAt": "2026-12-02T16:55:49.814Z"
       }
     },
@@ -593,7 +593,7 @@
     {
       "name": "GOLD_watch_next_present",
       "pass": true,
-      "detail": "bullish continuation above 4097.2 · trend warning near 3823.04 · structure risk below 3502.9."
+      "detail": "bullish continuation above 3731.3 · trend warning near 3809.99 · structure risk below 3502.9."
     },
     {
       "name": "GOLD_evidence_5_10_20",
@@ -687,30 +687,30 @@
       "pass": true,
       "detail": {
         "regime": "Strong Bear",
-        "condition": "Weakening"
+        "condition": "Recovery Attempt"
       }
     },
     {
       "name": "SILVER_framing_present",
       "pass": true,
-      "detail": "Historical analogs supportive"
+      "detail": "Two-sided / evidence mixed"
     },
     {
       "name": "SILVER_outlook_present",
       "pass": true,
-      "detail": "Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call."
+      "detail": "The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure."
     },
     {
       "name": "SILVER_watch_next_present",
       "pass": true,
-      "detail": "bullish continuation above 53.21 · trend warning near 46.88 · structure risk below 40.05."
+      "detail": "bullish continuation above 44.6 · trend warning near 46.61 · structure risk below 40.05."
     },
     {
       "name": "SILVER_evidence_5_10_20",
       "pass": true,
       "detail": {
-        "sessions5": "Supportive",
-        "sessions10": "Supportive",
+        "sessions5": "Mixed",
+        "sessions10": "Constructive, recent caution",
         "sessions20": "Mixed",
         "confidence": [
           "Moderate",
@@ -718,39 +718,39 @@
           "Moderate"
         ],
         "analogLevels": [
-          "Exact State",
-          "Exact State",
-          "Exact State"
+          "State Family",
+          "State Family",
+          "State Family"
         ],
         "horizons": {
           "5": {
-            "tone": "Supportive",
-            "label": "Historically Favorable",
+            "tone": "Mixed",
+            "label": "Mixed / Near Baseline",
             "confidence": "Moderate",
-            "analogLevel": "Exact State",
+            "analogLevel": "State Family",
             "sample": {
-              "overall": 156,
-              "recent": 47
+              "overall": 150,
+              "recent": 46
             }
           },
           "10": {
-            "tone": "Supportive",
-            "label": "Historically Favorable",
+            "tone": "Constructive, recent caution",
+            "label": "Long-term Favorable · Recent Weaker",
             "confidence": "Moderate",
-            "analogLevel": "Exact State",
+            "analogLevel": "State Family",
             "sample": {
-              "overall": 156,
-              "recent": 47
+              "overall": 150,
+              "recent": 46
             }
           },
           "20": {
             "tone": "Mixed",
             "label": "Mixed / Near Baseline",
             "confidence": "Moderate",
-            "analogLevel": "Exact State",
+            "analogLevel": "State Family",
             "sample": {
-              "overall": 156,
-              "recent": 47
+              "overall": 150,
+              "recent": 46
             }
           }
         }
@@ -761,33 +761,33 @@
       "pass": true,
       "detail": {
         "5": {
-          "tone": "Supportive",
-          "label": "Historically Favorable",
+          "tone": "Mixed",
+          "label": "Mixed / Near Baseline",
           "confidence": "Moderate",
-          "analogLevel": "Exact State",
+          "analogLevel": "State Family",
           "sample": {
-            "overall": 156,
-            "recent": 47
+            "overall": 150,
+            "recent": 46
           }
         },
         "10": {
-          "tone": "Supportive",
-          "label": "Historically Favorable",
+          "tone": "Constructive, recent caution",
+          "label": "Long-term Favorable · Recent Weaker",
           "confidence": "Moderate",
-          "analogLevel": "Exact State",
+          "analogLevel": "State Family",
           "sample": {
-            "overall": 156,
-            "recent": 47
+            "overall": 150,
+            "recent": 46
           }
         },
         "20": {
           "tone": "Mixed",
           "label": "Mixed / Near Baseline",
           "confidence": "Moderate",
-          "analogLevel": "Exact State",
+          "analogLevel": "State Family",
           "sample": {
-            "overall": 156,
-            "recent": 47
+            "overall": 150,
+            "recent": 46
           }
         }
       }
@@ -1015,7 +1015,7 @@
     {
       "name": "markdown_title",
       "pass": true,
-      "detail": "# Market Hunter — Daily Market Report\n\n**As of:** 2026-12-01\n\n## Executive read\n"
+      "detail": "# Market Hunter — Daily Market Report\n\n**As of:** 2026-12-01 to 2026-12-02 (TSX "
     },
     {
       "name": "markdown_all_markets",
