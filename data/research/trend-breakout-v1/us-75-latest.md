@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-04T11:11:06.835Z; mode: forward_shadow.
+Generated: 2026-12-04T19:50:42.946Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
 Open 25; pending 2; closed 118; lifecycle reviews 27.
-Realized equity $1032.07; marked equity $993.93; mark quality fresh.
+Realized equity $1032.07; marked equity $1011.26; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -45,7 +45,7 @@ Realized equity $1032.07; marked equity $993.93; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-03T22:20:15.588Z; stale false.
+SMC ledger as of 2026-12-04T11:41:44.720Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 38; challenger closed 118. No winner is claimed from a small sample.
 
