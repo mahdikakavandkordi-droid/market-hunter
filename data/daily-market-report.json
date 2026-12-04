@@ -1,6 +1,6 @@
 {
   "version": "daily-market-report-v0.2-2026-09-26",
-  "generatedAt": "2026-12-04T02:01:25.282Z",
+  "generatedAt": "2026-12-04T05:09:46.732Z",
   "status": "research",
   "asOf": {
     "earliest": "2026-12-02",
@@ -10,8 +10,8 @@
       "TSX": "2026-12-03",
       "SP500": "2026-12-03",
       "NASDAQ100": "2026-12-03",
-      "GOLD": "2026-12-02",
-      "SILVER": "2026-12-02",
+      "GOLD": "2026-12-03",
+      "SILVER": "2026-12-03",
       "BTC": "2026-12-02",
       "ETH": "2026-12-02"
     }
@@ -41,17 +41,17 @@
       },
       "GOLD": {
         "status": "fresh",
-        "latestCompletedSession": "2026-12-02",
-        "expectedCompletedSession": "2026-12-02",
-        "partialBarExcluded": true,
-        "assessedAt": "2026-12-03T21:03:09.351Z"
+        "latestCompletedSession": "2026-12-03",
+        "expectedCompletedSession": "2026-12-03",
+        "partialBarExcluded": false,
+        "assessedAt": "2026-12-04T05:09:46.049Z"
       },
       "SILVER": {
         "status": "fresh",
-        "latestCompletedSession": "2026-12-02",
-        "expectedCompletedSession": "2026-12-02",
-        "partialBarExcluded": true,
-        "assessedAt": "2026-12-03T21:03:09.351Z"
+        "latestCompletedSession": "2026-12-03",
+        "expectedCompletedSession": "2026-12-03",
+        "partialBarExcluded": false,
+        "assessedAt": "2026-12-04T05:09:46.049Z"
       },
       "BTC": {
         "status": "stale",
@@ -69,11 +69,11 @@
       }
     },
     "source": {
-      "attemptedAt": "2026-12-04T02:01:24.707Z",
+      "attemptedAt": "2026-12-04T05:09:46.049Z",
       "mode": "targeted",
       "targetKeys": [
-        "BTC",
-        "ETH"
+        "GOLD",
+        "SILVER"
       ],
       "failures": []
     }
@@ -81,7 +81,7 @@
   "headline": "Current cross-market assessment is incomplete; some inputs require an update.",
   "executiveSummary": [
     "Current cross-market assessment is incomplete; some inputs require an update.",
-    "Completed-session dates differ by instrument: TSX 2026-12-03 · SP500 2026-12-03 · NASDAQ100 2026-12-03 · GOLD 2026-12-02 · SILVER 2026-12-02 · BTC 2026-12-02 · ETH 2026-12-02.",
+    "Completed-session dates differ by instrument: TSX 2026-12-03 · SP500 2026-12-03 · NASDAQ100 2026-12-03 · GOLD 2026-12-03 · SILVER 2026-12-03 · BTC 2026-12-02 · ETH 2026-12-02.",
     "The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets."
   ],
   "groups": [
@@ -125,17 +125,17 @@
           "key": "GOLD",
           "name": "Gold",
           "regime": "Strong Bear",
-          "condition": "Recovery Attempt",
-          "d5": 3.3,
-          "d20": -6.62
+          "condition": "Breakout / Near High",
+          "d5": 6.65,
+          "d20": -7.42
         },
         {
           "key": "SILVER",
           "name": "Silver",
           "regime": "Strong Bear",
-          "condition": "Recovery Attempt",
-          "d5": 8.53,
-          "d20": -10.79
+          "condition": "Breakout / Near High",
+          "d5": 14.67,
+          "d20": -11.88
         }
       ]
     },
@@ -171,45 +171,17 @@
     },
     {
       "market": "SILVER",
-      "severity": "Move",
-      "text": "Silver: 1D +3.4%, 5D +8.5%, 20D -10.8% — Strong Bear / Recovery Attempt"
+      "severity": "Context",
+      "text": "Silver: trend is strong near highs, but historical follow-through is not automatically stronger than baseline."
     },
     {
       "market": "GOLD",
-      "severity": "Move",
-      "text": "Gold: 1D +1.4%, 5D +3.3%, 20D -6.6% — Strong Bear / Recovery Attempt"
+      "severity": "Context",
+      "text": "Gold: trend is strong near highs, but historical follow-through is not automatically stronger than baseline."
     }
   ],
   "keyDivergences": [],
   "watchNext": [
-    {
-      "market": "GOLD",
-      "name": "Gold",
-      "regime": "Strong Bear",
-      "condition": "Recovery Attempt",
-      "text": "Gold: bullish continuation above 3731.3 · trend warning near 3809.99 · structure risk below 3502.9.",
-      "levels": {
-        "support": 3502.9,
-        "resistance": 3731.3,
-        "bullishTrigger": 3731.3,
-        "warningLevel": 3809.99,
-        "bearishTrigger": 3502.9
-      }
-    },
-    {
-      "market": "SILVER",
-      "name": "Silver",
-      "regime": "Strong Bear",
-      "condition": "Recovery Attempt",
-      "text": "Silver: bullish continuation above 44.6 · trend warning near 46.61 · structure risk below 40.05.",
-      "levels": {
-        "support": 40.05,
-        "resistance": 44.6,
-        "bullishTrigger": 44.6,
-        "warningLevel": 46.61,
-        "bearishTrigger": 40.05
-      }
-    },
     {
       "market": "NASDAQ100",
       "name": "Nasdaq-100",
@@ -250,6 +222,34 @@
         "bullishTrigger": 1750.48,
         "warningLevel": 1721.18,
         "bearishTrigger": 1607.6
+      }
+    },
+    {
+      "market": "SP500",
+      "name": "S&P 500",
+      "regime": "Mixed",
+      "condition": "Recovery Attempt",
+      "text": "S&P 500: bullish continuation above 7415.64 · trend warning near 7360.83 · structure risk below 7376.",
+      "levels": {
+        "support": 7376,
+        "resistance": 7415.64,
+        "bullishTrigger": 7415.64,
+        "warningLevel": 7360.83,
+        "bearishTrigger": 7376
+      }
+    },
+    {
+      "market": "TSX",
+      "name": "TSX Composite",
+      "regime": "Mixed",
+      "condition": "Recovery Attempt",
+      "text": "TSX Composite: bullish continuation above 35629.9 · trend warning near 35110.42 · structure risk below 35427.5.",
+      "levels": {
+        "support": 35427.5,
+        "resistance": 35629.9,
+        "bullishTrigger": 35629.9,
+        "warningLevel": 35110.42,
+        "bearishTrigger": 35427.5
       }
     }
   ],
@@ -500,164 +500,164 @@
     {
       "key": "GOLD",
       "name": "Gold",
-      "asOf": "2026-12-02",
-      "price": 3679.5,
+      "asOf": "2026-12-03",
+      "price": 3770.9,
       "regime": "Strong Bear",
-      "condition": "Recovery Attempt",
+      "condition": "Breakout / Near High",
       "freshness": {
         "status": "fresh",
-        "latestCompletedSession": "2026-12-02",
-        "expectedCompletedSession": "2026-12-02",
-        "partialBarExcluded": true,
-        "assessedAt": "2026-12-03T21:03:09.351Z"
+        "latestCompletedSession": "2026-12-03",
+        "expectedCompletedSession": "2026-12-03",
+        "partialBarExcluded": false,
+        "assessedAt": "2026-12-04T05:09:46.049Z"
       },
       "returns": {
-        "d1": 1.43,
-        "d5": 3.3,
-        "d20": -6.62,
-        "d60": -17.11,
-        "d120": -10.56
-      },
-      "framing": "Historical analogs cautious",
-      "evidence": {
-        "sessions5": "Cautious",
-        "sessions10": "Cautious",
-        "sessions20": "Cautious",
-        "confidence": [
-          "Moderate",
-          "Moderate",
-          "Moderate"
-        ],
-        "analogLevels": [
-          "State Family",
-          "State Family",
-          "State Family"
-        ],
-        "horizons": {
-          "5": {
-            "tone": "Cautious",
-            "label": "Historically Weaker",
-            "confidence": "Moderate",
-            "analogLevel": "State Family",
-            "sample": {
-              "overall": 123,
-              "recent": 38
-            }
-          },
-          "10": {
-            "tone": "Cautious",
-            "label": "Historically Weaker",
-            "confidence": "Moderate",
-            "analogLevel": "State Family",
-            "sample": {
-              "overall": 123,
-              "recent": 38
-            }
-          },
-          "20": {
-            "tone": "Cautious",
-            "label": "Historically Weaker",
-            "confidence": "Moderate",
-            "analogLevel": "State Family",
-            "sample": {
-              "overall": 123,
-              "recent": 38
-            }
-          }
-        }
-      },
-      "outlook": "The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.",
-      "watchNext": "bullish continuation above 3731.3 · trend warning near 3809.99 · structure risk below 3502.9.",
-      "levels": {
-        "support": 3502.9,
-        "resistance": 3731.3,
-        "bullishTrigger": 3731.3,
-        "warningLevel": 3809.99,
-        "bearishTrigger": 3502.9
-      },
-      "specificSetupWarning": null,
-      "attentionScore": 6.5
-    },
-    {
-      "key": "SILVER",
-      "name": "Silver",
-      "asOf": "2026-12-02",
-      "price": 44.24,
-      "regime": "Strong Bear",
-      "condition": "Recovery Attempt",
-      "freshness": {
-        "status": "fresh",
-        "latestCompletedSession": "2026-12-02",
-        "expectedCompletedSession": "2026-12-02",
-        "partialBarExcluded": true,
-        "assessedAt": "2026-12-03T21:03:09.351Z"
-      },
-      "returns": {
-        "d1": 3.36,
-        "d5": 8.53,
-        "d20": -10.79,
-        "d60": -33.27,
-        "d120": -30.76
+        "d1": 2.48,
+        "d5": 6.65,
+        "d20": -7.42,
+        "d60": -15.46,
+        "d120": -11.04
       },
       "framing": "Two-sided / evidence mixed",
       "evidence": {
         "sessions5": "Mixed",
-        "sessions10": "Constructive, recent caution",
-        "sessions20": "Mixed",
+        "sessions10": "Mixed",
+        "sessions20": "Supportive",
         "confidence": [
           "Moderate",
           "Moderate",
           "Moderate"
         ],
         "analogLevels": [
-          "State Family",
-          "State Family",
-          "State Family"
+          "Regime",
+          "Regime",
+          "Regime"
         ],
         "horizons": {
           "5": {
             "tone": "Mixed",
             "label": "Mixed / Near Baseline",
             "confidence": "Moderate",
-            "analogLevel": "State Family",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 150,
-              "recent": 46
+              "overall": 195,
+              "recent": 59
             }
           },
           "10": {
-            "tone": "Constructive, recent caution",
-            "label": "Long-term Favorable · Recent Weaker",
-            "confidence": "Moderate",
-            "analogLevel": "State Family",
-            "sample": {
-              "overall": 150,
-              "recent": 46
-            }
-          },
-          "20": {
             "tone": "Mixed",
             "label": "Mixed / Near Baseline",
             "confidence": "Moderate",
-            "analogLevel": "State Family",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 150,
-              "recent": 46
+              "overall": 195,
+              "recent": 59
+            }
+          },
+          "20": {
+            "tone": "Supportive",
+            "label": "Historically Favorable",
+            "confidence": "Moderate",
+            "analogLevel": "Regime",
+            "sample": {
+              "overall": 195,
+              "recent": 59
             }
           }
         }
       },
-      "outlook": "The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.",
-      "watchNext": "bullish continuation above 44.6 · trend warning near 46.61 · structure risk below 40.05.",
+      "outlook": "Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast.",
+      "watchNext": "bullish continuation above 4097.2 · trend warning near 3794.89 · structure risk below 3502.9.",
+      "levels": {
+        "support": 3502.9,
+        "resistance": 4097.2,
+        "bullishTrigger": 4097.2,
+        "warningLevel": 3794.89,
+        "bearishTrigger": 3502.9
+      },
+      "specificSetupWarning": null,
+      "attentionScore": 0.5
+    },
+    {
+      "key": "SILVER",
+      "name": "Silver",
+      "asOf": "2026-12-03",
+      "price": 45.93,
+      "regime": "Strong Bear",
+      "condition": "Breakout / Near High",
+      "freshness": {
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-03",
+        "expectedCompletedSession": "2026-12-03",
+        "partialBarExcluded": false,
+        "assessedAt": "2026-12-04T05:09:46.049Z"
+      },
+      "returns": {
+        "d1": 3.82,
+        "d5": 14.67,
+        "d20": -11.88,
+        "d60": -32.4,
+        "d120": -32.32
+      },
+      "framing": "Historical analogs supportive",
+      "evidence": {
+        "sessions5": "Supportive",
+        "sessions10": "Supportive",
+        "sessions20": "Supportive",
+        "confidence": [
+          "High",
+          "High",
+          "High"
+        ],
+        "analogLevels": [
+          "Regime",
+          "Regime",
+          "Regime"
+        ],
+        "horizons": {
+          "5": {
+            "tone": "Supportive",
+            "label": "Historically Favorable",
+            "confidence": "High",
+            "analogLevel": "Regime",
+            "sample": {
+              "overall": 231,
+              "recent": 70
+            }
+          },
+          "10": {
+            "tone": "Supportive",
+            "label": "Historically Favorable",
+            "confidence": "High",
+            "analogLevel": "Regime",
+            "sample": {
+              "overall": 231,
+              "recent": 70
+            }
+          },
+          "20": {
+            "tone": "Supportive",
+            "label": "Historically Favorable",
+            "confidence": "High",
+            "analogLevel": "Regime",
+            "sample": {
+              "overall": 231,
+              "recent": 70
+            }
+          }
+        }
+      },
+      "outlook": "Current analogs have historically outperformed this market's baseline across the tested horizons.",
+      "watchNext": "bullish continuation above 53.21 · trend warning near 46.3 · structure risk below 40.05.",
       "levels": {
         "support": 40.05,
-        "resistance": 44.6,
-        "bullishTrigger": 44.6,
-        "warningLevel": 46.61,
+        "resistance": 53.21,
+        "bullishTrigger": 53.21,
+        "warningLevel": 46.3,
         "bearishTrigger": 40.05
       },
       "specificSetupWarning": null,
-      "attentionScore": 4.5
+      "attentionScore": 1.5
     },
     {
       "key": "BTC",
@@ -823,10 +823,10 @@
     }
   ],
   "highestAttention": [
-    "GOLD",
-    "SILVER",
     "NASDAQ100",
-    "BTC"
+    "BTC",
+    "ETH",
+    "SP500"
   ],
   "hunterContext": {
     "generatedAt": "2026-12-03T21:03:47.882Z",
