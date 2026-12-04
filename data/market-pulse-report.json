@@ -1,7 +1,7 @@
 {
   "version": "market-pulse-report-v0.3-2026-09-26",
   "sourceVersion": "market-pulse-v0.1-2026-09-26",
-  "generatedAt": "2026-12-03T21:03:48.254Z",
+  "generatedAt": "2026-12-04T01:04:08.500Z",
   "status": "research",
   "analogPolicy": {
     "exactMinimum": {
@@ -30,7 +30,7 @@
   },
   "note": "Scenario framing is empirical and descriptive. It is not a price target or buy/sell signal. Historical analog confidence automatically falls back to broader families when exact-state samples are sparse, while weak exact-state evidence is retained as a secondary caution.",
   "crossMarketRead": {
-    "headline": "Mixed cross-market environment.",
+    "headline": "Current cross-market assessment is incomplete; some inputs require an update.",
     "groups": [
       {
         "label": "Equities",
@@ -44,20 +44,15 @@
       },
       {
         "label": "Crypto",
-        "state": "Weakening",
-        "detail": "Most tracked markets in this group show weakening short-term conditions."
+        "state": "Update required",
+        "detail": "Current assessment unavailable; one or more completed-session inputs are not verified fresh."
       }
     ]
   },
   "freshness": {
-    "attemptedAt": "2026-12-03T21:03:09.351Z",
-    "mode": "full",
+    "attemptedAt": "2026-12-04T01:04:07.632Z",
+    "mode": "targeted",
     "targetKeys": [
-      "TSX",
-      "SP500",
-      "NASDAQ100",
-      "GOLD",
-      "SILVER",
       "BTC",
       "ETH"
     ],
@@ -1640,11 +1635,11 @@
       "asOf": "2026-12-02",
       "price": 58867.99,
       "freshness": {
-        "status": "fresh",
+        "status": "stale",
         "latestCompletedSession": "2026-12-02",
-        "expectedCompletedSession": "2026-12-02",
+        "expectedCompletedSession": "2026-12-03",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-03T21:03:09.351Z"
+        "assessedAt": "2026-12-04T01:04:07.632Z"
       },
       "regime": "Bear",
       "condition": "Recovery Attempt",
@@ -1922,11 +1917,17 @@
           ]
         },
         "freshness": {
-          "status": "fresh",
+          "status": "stale",
           "latestCompletedSession": "2026-12-02",
-          "expectedCompletedSession": "2026-12-02",
+          "expectedCompletedSession": "2026-12-03",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-03T21:03:09.351Z"
+          "assessedAt": "2026-12-04T01:04:07.632Z"
+        },
+        "sourceRefresh": {
+          "method": "yahoo-completed-crypto-window-v1",
+          "status": "failed",
+          "reason": "recent_crypto_window: completed sessions still missing or unordered",
+          "checkedAt": "2026-12-04T01:04:07.632Z"
         }
       }
     },
@@ -1938,11 +1939,11 @@
       "asOf": "2026-12-02",
       "price": 1645.02,
       "freshness": {
-        "status": "fresh",
+        "status": "stale",
         "latestCompletedSession": "2026-12-02",
-        "expectedCompletedSession": "2026-12-02",
+        "expectedCompletedSession": "2026-12-03",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-03T21:03:09.351Z"
+        "assessedAt": "2026-12-04T01:04:07.632Z"
       },
       "regime": "Strong Bear",
       "condition": "Weakening",
@@ -2219,11 +2220,17 @@
           ]
         },
         "freshness": {
-          "status": "fresh",
+          "status": "stale",
           "latestCompletedSession": "2026-12-02",
-          "expectedCompletedSession": "2026-12-02",
+          "expectedCompletedSession": "2026-12-03",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-03T21:03:09.351Z"
+          "assessedAt": "2026-12-04T01:04:07.632Z"
+        },
+        "sourceRefresh": {
+          "method": "yahoo-completed-crypto-window-v1",
+          "status": "failed",
+          "reason": "recent_crypto_window: completed sessions still missing or unordered",
+          "checkedAt": "2026-12-04T01:04:07.632Z"
         }
       }
     }
