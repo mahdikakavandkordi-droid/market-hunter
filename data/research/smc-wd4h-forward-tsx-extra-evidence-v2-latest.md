@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-03T22:19:52.393Z; forward start: 2026-10-01; universe: 37.
+Generated: 2026-12-04T11:41:19.860Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -28,7 +28,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 ## Evidence integrity
 
 Legacy provenance unknown 2; prospective 4; reconstructed 24; pending 0.
-This run discrepancies 4; prior not re-observed 0; candle/data diagnostics 4.
+This run discrepancies 9; prior not re-observed 0; candle/data diagnostics 4.
 
 ### Performance by evidence provenance
 

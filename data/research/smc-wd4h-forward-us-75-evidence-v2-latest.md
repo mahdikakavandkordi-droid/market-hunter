@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — us-75 — Corrected Evidence v2
 
-Generated: 2026-12-03T22:20:15.588Z; forward start: 2026-10-01; universe: 75.
+Generated: 2026-12-04T11:41:44.720Z; forward start: 2026-10-01; universe: 75.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -31,7 +31,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 ## Evidence integrity
 
 Legacy provenance unknown 1; prospective 6; reconstructed 41; pending 0.
-This run discrepancies 32; prior not re-observed 2; candle/data diagnostics 152.
+This run discrepancies 30; prior not re-observed 2; candle/data diagnostics 150.
 
 ### Performance by evidence provenance
 
@@ -101,5 +101,5 @@ This run discrepancies 32; prior not re-observed 2; candle/data diagnostics 152.
 - Data diagnostic: {"symbol":"SLB","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
 - Data diagnostic: {"symbol":"EOG","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
 - Data diagnostic: {"symbol":"EOG","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"EOG","type":"incomplete_or_missing_exchange_bar","date":"2026-12-03","segment":1,"expected":[4,5,6],"present":[4,5]}
 - Data diagnostic: {"symbol":"OXY","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
+- Data diagnostic: {"symbol":"OXY","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}

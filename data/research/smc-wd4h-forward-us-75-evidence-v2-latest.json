@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-evidence-v2",
   "cohort": "us-75",
-  "generatedAt": "2026-12-03T22:20:15.588Z",
+  "generatedAt": "2026-12-04T11:41:44.720Z",
   "forwardStart": "2026-10-01",
   "evidenceVersionNote": "Corrected evidence v2. Pre-audit v1 snapshot is preserved in git history at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.",
   "frozenRules": {
@@ -581,21 +581,6 @@
       ]
     },
     {
-      "symbol": "EOG",
-      "type": "incomplete_or_missing_exchange_bar",
-      "date": "2026-12-03",
-      "segment": 1,
-      "expected": [
-        4,
-        5,
-        6
-      ],
-      "present": [
-        4,
-        5
-      ]
-    },
-    {
       "symbol": "OXY",
       "type": "off_session_grid",
       "date": "2026-11-27",
@@ -754,21 +739,6 @@
         0,
         1,
         2
-      ]
-    },
-    {
-      "symbol": "TMO",
-      "type": "incomplete_or_missing_exchange_bar",
-      "date": "2026-12-03",
-      "segment": 1,
-      "expected": [
-        4,
-        5,
-        6
-      ],
-      "present": [
-        4,
-        5
       ]
     },
     {
@@ -1788,19 +1758,19 @@
     "run": {
       "tracker": "smc-forward-expanded",
       "cohort": "us-75",
-      "observedAt": "2026-12-03T22:20:15.588Z",
+      "observedAt": "2026-12-04T11:41:44.720Z",
       "marketDataSource": "Yahoo Finance chart API",
       "github": {
-        "runId": "47216098863",
+        "runId": "47327378770",
         "runAttempt": "1",
-        "sha": "840591d0edaf1ed0e3481fd7243a9137c4be1889",
+        "sha": "5b2f07d2dd365880d200cc67747b238248857c6a",
         "workflow": "SMC Expanded Forward Cohorts",
         "ref": "refs/heads/main"
       },
-      "runKey": "smc-forward-expanded|us-75|47216098863|1"
+      "runKey": "smc-forward-expanded|us-75|47327378770|1"
     },
     "reconciliation": {
-      "newRecords": 2,
+      "newRecords": 0,
       "lifecycleUpdates": 0,
       "missingPreviouslyRecorded": 2,
       "legacyUnprovenancedCount": 1,
@@ -1810,268 +1780,254 @@
     },
     "discrepancies": [
       {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "stop",
+        "recorded": 190.16725649152482,
+        "recomputed": 190.1671851021903
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "target",
+        "recorded": 159.36546870640348,
+        "recomputed": 159.36561148507252
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "risk",
+        "recorded": 10.26726259504045,
+        "recomputed": 10.267191205705927
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "signalSnapshot",
+        "recorded": {
+          "opposingSwing": 189.86000061035156,
+          "atr14": 3.072558811732701,
+          "signalCompletedAt": "2026-10-14T17:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "recomputed": {
+          "opposingSwing": 189.86000061035156,
+          "atr14": 3.071844918387277,
+          "signalCompletedAt": "2026-10-14T17:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        }
+      },
+      {
         "type": "closed_outcome_revision",
-        "identity": "HON|2026-10-07T17:30:00.000Z|-1",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
         "field": "R",
-        "recorded": -0.35398171782062954,
-        "recomputed": -0.35093901033009367
+        "recorded": -0.5162041004306204,
+        "recomputed": -0.5162076896758647
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "ORCL|2026-10-14T13:30:00.000Z|-1",
+        "field": "entry",
+        "recorded": 131.7449951171875,
+        "recomputed": 131.77999877929688
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "ORCL|2026-10-14T13:30:00.000Z|-1",
+        "field": "target",
+        "recorded": 100.47217995779857,
+        "recomputed": 100.5771909441267
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "ORCL|2026-10-14T13:30:00.000Z|-1",
+        "field": "risk",
+        "recorded": 15.636407579694463,
+        "recomputed": 15.601403917585088
+      },
+      {
+        "type": "closed_outcome_revision",
+        "identity": "ORCL|2026-10-14T13:30:00.000Z|-1",
+        "field": "R",
+        "recorded": 0.35589983080502813,
+        "recomputed": 0.35894195828165615
       },
       {
         "type": "source_revision_conflict",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "entry",
         "recorded": 698,
-        "recomputed": 692.260009765625
+        "recomputed": 695.114990234375
       },
       {
         "type": "source_revision_conflict",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "target",
         "recorded": 825.9564060756138,
-        "recomputed": 808.7364353724888
+        "recomputed": 817.3013767787388
       },
       {
         "type": "source_revision_conflict",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "risk",
         "recorded": 63.97820303780691,
-        "recomputed": 58.23821280343191
+        "recomputed": 61.09319327218191
       },
       {
         "type": "closed_outcome_revision",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "R",
         "recorded": -0.07924585379840551,
-        "recomputed": 0.011504180466828624
+        "recomputed": -0.035764991835656165
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "stop",
-        "recorded": 183.63926664079938,
-        "recomputed": 183.63919525146486
+        "recorded": 212.4681040082659,
+        "recomputed": 212.46817539760045
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "target",
-        "recorded": 240.29644840785437,
-        "recomputed": 240.29659118652341
+        "recorded": 239.41529344831196,
+        "recomputed": 239.41515066964286
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "risk",
-        "recorded": 18.885727255684998,
-        "recomputed": 18.88579864501952
+        "recorded": 8.982396480015353,
+        "recomputed": 8.982325090680803
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 184,
-          "atr14": 3.6073335920061385,
-          "signalCompletedAt": "2026-10-26T17:30:00.000Z",
+          "opposingSwing": 212.85000610351562,
+          "atr14": 3.8190209524972096,
+          "signalCompletedAt": "2026-10-21T17:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 184,
-          "atr14": 3.6080474853515625,
-          "signalCompletedAt": "2026-10-26T17:30:00.000Z",
+          "opposingSwing": 212.85000610351562,
+          "atr14": 3.8183070591517856,
+          "signalCompletedAt": "2026-10-21T17:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       },
       {
-        "type": "closed_outcome_revision",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
-        "field": "R",
-        "recorded": 0.018532836929023522,
-        "recomputed": 0.01853276687390327
-      },
-      {
         "type": "source_revision_conflict",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "entry",
-        "recorded": 172.0800018310547,
-        "recomputed": 172.10000610351562
+        "recorded": 166.00999450683594,
+        "recomputed": 166
       },
       {
         "type": "source_revision_conflict",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "target",
-        "recorded": 128.828250340053,
-        "recomputed": 128.8882631574358
+        "recorded": 184.47760881696428,
+        "recomputed": 184.44762529645647
       },
       {
         "type": "source_revision_conflict",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "risk",
-        "recorded": 21.62587574550085,
-        "recomputed": 21.60587147303991
+        "recorded": 9.23380715506417,
+        "recomputed": 9.223812648228233
       },
       {
         "type": "closed_outcome_revision",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "R",
-        "recorded": -0.0439287157395154,
-        "recomputed": -0.04304351606190507
+        "recorded": -0.43319076658496686,
+        "recomputed": -0.4325765976968849
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "stop",
-        "recorded": 979.116809953962,
-        "recomputed": 979.1139042445592
+        "recorded": 338.28765563964845,
+        "recomputed": 338.2879414149693
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "target",
-        "recorded": 1160.9713361467634,
-        "recomputed": 1160.977147565569
+        "recorded": 370.7546447753906,
+        "recomputed": 370.75407322474894
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "risk",
-        "recorded": 60.61817539760045,
-        "recomputed": 60.621081107003306
+        "recorded": 10.822329711914051,
+        "recomputed": 10.822043936593218
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 980.3150024414062,
-          "atr14": 11.981924874441964,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
+          "opposingSwing": 338.70001220703125,
+          "atr14": 4.123565673828125,
+          "signalCompletedAt": "2026-10-22T20:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 980.3150024414062,
-          "atr14": 12.010981968470983,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
+          "opposingSwing": 338.70001220703125,
+          "atr14": 4.120707920619419,
+          "signalCompletedAt": "2026-10-22T20:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        }
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "stop",
+        "recorded": 1103.81906476702,
+        "recomputed": 1103.819100516183
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "target",
+        "recorded": 1301.4917532784598,
+        "recomputed": 1301.491681780134
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "risk",
+        "recorded": 65.89089617047989,
+        "recomputed": 65.89086042131703
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "signalSnapshot",
+        "recorded": {
+          "opposingSwing": 1105.469970703125,
+          "atr14": 16.509059361049108,
+          "signalCompletedAt": "2026-10-29T17:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "recomputed": {
+          "opposingSwing": 1105.469970703125,
+          "atr14": 16.508701869419642,
+          "signalCompletedAt": "2026-10-29T17:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       },
       {
         "type": "closed_outcome_revision",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
         "field": "R",
-        "recorded": 0.8892552265604617,
-        "recomputed": 0.8892126024893273
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
-        "field": "stop",
-        "recorded": 90.4623117174421,
-        "recomputed": 90.46224027361188
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
-        "field": "target",
-        "recorded": 106.19038205827985,
-        "recomputed": 106.1905249459403
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
-        "field": "risk",
-        "recorded": 5.242690113612582,
-        "recomputed": 5.242761557442805
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
-        "field": "signalSnapshot",
-        "recorded": {
-          "opposingSwing": 90.58000183105469,
-          "atr14": 1.176901136125837,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
-          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-        },
-        "recomputed": {
-          "opposingSwing": 90.58000183105469,
-          "atr14": 1.1776155744280135,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
-          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-        }
-      },
-      {
-        "type": "closed_outcome_revision",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
-        "field": "R",
-        "recorded": 0.44536294378361413,
-        "recomputed": 0.44535687476174574
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
-        "field": "stop",
-        "recorded": 427.84496002197267,
-        "recomputed": 427.8453885759626
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
-        "field": "target",
-        "recorded": 245.97008361816404,
-        "recomputed": 245.96922651018417
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
-        "field": "risk",
-        "recorded": 60.62495880126954,
-        "recomputed": 60.62538735525948
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
-        "field": "signalSnapshot",
-        "recorded": {
-          "opposingSwing": 426.5198974609375,
-          "atr14": 13.250625610351562,
-          "signalCompletedAt": "2026-11-04T18:30:00.000Z",
-          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-        },
-        "recomputed": {
-          "opposingSwing": 426.5198974609375,
-          "atr14": 13.254911150251116,
-          "signalCompletedAt": "2026-11-04T18:30:00.000Z",
-          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-        }
-      },
-      {
-        "type": "closed_outcome_revision",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
-        "field": "R",
-        "recorded": 0.2541032453282967,
-        "recomputed": 0.2541014491012639
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AVGO|2026-11-05T14:30:00.000Z|-1",
-        "field": "entry",
-        "recorded": 297.57000732421875,
-        "recomputed": 297.55999755859375
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AVGO|2026-11-05T14:30:00.000Z|-1",
-        "field": "target",
-        "recorded": 219.16468811035156,
-        "recomputed": 219.13465881347656
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AVGO|2026-11-05T14:30:00.000Z|-1",
-        "field": "risk",
-        "recorded": 39.202659606933594,
-        "recomputed": 39.212669372558594
+        "recorded": 0.6929642307725036,
+        "recomputed": 0.692964606741052
       }
     ],
     "legacyProvenanceUnknown": 1
@@ -7771,6 +7727,7 @@
           }
         },
         "entryObservationClass": "reconstructed",
+        "lifecycleRefreshSource": "recorded_immutable_fields",
         "reason": "max_positions"
       },
       {
@@ -7863,6 +7820,7 @@
           }
         },
         "entryObservationClass": "reconstructed",
+        "lifecycleRefreshSource": "recorded_immutable_fields",
         "reason": "max_positions"
       }
     ],
@@ -8219,8 +8177,8 @@
     "markedCurrentEquity": 981.5780140790191,
     "markedReturnPct": -0.018421985920980877,
     "markedObservation": {
-      "runKey": "smc-forward-expanded|us-75|47216098863|1",
-      "observedAt": "2026-12-03T22:20:15.588Z",
+      "runKey": "smc-forward-expanded|us-75|47327378770|1",
+      "observedAt": "2026-12-04T11:41:44.720Z",
       "quality": "fresh",
       "markedEquity": 981.5780140790191,
       "totalUnrealizedPnl": 3.2789918011272112,
@@ -9107,6 +9065,15 @@
       {
         "runKey": "smc-forward-expanded|us-75|47216098863|1",
         "observedAt": "2026-12-03T22:20:15.588Z",
+        "quality": "fresh",
+        "markedEquity": 981.5780140790191,
+        "totalUnrealizedPnl": 3.2789918011272112,
+        "missingSymbols": [],
+        "staleSymbols": []
+      },
+      {
+        "runKey": "smc-forward-expanded|us-75|47327378770|1",
+        "observedAt": "2026-12-04T11:41:44.720Z",
         "quality": "fresh",
         "markedEquity": 981.5780140790191,
         "totalUnrealizedPnl": 3.2789918011272112,
@@ -14715,6 +14682,7 @@
           }
         },
         "entryObservationClass": "reconstructed",
+        "lifecycleRefreshSource": "recorded_immutable_fields",
         "reason": "max_positions"
       },
       {
@@ -14807,6 +14775,7 @@
           }
         },
         "entryObservationClass": "reconstructed",
+        "lifecycleRefreshSource": "recorded_immutable_fields",
         "reason": "max_positions"
       }
     ]
@@ -19638,7 +19607,8 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     },
     {
       "symbol": "LMT",
@@ -19729,7 +19699,8 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     }
   ]
 }
