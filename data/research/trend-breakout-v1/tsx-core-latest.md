@@ -1,5 +1,5 @@
 # Trend Breakout V1 — tsx-core
-Generated: 2026-12-05T12:27:34.488Z; mode: forward_shadow.
+Generated: 2026-12-05T20:48:23.850Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 33; failed fetch/review symbols 0.
 Open 8; pending 1; closed 67; lifecycle reviews 0.
 Realized equity $958.14; marked equity $967.90; mark quality fresh.
