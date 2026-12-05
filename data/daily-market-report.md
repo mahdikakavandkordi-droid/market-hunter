@@ -1,20 +1,20 @@
 # Market Hunter — Daily Market Report
 
-**As of:** 2026-12-03 to 2026-12-04 (TSX 2026-12-04 · SP500 2026-12-04 · NASDAQ100 2026-12-04 · GOLD 2026-12-03 · SILVER 2026-12-03 · BTC 2026-12-04 · ETH 2026-12-04)
+**As of:** 2026-12-04
 
 ## Executive read
 
 - Mixed cross-market environment.
-- Completed-session dates differ by instrument: TSX 2026-12-04 · SP500 2026-12-04 · NASDAQ100 2026-12-04 · GOLD 2026-12-03 · SILVER 2026-12-03 · BTC 2026-12-04 · ETH 2026-12-04.
+- All tracked markets are aligned to 2026-12-04.
 - The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets.
 
 ## Key developments
 
+- **Context:** Gold: trend is strong near highs, but historical follow-through is not automatically stronger than baseline.
 - **Caution:** S&P 500: broader analog is usable, but the exact current setup has materially weaker recent follow-through.
 - **Watch:** Bitcoin: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now.
 - **Watch:** Ethereum: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now.
 - **Context:** Silver: trend is strong near highs, but historical follow-through is not automatically stronger than baseline.
-- **Context:** Gold: trend is strong near highs, but historical follow-through is not automatically stronger than baseline.
 
 ## Group read
 
@@ -28,11 +28,11 @@
 
 ## What to watch next
 
+- **Gold:** bullish continuation above 4097.2 · trend warning near 3778.38 · structure risk below 3594.8.
 - **S&P 500:** bullish continuation above 7415.64 · trend warning near 7358 · structure risk below 6970.11.
 - **Bitcoin:** bullish continuation above 61417.13 · trend warning near 59856.11 · structure risk below 57809.56.
 - **Ethereum:** bullish continuation above 1722.61 · trend warning near 1687.51 · structure risk below 1603.61.
-- **Silver:** bullish continuation above 53.21 · trend warning near 46.3 · structure risk below 40.05.
-- **TSX Composite:** bullish continuation above 35502.8 · trend warning near 35093.9 · structure risk below 35397.4.
+- **Silver:** bullish continuation above 53.21 · trend warning near 45.97 · structure risk below 42.
 
 ## Market detail
 
@@ -62,20 +62,20 @@
 - **Watch next:** bullish continuation above 27749.35 · trend warning near 27115.18 · structure risk below 26606.43.
 
 ### Gold
-- **State:** Strong Bear / Breakout / Near High
-- **Returns:** 1D +2.5% · 5D +6.7% · 20D -7.4% · 60D -15.5%
-- **Historical read:** 5 sessions: Mixed · 10: Mixed · 20: Supportive
-- **Framing:** Two-sided / evidence mixed
-- **Outlook:** Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast.
-- **Watch next:** bullish continuation above 4097.2 · trend warning near 3794.89 · structure risk below 3502.9.
+- **State:** Bear / Breakout / Near High
+- **Returns:** 1D +0.3% · 5D +4% · 20D -8% · 60D -14.2%
+- **Historical read:** 5 sessions: Cautious · 10: Cautious · 20: Cautious
+- **Framing:** Historical analogs cautious
+- **Outlook:** Current analogs have historically underperformed this market's baseline across the tested horizons.
+- **Watch next:** bullish continuation above 4097.2 · trend warning near 3778.38 · structure risk below 3594.8.
 
 ### Silver
 - **State:** Strong Bear / Breakout / Near High
-- **Returns:** 1D +3.8% · 5D +14.7% · 20D -11.9% · 60D -32.4%
+- **Returns:** 1D -0.5% · 5D +5.8% · 20D -12.5% · 60D -28.9%
 - **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Supportive
 - **Framing:** Historical analogs supportive
 - **Outlook:** Current analogs have historically outperformed this market's baseline across the tested horizons.
-- **Watch next:** bullish continuation above 53.21 · trend warning near 46.3 · structure risk below 40.05.
+- **Watch next:** bullish continuation above 53.21 · trend warning near 45.97 · structure risk below 42.
 
 ### Bitcoin
 - **State:** Strong Bear / Weakening
