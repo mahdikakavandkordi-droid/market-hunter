@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-04T19:50:42.946Z; mode: forward_shadow.
+Generated: 2026-12-05T02:35:57.998Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
 Open 15; pending 0; closed 91; lifecycle reviews 0.
-Realized equity $930.58; marked equity $994.33; mark quality fresh.
+Realized equity $930.58; marked equity $1072.31; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -15,21 +15,21 @@ Realized equity $930.58; marked equity $994.33; mark quality fresh.
 
 ## Positions
 
-- XRP-USD: Short open; entry 0.9362999796867371; current stop 0.8868000422205244; provenance prospective; gap none
-- BTC-USD: Short open; entry 60620.3203125; current stop 56306.93610491071; provenance prospective; gap none
-- LINK-USD: Short open; entry 8.843000411987305; current stop 8.907214164733887; provenance prospective; gap none
-- ADA-USD: Short open; entry 0.14077000319957733; current stop 0.14761000445910863; provenance prospective; gap none
-- AVAX-USD: Short open; entry 6.236000061035156; current stop 6.5035713740757535; provenance prospective; gap none
-- BCH-USD: Short open; entry 207.8000030517578; current stop 217.11571611676897; provenance prospective; gap none
-- BNB-USD: Short open; entry 518.7000122070312; current stop 537.0414428710938; provenance prospective; gap none
-- DOGE-USD: Short open; entry 0.05632999911904335; current stop 0.05873571336269379; provenance prospective; gap none
-- DOT-USD: Short open; entry 0.6396999955177307; current stop 0.6721999858106886; provenance prospective; gap none
-- ETH-USD: Short open; entry 1612.699951171875; current stop 1681.312779017857; provenance prospective; gap none
-- LTC-USD: Short open; entry 40.104000091552734; current stop 41.75185939243862; provenance prospective; gap none
-- SHIB-USD: Short open; entry 0.0000035000000480067683; current stop 0.0000036357142627301594; provenance prospective; gap none
-- SOL-USD: Short open; entry 68.66999816894531; current stop 71.89571489606585; provenance prospective; gap none
-- TRX-USD: Short open; entry 0.2825750708580017; current stop 0.2854395317179816; provenance prospective; gap none
-- XLM-USD: Short open; entry 0.11678499728441238; current stop 0.12147271526711327; provenance prospective; gap none
+- XRP-USD: Short open; entry 0.9362999796867371; current stop 0.848378619977406; provenance prospective; gap none
+- BTC-USD: Short open; entry 60620.3203125; current stop 53829.40122767857; provenance prospective; gap none
+- LINK-USD: Short open; entry 8.843000411987305; current stop 8.682000364576067; provenance prospective; gap none
+- ADA-USD: Short open; entry 0.14077000319957733; current stop 0.1425607071391174; provenance prospective; gap none
+- AVAX-USD: Short open; entry 6.236000061035156; current stop 6.313499620982578; provenance prospective; gap none
+- BCH-USD: Short open; entry 207.8000030517578; current stop 204.4114259992327; provenance prospective; gap none
+- BNB-USD: Short open; entry 518.7000122070312; current stop 498.20501708984375; provenance prospective; gap none
+- DOGE-USD: Short open; entry 0.05632999911904335; current stop 0.055099996338997564; provenance prospective; gap none
+- DOT-USD: Short open; entry 0.6396999955177307; current stop 0.62049999833107; provenance prospective; gap none
+- ETH-USD: Short open; entry 1612.699951171875; current stop 1628.5550275530134; provenance prospective; gap none
+- LTC-USD: Short open; entry 40.104000091552734; current stop 38.625501905168804; provenance prospective; gap none
+- SHIB-USD: Short open; entry 0.0000035000000480067683; current stop 0.0000034049999158014543; provenance prospective; gap none
+- SOL-USD: Short open; entry 68.66999816894531; current stop 67.96642739432198; provenance prospective; gap none
+- TRX-USD: Short open; entry 0.2825750708580017; current stop 0.2763714960643223; provenance prospective; gap none
+- XLM-USD: Short open; entry 0.11678499728441238; current stop 0.11796686479023524; provenance prospective; gap none
 
 ## Common-window comparison
 

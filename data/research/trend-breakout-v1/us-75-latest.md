@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-04T19:50:42.946Z; mode: forward_shadow.
+Generated: 2026-12-05T02:35:57.998Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
 Open 25; pending 2; closed 118; lifecycle reviews 27.
-Realized equity $1032.07; marked equity $1011.26; mark quality fresh.
+Realized equity $1032.07; marked equity $1011.79; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
