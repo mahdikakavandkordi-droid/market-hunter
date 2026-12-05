@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-04T11:36:29.559Z
+Generated: 2026-12-05T04:35:23.758Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -33,8 +33,8 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 2; reconstructed entries: 14; pending signals: 0.
-This run discrepancies: 10; prior records not re-observed: 1; candle/data diagnostics: 1.
+Prospective entries: 2; reconstructed entries: 14; pending signals: 1.
+This run discrepancies: 15; prior records not re-observed: 1; candle/data diagnostics: 1.
 
 ### Performance by evidence provenance
 
