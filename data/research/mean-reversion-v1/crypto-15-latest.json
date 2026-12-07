@@ -2,13 +2,13 @@
   "version": "mean-reversion-v1",
   "mode": "forward_shadow",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "generatedAt": "2026-12-07T00:41:07.586Z",
+  "generatedAt": "2026-12-07T09:00:01.388Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "cohort": "crypto-15",
   "universe": 15,
   "failures": [
     {
-      "symbol": "BTC-USD",
+      "symbol": "BNB-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -16,7 +16,7 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "BNB-USD",
+      "symbol": "BTC-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -24,19 +24,15 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "TRX-USD",
-      "error": "invalid_source_quotes_require_review"
-    },
-    {
       "symbol": "SOL-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "DOGE-USD",
+      "symbol": "LINK-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "LINK-USD",
+      "symbol": "DOGE-USD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -62,14 +58,50 @@
     {
       "symbol": "SHIB-USD",
       "error": "invalid_source_quotes_require_review"
+    }
+  ],
+  "diagnostics": [
+    {
+      "symbol": "TRX-USD",
+      "type": "incomplete_or_missing_crypto_bar",
+      "bucket": 1796630400000,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1
+      ]
     },
     {
       "symbol": "DOT-USD",
-      "error": "invalid_source_quotes_require_review"
+      "type": "incomplete_or_missing_crypto_bar",
+      "bucket": 1796630400000,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1
+      ]
     }
   ],
-  "diagnostics": [],
-  "inputs": [],
+  "inputs": [
+    {
+      "symbol": "TRX-USD",
+      "sha256": "a85e29671ce5d0881544aa34c5056550b285f9fa50ab9ff63afa0f0af2bf7c6d"
+    },
+    {
+      "symbol": "DOT-USD",
+      "sha256": "dba7ab83eb85e9f54e16f8a3a893a2f3c07a3324b8166fc8d7c64a7ebf9a354f"
+    }
+  ],
   "trades": [
     {
       "symbol": "BNB-USD",
@@ -1164,8 +1196,8 @@
     "markedCurrentEquity": 926.2245806797471,
     "markedReturnPct": -0.07377541932025289,
     "markedObservation": {
-      "runKey": "mean-reversion-v1|47723950030|1",
-      "observedAt": "2026-12-07T00:41:07.586Z",
+      "runKey": "mean-reversion-v1|47785443368|1",
+      "observedAt": "2026-12-07T09:00:01.388Z",
       "quality": "fresh",
       "markedEquity": 926.2245806797471,
       "totalUnrealizedPnl": 0,
@@ -3929,6 +3961,15 @@
         "totalUnrealizedPnl": 0,
         "missingSymbols": [],
         "staleSymbols": []
+      },
+      {
+        "runKey": "mean-reversion-v1|47785443368|1",
+        "observedAt": "2026-12-07T09:00:01.388Z",
+        "quality": "fresh",
+        "markedEquity": 926.2245806797471,
+        "totalUnrealizedPnl": 0,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T20:32:03.844Z",
@@ -4919,44 +4960,44 @@
     ]
   },
   "comparison": {
-    "trendLedgerAsOf": "2026-12-06T19:28:03.123Z",
+    "trendLedgerAsOf": "2026-12-07T01:24:53.133Z",
     "trendStale": false,
     "trend": {
       "raw": {
-        "n": 94,
-        "wr": 0.2978723404255319,
-        "pf": 1.3315316443637468,
-        "avgR": 0.1871059629810704,
-        "sumR": 17.58796052022062,
+        "n": 95,
+        "wr": 0.30526315789473685,
+        "pf": 1.387403550476445,
+        "avgR": 0.21633684198490585,
+        "sumR": 20.551999988566056,
         "maxDD": -35.05523744624212
       },
       "afterCost": {
-        "n": 94,
-        "wr": 0.2872340425531915,
-        "pf": 1.228689358069141,
-        "avgR": 0.1371059629810703,
-        "sumR": 12.887960520220608,
+        "n": 95,
+        "wr": 0.29473684210526313,
+        "pf": 1.2803972923352718,
+        "avgR": 0.16633684198490575,
+        "sumR": 15.801999988566045,
         "maxDD": -37.95523744624214
       },
       "provenance": {
         "prospective": {
           "raw": {
-            "n": 94,
-            "wr": 0.2978723404255319,
-            "pf": 1.3315316443637468,
-            "avgR": 0.1871059629810704,
-            "sumR": 17.58796052022062,
+            "n": 95,
+            "wr": 0.30526315789473685,
+            "pf": 1.387403550476445,
+            "avgR": 0.21633684198490585,
+            "sumR": 20.551999988566056,
             "maxDD": -35.05523744624212
           },
           "afterCost": {
-            "n": 94,
-            "wr": 0.2872340425531915,
-            "pf": 1.228689358069141,
-            "avgR": 0.1371059629810703,
-            "sumR": 12.887960520220608,
+            "n": 95,
+            "wr": 0.29473684210526313,
+            "pf": 1.2803972923352718,
+            "avgR": 0.16633684198490575,
+            "sumR": 15.801999988566045,
             "maxDD": -37.95523744624214
           },
-          "open": 12
+          "open": 11
         },
         "reconstructed": {
           "raw": {
@@ -5525,8 +5566,8 @@
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|47723950030|1",
-          "observedAt": "2026-12-07T00:41:07.586Z",
+          "runKey": "mean-reversion-v1|47785443368|1",
+          "observedAt": "2026-12-07T09:00:01.388Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
@@ -5571,11 +5612,11 @@
                 "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
               },
               "entryObservationClass": "prospective",
-              "currentStop": 49694.374720982145,
+              "currentStop": 49575.09877232143,
               "bestClose": 42213.87890625,
-              "holdingBars": 32,
+              "holdingBars": 33,
               "entryObservedAt": "2026-12-02T00:11:09.849Z",
-              "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+              "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
               "accountEquityBefore": 923.4097861623178,
               "notional": 230.85244654057945,
               "allocationPct": 0.25,
@@ -5627,9 +5668,9 @@
               "entryObservationClass": "prospective",
               "currentStop": 8.039714676993235,
               "bestClose": 6.954999923706055,
-              "holdingBars": 22,
+              "holdingBars": 23,
               "entryObservedAt": "2026-12-03T21:42:33.303Z",
-              "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+              "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
               "accountEquityBefore": 930.5752031814768,
               "notional": 206.1686665630193,
               "allocationPct": 0.22154971017727962,
@@ -5681,9 +5722,9 @@
               "entryObservationClass": "prospective",
               "currentStop": 0.1350249930151871,
               "bestClose": 0.1163799986243248,
-              "holdingBars": 16,
+              "holdingBars": 17,
               "entryObservedAt": "2026-12-04T11:11:06.835Z",
-              "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+              "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
               "accountEquityBefore": 930.5752031814768,
               "notional": 191.51615527374963,
               "allocationPct": 0.20580406034782442,
@@ -5735,9 +5776,9 @@
               "entryObservationClass": "prospective",
               "currentStop": 5.918571369988578,
               "bestClose": 5.138999938964844,
-              "holdingBars": 16,
+              "holdingBars": 17,
               "entryObservedAt": "2026-12-04T11:11:06.835Z",
-              "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+              "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
               "accountEquityBefore": 930.5752031814768,
               "notional": 216.87926698468698,
               "allocationPct": 0.23305936612453676,
@@ -5759,8 +5800,8 @@
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|47723950030|1",
-            "observedAt": "2026-12-07T00:41:07.586Z",
+            "runKey": "mean-reversion-v1|47785443368|1",
+            "observedAt": "2026-12-07T09:00:01.388Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
@@ -5773,7 +5814,7 @@
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-07T00:41:07.586Z",
+        "markedSeriesCoverageStartAt": "2026-12-07T09:00:01.388Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
@@ -9127,11 +9168,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 49694.374720982145,
+            "currentStop": 49575.09877232143,
             "bestClose": 42213.87890625,
-            "holdingBars": 32,
+            "holdingBars": 33,
             "entryObservedAt": "2026-12-02T00:11:09.849Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 923.4097861623178,
             "notional": 230.85244654057945,
             "allocationPct": 0.25,
@@ -9178,9 +9219,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 8.039714676993235,
             "bestClose": 6.954999923706055,
-            "holdingBars": 22,
+            "holdingBars": 23,
             "entryObservedAt": "2026-12-03T21:42:33.303Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 930.5752031814768,
             "notional": 206.1686665630193,
             "allocationPct": 0.22154971017727962,
@@ -9227,9 +9268,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.1350249930151871,
             "bestClose": 0.1163799986243248,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 930.5752031814768,
             "notional": 191.51615527374963,
             "allocationPct": 0.20580406034782442,
@@ -9276,9 +9317,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 5.918571369988578,
             "bestClose": 5.138999938964844,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 930.5752031814768,
             "notional": 216.87926698468698,
             "allocationPct": 0.23305936612453676,
@@ -9325,11 +9366,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 49694.374720982145,
+            "currentStop": 49575.09877232143,
             "bestClose": 42213.87890625,
-            "holdingBars": 32,
+            "holdingBars": 33,
             "entryObservedAt": "2026-12-02T00:11:09.849Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 923.4097861623178,
             "notional": 230.85244654057945,
             "allocationPct": 0.25,
@@ -9381,9 +9422,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 8.039714676993235,
             "bestClose": 6.954999923706055,
-            "holdingBars": 22,
+            "holdingBars": 23,
             "entryObservedAt": "2026-12-03T21:42:33.303Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 930.5752031814768,
             "notional": 206.1686665630193,
             "allocationPct": 0.22154971017727962,
@@ -9435,9 +9476,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.1350249930151871,
             "bestClose": 0.1163799986243248,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 930.5752031814768,
             "notional": 191.51615527374963,
             "allocationPct": 0.20580406034782442,
@@ -9489,9 +9530,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 5.918571369988578,
             "bestClose": 5.138999938964844,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "accountEquityBefore": 930.5752031814768,
             "notional": 216.87926698468698,
             "allocationPct": 0.23305936612453676,
@@ -11243,7 +11284,7 @@
             "symbol": "BCH-USD",
             "signalT": "2026-12-03T04:00:00.000Z",
             "dir": -1,
-            "status": "open",
+            "status": "closed",
             "signalSnapshot": {
               "signalCompletedAt": "2026-12-03T08:00:00.000Z",
               "dailyAsOf": "2026-12-02",
@@ -11259,8 +11300,8 @@
             "stop": 217.11571611676897,
             "target": null,
             "risk": 9.315713065011161,
-            "R": null,
-            "exitT": null,
+            "R": 2.964039468345437,
+            "exitT": "2026-12-06T20:00:00.000Z",
             "decisionId": "BCH-USD|2026-12-03T04:00:00.000Z|-1",
             "historicalDiagnostic": false,
             "decisionAvailableAt": "2026-12-03T21:42:33.303Z",
@@ -11273,9 +11314,18 @@
             "entryObservationClass": "prospective",
             "currentStop": 180.1878618512835,
             "bestClose": 151.57000732421875,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
+            "exitPriceAssumed": 180.1878618512835,
+            "exitTimeConvention": "bar_end",
+            "exitReason": "trailing_or_initial_stop",
+            "executionAudit": {
+              "gapThroughStop": false,
+              "gapFillAssumption": "boundary stop / completed time-exit close",
+              "exitBarStartT": "2026-12-06T16:00:00.000Z",
+              "exitBarEndT": "2026-12-06T20:00:00.000Z"
+            },
             "reason": "max_positions"
           },
           {
@@ -11310,11 +11360,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 477.77645220075334,
+            "currentStop": 477.356447492327,
             "bestClose": 412.8500061035156,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11351,9 +11401,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.050094284383313994,
             "bestClose": 0.04222999885678291,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11390,9 +11440,9 @@
             "entryObservationClass": "prospective",
             "currentStop": 0.5652357233422143,
             "bestClose": 0.4779999852180481,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11427,11 +11477,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 1494.3270961216517,
+            "currentStop": 1489.919198172433,
             "bestClose": 1286.22998046875,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11466,11 +11516,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 36.34671497344971,
+            "currentStop": 36.298503467014854,
             "bestClose": 31.398000717163086,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11553,11 +11603,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 63.2799985068185,
+            "currentStop": 63.17713982718331,
             "bestClose": 54.099998474121094,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11592,11 +11642,11 @@
               "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
             },
             "entryObservationClass": "prospective",
-            "currentStop": 0.26646908053330015,
+            "currentStop": 0.266044231397765,
             "bestClose": 0.25464338064193726,
-            "holdingBars": 16,
+            "holdingBars": 17,
             "entryObservedAt": "2026-12-04T11:11:06.835Z",
-            "lastEvaluatedEndT": "2026-12-06T16:00:00.000Z",
+            "lastEvaluatedEndT": "2026-12-06T20:00:00.000Z",
             "reason": "max_positions"
           },
           {
@@ -11651,8 +11701,8 @@
       }
     },
     "commonStart": "2026-10-04T20:24:23.948534+00:00",
-    "smcLedgerAsOf": "2026-12-06T07:23:49.719Z",
-    "smcStale": true,
+    "smcLedgerAsOf": "2026-12-07T07:58:11.053Z",
+    "smcStale": false,
     "description": "New entries in the common forward window only; existing SMC and Trend positions before launch are excluded. Baseline source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules and holding horizons. Comparisons include newly entered positions only, even if the baseline signal predates launch; they are parallel observational evidence, not matched-price replay.",
     "smc": {
       "raw": {
@@ -12098,8 +12148,8 @@
         "markedCurrentEquity": 1057.6865947003496,
         "markedReturnPct": 0.057686594700349536,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|47723950030|1",
-          "observedAt": "2026-12-07T00:41:07.586Z",
+          "runKey": "mean-reversion-v1|47785443368|1",
+          "observedAt": "2026-12-07T09:00:01.388Z",
           "quality": "fresh",
           "markedEquity": 1057.6865947003496,
           "totalUnrealizedPnl": 0,
@@ -12110,8 +12160,8 @@
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|47723950030|1",
-            "observedAt": "2026-12-07T00:41:07.586Z",
+            "runKey": "mean-reversion-v1|47785443368|1",
+            "observedAt": "2026-12-07T09:00:01.388Z",
             "quality": "fresh",
             "markedEquity": 1057.6865947003496,
             "totalUnrealizedPnl": 0,
@@ -12119,8 +12169,8 @@
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-07T00:41:07.586Z",
-        "firstCompleteMarkedEquityAt": "2026-12-07T00:41:07.586Z",
+        "markedSeriesCoverageStartAt": "2026-12-07T09:00:01.388Z",
+        "firstCompleteMarkedEquityAt": "2026-12-07T09:00:01.388Z",
         "markedObservedMaxDrawdownPct": 0,
         "costAccounting": {
           "closedTradeCostR": 0.05,
