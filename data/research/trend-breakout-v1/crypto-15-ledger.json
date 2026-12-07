@@ -1,7 +1,7 @@
 {
   "version": "trend-breakout-v1",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "updatedAt": "2026-12-07T10:19:12.778Z",
+  "updatedAt": "2026-12-07T23:58:24.920Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "trades": [
     {
@@ -4332,7 +4332,7 @@
       "symbol": "BTC-USD",
       "signalT": "2026-11-30T16:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-11-30T20:00:00.000Z",
         "dailyAsOf": "2026-11-29",
@@ -4348,8 +4348,8 @@
       "stop": 62477.77399553572,
       "target": null,
       "risk": 1857.4536830357142,
-      "R": null,
-      "exitT": null,
+      "R": 6.809828403118831,
+      "exitT": "2026-12-07T12:00:00.000Z",
       "decisionId": "BTC-USD|2026-11-30T16:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-01T04:52:31.805Z",
@@ -4362,9 +4362,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 47971.37946428571,
       "bestClose": 42213.87890625,
-      "holdingBars": 36,
+      "holdingBars": 37,
       "entryObservedAt": "2026-12-02T00:11:09.849Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T12:00:00.000Z",
+      "exitPriceAssumed": 47971.37946428571,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-12-07T08:00:00.000Z",
+        "exitBarEndT": "2026-12-07T12:00:00.000Z"
+      }
     },
     {
       "symbol": "LINK-USD",
@@ -4398,17 +4407,17 @@
         "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
       },
       "entryObservationClass": "prospective",
-      "currentStop": 7.775500127247402,
+      "currentStop": 7.684000015258789,
       "bestClose": 6.954999923706055,
-      "holdingBars": 26,
+      "holdingBars": 29,
       "entryObservedAt": "2026-12-03T21:42:33.303Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T20:00:00.000Z"
     },
     {
       "symbol": "ADA-USD",
       "signalT": "2026-12-03T04:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-03T08:00:00.000Z",
         "dailyAsOf": "2026-12-02",
@@ -4424,8 +4433,8 @@
       "stop": 0.14761000445910863,
       "target": null,
       "risk": 0.006840001259531293,
-      "R": null,
-      "exitT": null,
+      "R": 1.5423984329508558,
+      "exitT": "2026-12-07T12:00:00.000Z",
       "decisionId": "ADA-USD|2026-12-03T04:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-03T21:42:33.303Z",
@@ -4438,15 +4447,24 @@
       "entryObservationClass": "prospective",
       "currentStop": 0.1299957090190479,
       "bestClose": 0.1163799986243248,
-      "holdingBars": 20,
+      "holdingBars": 21,
       "entryObservedAt": "2026-12-04T11:11:06.835Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T12:00:00.000Z",
+      "exitPriceAssumed": 0.13021999597549438,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "stop_gap_open",
+      "executionAudit": {
+        "gapThroughStop": true,
+        "gapFillAssumption": "adverse observed open",
+        "exitBarStartT": "2026-12-07T08:00:00.000Z",
+        "exitBarEndT": "2026-12-07T12:00:00.000Z"
+      }
     },
     {
       "symbol": "AVAX-USD",
       "signalT": "2026-12-03T04:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-03T08:00:00.000Z",
         "dailyAsOf": "2026-12-02",
@@ -4462,8 +4480,8 @@
       "stop": 6.5035713740757535,
       "target": null,
       "risk": 0.2675713130405971,
-      "R": null,
-      "exitT": null,
+      "R": 1.7116938953615664,
+      "exitT": "2026-12-07T12:00:00.000Z",
       "decisionId": "AVAX-USD|2026-12-03T04:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-03T21:42:33.303Z",
@@ -4476,9 +4494,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 5.713714259011405,
       "bestClose": 5.138999938964844,
-      "holdingBars": 20,
+      "holdingBars": 21,
       "entryObservedAt": "2026-12-04T11:11:06.835Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T12:00:00.000Z",
+      "exitPriceAssumed": 5.7779998779296875,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "stop_gap_open",
+      "executionAudit": {
+        "gapThroughStop": true,
+        "gapFillAssumption": "adverse observed open",
+        "exitBarStartT": "2026-12-07T08:00:00.000Z",
+        "exitBarEndT": "2026-12-07T12:00:00.000Z"
+      }
     },
     {
       "symbol": "BCH-USD",
@@ -4531,7 +4558,7 @@
       "symbol": "BNB-USD",
       "signalT": "2026-12-03T04:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-03T08:00:00.000Z",
         "dailyAsOf": "2026-12-02",
@@ -4547,8 +4574,8 @@
       "stop": 537.0414428710938,
       "target": null,
       "risk": 18.3414306640625,
-      "R": null,
-      "exitT": null,
+      "R": 3.0711899263242666,
+      "exitT": "2026-12-07T12:00:00.000Z",
       "decisionId": "BNB-USD|2026-12-03T04:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-03T21:42:33.303Z",
@@ -4561,9 +4588,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 458.30430385044644,
       "bestClose": 412.8500061035156,
-      "holdingBars": 20,
+      "holdingBars": 21,
       "entryObservedAt": "2026-12-04T11:11:06.835Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T12:00:00.000Z",
+      "exitPriceAssumed": 462.3699951171875,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "stop_gap_open",
+      "executionAudit": {
+        "gapThroughStop": true,
+        "gapFillAssumption": "adverse observed open",
+        "exitBarStartT": "2026-12-07T08:00:00.000Z",
+        "exitBarEndT": "2026-12-07T12:00:00.000Z"
+      }
     },
     {
       "symbol": "DOGE-USD",
@@ -4644,11 +4680,11 @@
         "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
       },
       "entryObservationClass": "prospective",
-      "currentStop": 0.5355785829680306,
+      "currentStop": 0.5301143037421363,
       "bestClose": 0.4779999852180481,
-      "holdingBars": 20,
+      "holdingBars": 23,
       "entryObservedAt": "2026-12-04T11:11:06.835Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T20:00:00.000Z"
     },
     {
       "symbol": "ETH-USD",
@@ -4701,7 +4737,7 @@
       "symbol": "LTC-USD",
       "signalT": "2026-12-02T20:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-03T00:00:00.000Z",
         "dailyAsOf": "2026-12-01",
@@ -4717,8 +4753,8 @@
       "stop": 41.75185939243862,
       "target": null,
       "risk": 1.6478593008858817,
-      "R": null,
-      "exitT": null,
+      "R": 2.999043267903176,
+      "exitT": "2026-12-07T12:00:00.000Z",
       "decisionId": "LTC-USD|2026-12-02T20:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-03T21:42:33.303Z",
@@ -4731,9 +4767,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 35.009575026375906,
       "bestClose": 31.398000717163086,
-      "holdingBars": 20,
+      "holdingBars": 21,
       "entryObservedAt": "2026-12-04T11:11:06.835Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T12:00:00.000Z",
+      "exitPriceAssumed": 35.1619987487793,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "stop_gap_open",
+      "executionAudit": {
+        "gapThroughStop": true,
+        "gapFillAssumption": "adverse observed open",
+        "exitBarStartT": "2026-12-07T08:00:00.000Z",
+        "exitBarEndT": "2026-12-07T12:00:00.000Z"
+      }
     },
     {
       "symbol": "SHIB-USD",
@@ -4786,7 +4831,7 @@
       "symbol": "SOL-USD",
       "signalT": "2026-12-03T04:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-03T08:00:00.000Z",
         "dailyAsOf": "2026-12-02",
@@ -4802,8 +4847,8 @@
       "stop": 71.89571489606585,
       "target": null,
       "risk": 3.2257167271205356,
-      "R": null,
-      "exitT": null,
+      "R": 2.1762594911217974,
+      "exitT": "2026-12-07T12:00:00.000Z",
       "decisionId": "SOL-USD|2026-12-03T04:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-03T21:42:33.303Z",
@@ -4816,9 +4861,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 60.79213959830148,
       "bestClose": 54.099998474121094,
-      "holdingBars": 20,
+      "holdingBars": 21,
       "entryObservedAt": "2026-12-04T11:11:06.835Z",
-      "lastEvaluatedEndT": "2026-12-07T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-07T12:00:00.000Z",
+      "exitPriceAssumed": 61.650001525878906,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "stop_gap_open",
+      "executionAudit": {
+        "gapThroughStop": true,
+        "gapFillAssumption": "adverse observed open",
+        "exitBarStartT": "2026-12-07T08:00:00.000Z",
+        "exitBarEndT": "2026-12-07T12:00:00.000Z"
+      }
     },
     {
       "symbol": "TRX-USD",
@@ -6937,6 +6991,12 @@
     {
       "runKey": "trend-breakout-v1|47798793054|1",
       "observedAt": "2026-12-07T10:19:12.778Z",
+      "failures": [],
+      "diagnosticCount": 30
+    },
+    {
+      "runKey": "trend-breakout-v1|47949291158|1",
+      "observedAt": "2026-12-07T23:58:24.920Z",
       "failures": [],
       "diagnosticCount": 30
     }
@@ -9801,6 +9861,15 @@
       "quality": "fresh",
       "markedEquity": 1037.7204853632222,
       "totalUnrealizedPnl": 107.14528218174547,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "trend-breakout-v1|47949291158|1",
+      "observedAt": "2026-12-07T23:58:24.920Z",
+      "quality": "fresh",
+      "markedEquity": 1039.7992589504063,
+      "totalUnrealizedPnl": 32.05722058417558,
       "missingSymbols": [],
       "staleSymbols": []
     }
