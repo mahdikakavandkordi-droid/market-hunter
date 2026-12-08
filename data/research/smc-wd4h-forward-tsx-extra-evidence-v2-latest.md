@@ -1,20 +1,20 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-05T04:45:11.037Z; forward start: 2026-10-01; universe: 37.
+Generated: 2026-12-08T08:37:48.460Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
 | Metric | Raw | +0.05R cost |
 |---|---:|---:|
-| Closed trades | 27 | 27 |
-| Win rate | 48.1% | 48.1% |
-| PF | 1.759 | 1.549 |
+| Closed trades | 28 | 28 |
+| Win rate | 50.0% | 50.0% |
+| PF | 1.787 | 1.569 |
 | Avg R | 0.232 | 0.182 |
 
 ## Realized vs marked paper account
 
 Realized-only equity $1029.34; return 2.9%; realized-event max DD -3.1%.
-Marked equity $1033.95; return 3.4%; observed marked max DD -3.2%; quality fresh.
+Marked equity $1033.71; return 3.4%; observed marked max DD -3.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:45.085Z; first complete marked-equity observation 2026-10-04T14:55:45.085Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,11 +23,12 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| QSR.TO | Long | 111.210 | 114.860 | fresh | $4.62 |
+| QSR.TO | Long | 111.210 | 114.330 | fresh | $3.95 |
+| GIL.TO | Short | 48.090 | 47.920 | fresh | $0.43 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 2; prospective 4; reconstructed 24; pending 0.
+Legacy provenance unknown 2; prospective 4; reconstructed 25; pending 0.
 This run discrepancies 9; prior not re-observed 0; candle/data diagnostics 4.
 
 ### Performance by evidence provenance
@@ -35,14 +36,14 @@ This run discrepancies 9; prior not re-observed 0; candle/data diagnostics 4.
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
 | prospective | 4 | 50.0% | 0.901 | 13.142 |
-| reconstructed | 21 | 47.6% | -0.009 | 0.977 |
+| reconstructed | 22 | 50.0% | -0.000 | 0.999 |
 | legacy unprovenanced | 2 | 50.0% | 0.748 | 4.290 |
 
 ## Momentum shadow (observational only)
 
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
-| high | 11 | 45.5% | 0.303 | 2.554 |
+| high | 12 | 50.0% | 0.292 | 2.636 |
 | medium | 11 | 54.5% | 0.236 | 1.709 |
 | low | 5 | 40.0% | -0.201 | 0.681 |
 | unavailable | 0 | n/a | n/a | n/a |
