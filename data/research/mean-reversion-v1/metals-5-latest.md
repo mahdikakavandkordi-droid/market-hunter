@@ -1,5 +1,5 @@
 # Mean Reversion V1 — metals-5
-Generated: 2026-12-08T08:37:58.822Z; mode: forward_shadow.
+Generated: 2026-12-08T20:55:02.654Z; mode: forward_shadow.
 Forward start: 2026-10-04T20:24:23.948534+00:00; universe 5; failed fetch/review symbols 5.
 Open 0; pending 0; closed 0; lifecycle reviews 0.
 Realized equity $1000.00; marked equity $1000.00; mark quality fresh.
@@ -18,7 +18,7 @@ Realized equity $1000.00; marked equity $1000.00; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-07T07:58:15.874Z; stale false. Trend ledger as of 2026-12-07T23:58:24.920Z; stale false.
+SMC ledger as of 2026-12-08T10:53:21.291Z; stale false. Trend ledger as of 2026-12-08T11:08:34.268Z; stale false.
 New entries in the common forward window only; existing SMC and Trend positions before launch are excluded. Baseline source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules and holding horizons. Comparisons include newly entered positions only, even if the baseline signal predates launch; they are parallel observational evidence, not matched-price replay.
 SMC closed 6; Trend closed 11; challenger closed 0. No winner is claimed from a small sample.
 
