@@ -1,7 +1,7 @@
 {
   "version": "trend-breakout-v1",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "updatedAt": "2026-12-08T11:08:34.268Z",
+  "updatedAt": "2026-12-08T22:33:37.039Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "trades": [
     {
@@ -4379,7 +4379,7 @@
       "symbol": "LINK-USD",
       "signalT": "2026-12-01T20:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-02T00:00:00.000Z",
         "dailyAsOf": "2026-11-30",
@@ -4395,8 +4395,8 @@
       "stop": 9.24214335850307,
       "target": null,
       "risk": 0.3991429465157645,
-      "R": null,
-      "exitT": null,
+      "R": 3.3895851722450114,
+      "exitT": "2026-12-08T12:00:00.000Z",
       "decisionId": "LINK-USD|2026-12-01T20:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-02T21:54:07.260Z",
@@ -4409,9 +4409,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 7.490071398871286,
       "bestClose": 6.954999923706055,
-      "holdingBars": 32,
+      "holdingBars": 33,
       "entryObservedAt": "2026-12-03T21:42:33.303Z",
-      "lastEvaluatedEndT": "2026-12-08T08:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-08T12:00:00.000Z",
+      "exitPriceAssumed": 7.490071398871286,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-12-08T08:00:00.000Z",
+        "exitBarEndT": "2026-12-08T12:00:00.000Z"
+      }
     },
     {
       "symbol": "ADA-USD",
@@ -7012,6 +7021,12 @@
     {
       "runKey": "trend-breakout-v1|48046674769|1",
       "observedAt": "2026-12-08T11:08:34.268Z",
+      "failures": [],
+      "diagnosticCount": 30
+    },
+    {
+      "runKey": "trend-breakout-v1|48177554442|1",
+      "observedAt": "2026-12-08T22:33:37.039Z",
       "failures": [],
       "diagnosticCount": 30
     }
@@ -9894,6 +9909,15 @@
       "quality": "fresh",
       "markedEquity": 1041.1748050214676,
       "totalUnrealizedPnl": 33.432766655236854,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "trend-breakout-v1|48177554442|1",
+      "observedAt": "2026-12-08T22:33:37.039Z",
+      "quality": "fresh",
+      "markedEquity": 1038.8193898682682,
+      "totalUnrealizedPnl": 0,
       "missingSymbols": [],
       "staleSymbols": []
     }
