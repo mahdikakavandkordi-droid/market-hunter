@@ -1,8 +1,8 @@
 {
   "version": "trend-daily-long-v1",
   "activatedAt": "2026-11-10T21:08:12.910Z",
-  "generatedAt": "2026-12-08T08:32:13.801Z",
-  "lastSession": "2026-12-07",
+  "generatedAt": "2026-12-09T06:55:31.648Z",
+  "lastSession": "2026-12-08",
   "config": {
     "version": "trend-daily-long-v1",
     "symbols": [
@@ -42,19 +42,19 @@
   "configHash": "454aca05a8de4b5fbd7d9c49ec1fe8b3248374f0128fb282b5a93d9a82e42156",
   "failures": [],
   "inputs": {
-    "AMZN": "e23d00ea40a785a3eac3e515b003352685aeff32f8715610de322ee2575a1615",
-    "GOOGL": "1d97228d0857a5670c74d46c73eeb2b5149c96161d66f5bf1139f6e49e515df6",
-    "MSFT": "3a5ad2ec7312c99dda77c4c095cb8bc9d3ac4cd0470773dc60dbba6561f1b7db",
-    "AAPL": "2bdae3d82ae6a8890e241b2e82bbb19b49ba52288f47e540c8ebd5d82df41b37",
-    "META": "6a19481ad1c02e80d3e6533d7a7b4ef8fb38dba9cde394e008f7408997e3ea83",
-    "JPM": "5b2e7f7de9e0580bdea24b5e46673cfdcd8e65e8d066b0b50114dd07dc1ef933",
-    "NVDA": "2b6a7ff7e3dd906c8f4f95cc63720de1390a399078f5bfa25bf03124b1781aea",
-    "XOM": "a3447c4f3cc245e00b9e077e3b315b745de6f884d9f562e024a5b48930b8d579",
-    "JNJ": "2a02e6156e8dd274ecf346ac5c5a29b1a05a717e724a9b0f139ba955dc1a0a78",
-    "COST": "90fbe69d9131dc4622ab79278508ce16dbd8801b1ac77b778881eaa856edb0a7",
-    "NEE": "633afe37f2c4f1d73d523e61ae219c448dec71f118194f5ec7a75c3fad2a817f",
-    "CAT": "2af428c7792457742641cfaee0d7682c6da792e5271f6e25c116cf391d0681d0",
-    "SPY": "99373800a7e2cfd361fd21b35c709d36369eee2ddfdb64111f0cb33e4837f4fc"
+    "AMZN": "6b09261ca241e4ebd6a2302539f4ee08a32d8b900d78a76ee525ebaefc7ab615",
+    "GOOGL": "f4836d176728e964064cb3aa504b33a6ccb95ef7daf53847d7d99250edcc70d4",
+    "MSFT": "9128a6cbe377f2d61a1586b4769971c82c4fb13f69f2d02afdca70d18fe15377",
+    "AAPL": "ee1b0a4ac51939c8296e7fa29cab7aa9a81c9cc2876c6a51fe3c10fe03536fb8",
+    "META": "d14720c36c3149dfa5e92fb8207e73a4e9c5e568b7cd89c2150e45e745792413",
+    "NVDA": "0a97bb8101f8dff6327e867f48ea575ef9e84e3fce95562b235ae797d133de11",
+    "JPM": "786908dbb7e70fcbbd1edc6a1e99b5b75074b61156d02babe5da9ab43781c83c",
+    "XOM": "e9a1f81423ef388c9b7e560d3c73a53ea91b2c4a22fb9a0bca856099c0c80a0f",
+    "COST": "65736233b8dd78aa97d134fa4370e90711f308d6b337dd4cd63452dba11c27a7",
+    "JNJ": "9b0825041efdec77ae639ea2067fcf6facb9154c4e3dbb75c1eb417abcb87fb0",
+    "CAT": "6c9e01f95b7cdf149c2a6bcfd7431aeee7b3fdb167937294e973ab212e084eba",
+    "NEE": "9ddda2b1cfa76a8335e24cec14a3d8e3e94dd9c6e1faeef2ada7b4294fe6bf57",
+    "SPY": "44ee4027101dfcefcf27010a6abfadc55b47bc24771bb4c988371b333b56a3d1"
   },
   "assumptions": [
     "Paper account, USD, fully funded long stock positions.",
@@ -63,22 +63,37 @@
     "SPY buy-hold and daily-rebalanced 50% SPY/cash include distributions; cash interest zero.",
     "No signals from closes earlier than launch or missed collection sessions."
   ],
-  "sessions": 18,
+  "sessions": 19,
   "reviewPlan": {
     "firstReviewAfterSessions": 60,
     "minimumClosedTradesForComparison": 30
   },
   "benchmarks": {
-    "date": "2026-12-07",
-    "lastClose": 721.1400146484375,
-    "buyHold": 9491.057198057279,
-    "halfCash": 9748.439187069003
+    "date": "2026-12-08",
+    "lastClose": 724.3599853515625,
+    "buyHold": 9533.43582841844,
+    "halfCash": 9770.203121912406
   },
   "models": {
     "baseline": {
       "cash": 5982.415260284424,
-      "equity": 9923.175178497315,
-      "pending": [],
+      "equity": 9924.385169952393,
+      "pending": [
+        {
+          "id": "baseline|META|2026-12-08",
+          "symbol": "META",
+          "observedAt": "2026-12-09T06:55:31.648Z",
+          "snapshot": {
+            "date": "2026-12-08",
+            "close": 660.6199951171875,
+            "atr": 26.515703473772323,
+            "breakoutHigh": 659.1799926757812,
+            "dailySma": 627.1279476928711,
+            "relativeStrength": 0.08553914917603589
+          },
+          "status": "pending_entry"
+        }
+      ],
       "open": [
         {
           "id": "baseline|AAPL|2026-11-11",
@@ -102,9 +117,9 @@
           "stop": 338.8246089957101,
           "currentStop": 338.8246089957101,
           "bestClose": 358.5400085449219,
-          "barsHeld": 17,
-          "mark": 349.4599914550781,
-          "markDate": "2026-12-07"
+          "barsHeld": 18,
+          "mark": 354.04998779296875,
+          "markDate": "2026-12-08"
         },
         {
           "id": "baseline|COST|2026-11-11",
@@ -128,9 +143,9 @@
           "stop": 1053.3409991280691,
           "currentStop": 1062.2213832310267,
           "bestClose": 1113.739990234375,
-          "barsHeld": 17,
-          "mark": 1096.72998046875,
-          "markDate": "2026-12-07"
+          "barsHeld": 18,
+          "mark": 1085.8599853515625,
+          "markDate": "2026-12-08"
         }
       ],
       "closed": [
@@ -274,13 +289,34 @@
           "equity": 9923.175178497315,
           "cash": 5982.415260284424,
           "observedAt": "2026-12-08T07:48:27.746Z"
+        },
+        {
+          "date": "2026-12-08",
+          "equity": 9924.385169952393,
+          "cash": 5982.415260284424,
+          "observedAt": "2026-12-09T06:55:31.648Z"
         }
       ]
     },
     "relative_strength": {
       "cash": 5982.415260284424,
-      "equity": 9923.175178497315,
-      "pending": [],
+      "equity": 9924.385169952393,
+      "pending": [
+        {
+          "id": "relative_strength|META|2026-12-08",
+          "symbol": "META",
+          "observedAt": "2026-12-09T06:55:31.648Z",
+          "snapshot": {
+            "date": "2026-12-08",
+            "close": 660.6199951171875,
+            "atr": 26.515703473772323,
+            "breakoutHigh": 659.1799926757812,
+            "dailySma": 627.1279476928711,
+            "relativeStrength": 0.08553914917603589
+          },
+          "status": "pending_entry"
+        }
+      ],
       "open": [
         {
           "id": "relative_strength|AAPL|2026-11-11",
@@ -304,9 +340,9 @@
           "stop": 338.8246089957101,
           "currentStop": 338.8246089957101,
           "bestClose": 358.5400085449219,
-          "barsHeld": 17,
-          "mark": 349.4599914550781,
-          "markDate": "2026-12-07"
+          "barsHeld": 18,
+          "mark": 354.04998779296875,
+          "markDate": "2026-12-08"
         },
         {
           "id": "relative_strength|COST|2026-11-11",
@@ -330,9 +366,9 @@
           "stop": 1053.3409991280691,
           "currentStop": 1062.2213832310267,
           "bestClose": 1113.739990234375,
-          "barsHeld": 17,
-          "mark": 1096.72998046875,
-          "markDate": "2026-12-07"
+          "barsHeld": 18,
+          "mark": 1085.8599853515625,
+          "markDate": "2026-12-08"
         }
       ],
       "closed": [
@@ -476,6 +512,12 @@
           "equity": 9923.175178497315,
           "cash": 5982.415260284424,
           "observedAt": "2026-12-08T07:48:27.746Z"
+        },
+        {
+          "date": "2026-12-08",
+          "equity": 9924.385169952393,
+          "cash": 5982.415260284424,
+          "observedAt": "2026-12-09T06:55:31.648Z"
         }
       ]
     }
