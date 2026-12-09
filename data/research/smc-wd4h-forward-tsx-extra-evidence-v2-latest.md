@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-08T08:37:48.460Z; forward start: 2026-10-01; universe: 37.
+Generated: 2026-12-09T07:59:03.809Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1029.34; return 2.9%; realized-event max DD -3.1%.
-Marked equity $1033.71; return 3.4%; observed marked max DD -3.2%; quality fresh.
+Marked equity $1032.57; return 3.3%; observed marked max DD -3.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:45.085Z; first complete marked-equity observation 2026-10-04T14:55:45.085Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,8 +23,8 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| QSR.TO | Long | 111.210 | 114.330 | fresh | $3.95 |
-| GIL.TO | Short | 48.090 | 47.920 | fresh | $0.43 |
+| QSR.TO | Long | 111.210 | 113.110 | fresh | $2.40 |
+| GIL.TO | Short | 48.090 | 47.760 | fresh | $0.83 |
 
 ## Evidence integrity
 

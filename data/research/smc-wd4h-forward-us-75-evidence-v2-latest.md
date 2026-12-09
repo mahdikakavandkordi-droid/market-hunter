@@ -1,20 +1,20 @@
 # SMC W-D-4H Forward — us-75 — Corrected Evidence v2
 
-Generated: 2026-12-08T08:38:12.223Z; forward start: 2026-10-01; universe: 75.
+Generated: 2026-12-09T07:59:27.992Z; forward start: 2026-10-01; universe: 75.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
 | Metric | Raw | +0.05R cost |
 |---|---:|---:|
-| Closed trades | 39 | 39 |
-| Win rate | 38.5% | 35.9% |
-| PF | 0.799 | 0.711 |
-| Avg R | -0.093 | -0.143 |
+| Closed trades | 40 | 40 |
+| Win rate | 40.0% | 37.5% |
+| PF | 0.910 | 0.812 |
+| Avg R | -0.041 | -0.091 |
 
 ## Realized vs marked paper account
 
 Realized-only equity $978.30; return -2.2%; realized-event max DD -3.1%.
-Marked equity $990.13; return -1.0%; observed marked max DD -3.0%; quality fresh.
+Marked equity $983.60; return -1.6%; observed marked max DD -3.0%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:54.783Z; first complete marked-equity observation 2026-10-04T14:55:54.783Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,14 +23,14 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| AXP | Short | 315.700 | 308.430 | fresh | $5.43 |
-| TGT | Long | 170.655 | 178.720 | fresh | $5.98 |
-| AVGO | Short | 306.990 | 310.320 | fresh | $-0.51 |
-| LOW | Long | 231.395 | 233.390 | fresh | $0.93 |
+| AXP | Short | 315.700 | 309.880 | fresh | $4.35 |
+| TGT | Long | 170.655 | 173.670 | fresh | $2.23 |
+| AVGO | Short | 306.990 | 312.070 | fresh | $-0.78 |
+| LOW | Long | 231.395 | 230.330 | fresh | $-0.50 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 1; prospective 6; reconstructed 45; pending 0.
+Legacy provenance unknown 1; prospective 6; reconstructed 46; pending 1.
 This run discrepancies 30; prior not re-observed 2; candle/data diagnostics 150.
 
 ### Performance by evidence provenance
@@ -38,7 +38,7 @@ This run discrepancies 30; prior not re-observed 2; candle/data diagnostics 150.
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
 | prospective | 6 | 16.7% | -0.547 | 0.210 |
-| reconstructed | 32 | 43.8% | -0.039 | 0.912 |
+| reconstructed | 33 | 45.5% | 0.021 | 1.050 |
 | legacy unprovenanced | 1 | 0.0% | -1.050 | 0.000 |
 
 ## Momentum shadow (observational only)
@@ -46,7 +46,7 @@ This run discrepancies 30; prior not re-observed 2; candle/data diagnostics 150.
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
 | high | 16 | 56.3% | 0.239 | 2.018 |
-| medium | 13 | 30.8% | -0.326 | 0.475 |
+| medium | 14 | 35.7% | -0.164 | 0.716 |
 | low | 10 | 20.0% | -0.516 | 0.304 |
 | unavailable | 0 | n/a | n/a | n/a |
 
