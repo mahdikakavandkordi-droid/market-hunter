@@ -1,7 +1,7 @@
 {
   "version": "mean-reversion-v1",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "updatedAt": "2026-12-09T06:11:54.014Z",
+  "updatedAt": "2026-12-09T21:45:55.856Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "trades": [
     {
@@ -777,7 +777,7 @@
       "symbol": "MRU.TO",
       "signalT": "2026-12-02T14:30:00.000Z",
       "dir": 1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-02T22:00:00.000Z",
         "dailyAsOf": "2026-12-02",
@@ -797,8 +797,8 @@
       "stop": 93.01463917323521,
       "target": 98.4324993133545,
       "risk": 1.7853638785226025,
-      "R": null,
-      "exitT": null,
+      "R": -0.17923500003204954,
+      "exitT": "2026-12-09T21:30:00.000Z",
       "decisionId": "MRU.TO|2026-12-02T14:30:00.000Z|1",
       "entryWaitHours": 120,
       "historicalDiagnostic": false,
@@ -811,15 +811,26 @@
       },
       "entryObservationClass": "prospective",
       "currentStop": 93.01463917323521,
-      "holdingBars": 8,
-      "lastEvaluatedEndT": "2026-12-08T21:30:00.000Z",
-      "entryObservedAt": "2026-12-03T21:50:32.663Z"
+      "holdingBars": 10,
+      "lastEvaluatedEndT": "2026-12-09T21:30:00.000Z",
+      "entryObservedAt": "2026-12-03T21:50:32.663Z",
+      "exitPriceAssumed": 94.4800033569336,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "max_hold_close",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "stopTargetCollision": false,
+        "collisionPolicy": "stop_first",
+        "exitBarStartT": "2026-12-09T18:30:00.000Z",
+        "exitBarEndT": "2026-12-09T21:30:00.000Z"
+      }
     },
     {
       "symbol": "TD.TO",
       "signalT": "2026-12-08T14:30:00.000Z",
       "dir": 1,
-      "status": "pending_entry",
+      "status": "open",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-08T22:00:00.000Z",
         "dailyAsOf": "2026-12-08",
@@ -834,11 +845,11 @@
         "signalClose": 161.50999450683594,
         "initialStop": 156.35000664847237
       },
-      "entryT": null,
-      "entry": null,
-      "stop": null,
-      "target": null,
-      "risk": null,
+      "entryT": "2026-12-09T14:30:00.000Z",
+      "entry": 161.1699981689453,
+      "stop": 156.35000664847237,
+      "target": 167.46550216674805,
+      "risk": 4.819991520472939,
       "R": null,
       "exitT": null,
       "decisionId": "TD.TO|2026-12-08T14:30:00.000Z|1",
@@ -851,7 +862,11 @@
         "runKey": "mean-reversion-v1|48241700770|1",
         "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf"
       },
-      "entryObservationClass": "pending"
+      "entryObservationClass": "prospective",
+      "currentStop": 156.35000664847237,
+      "holdingBars": 2,
+      "lastEvaluatedEndT": "2026-12-09T21:30:00.000Z",
+      "entryObservedAt": "2026-12-09T21:45:55.856Z"
     }
   ],
   "runLog": [
@@ -4954,6 +4969,17 @@
         }
       ],
       "diagnosticCount": 0
+    },
+    {
+      "runKey": "mean-reversion-v1|48412645422|1",
+      "observedAt": "2026-12-09T21:45:55.856Z",
+      "failures": [
+        {
+          "symbol": "CSU.TO",
+          "error": "invalid_source_quotes_require_review"
+        }
+      ],
+      "diagnosticCount": 0
     }
   ],
   "markedEquitySeries": [
@@ -7728,6 +7754,15 @@
       "quality": "fresh",
       "markedEquity": 966.9634699774838,
       "totalUnrealizedPnl": 0.8939972449127996,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "mean-reversion-v1|48412645422|1",
+      "observedAt": "2026-12-09T21:45:55.856Z",
+      "quality": "fresh",
+      "markedEquity": 964.4846141445414,
+      "totalUnrealizedPnl": -0.5394701305716557,
       "missingSymbols": [],
       "staleSymbols": []
     }
