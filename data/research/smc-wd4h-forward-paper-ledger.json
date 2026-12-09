@@ -1,6 +1,6 @@
 {
   "version": "smc-wd4h-forward-ledger-v2",
-  "updatedAt": "2026-12-08T08:24:22.333Z",
+  "updatedAt": "2026-12-09T07:47:35.117Z",
   "forwardStart": "2026-10-01",
   "runLog": [
     {
@@ -2674,6 +2674,48 @@
       "prospectiveCount": 3,
       "pendingCount": 0,
       "discrepancyCount": 15
+    },
+    {
+      "runKey": "smc-forward-paper|tsx-core|48254950388|1",
+      "observedAt": "2026-12-09T07:47:35.117Z",
+      "tracker": "smc-forward-paper",
+      "cohort": "tsx-core",
+      "github": {
+        "runId": "48254950388",
+        "runAttempt": "1",
+        "sha": "77896544eae2cac890718cc2fe708ef65c9f4067",
+        "workflow": "SMC Forward Paper Track",
+        "ref": "refs/heads/main"
+      },
+      "fetchFailures": [],
+      "dataQuality": [
+        {
+          "symbol": "CSU.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-21",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        }
+      ],
+      "markQuality": "fresh",
+      "missingMarkSymbols": [],
+      "staleMarkSymbols": [],
+      "newRecords": 0,
+      "lifecycleUpdates": 0,
+      "missingPreviouslyRecorded": 1,
+      "legacyUnprovenancedCount": 2,
+      "reconstructedCount": 15,
+      "prospectiveCount": 3,
+      "pendingCount": 0,
+      "discrepancyCount": 15
     }
   ],
   "discrepancyLog": [
@@ -3525,6 +3567,15 @@
       "quality": "fresh",
       "markedEquity": 974.8297239672414,
       "totalUnrealizedPnl": 1.2895131380193907,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "smc-forward-paper|tsx-core|48254950388|1",
+      "observedAt": "2026-12-09T07:47:35.117Z",
+      "quality": "fresh",
+      "markedEquity": 968.519747020585,
+      "totalUnrealizedPnl": -5.020463808637073,
       "missingSymbols": [],
       "staleSymbols": []
     }
@@ -5460,7 +5511,7 @@
       "stop": 82.93889280046736,
       "target": 90.95221623011997,
       "risk": 2.671107809884205,
-      "lifecycleRefreshSource": "recorded_signal_snapshot"
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     },
     {
       "symbol": "L.TO",
@@ -5551,7 +5602,8 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     }
   ]
 }
