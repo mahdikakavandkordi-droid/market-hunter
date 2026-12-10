@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-ledger-v2",
   "cohort": "tsx-extra",
-  "updatedAt": "2026-12-09T07:59:03.809Z",
+  "updatedAt": "2026-12-10T11:35:24.189Z",
   "forwardStart": "2026-10-01",
   "symbols": [
     "RCI-B.TO",
@@ -4907,6 +4907,98 @@
       "prospectiveCount": 4,
       "pendingCount": 0,
       "discrepancyCount": 9
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|48536831917|1",
+      "observedAt": "2026-12-10T11:35:24.189Z",
+      "tracker": "smc-forward-expanded",
+      "cohort": "tsx-extra",
+      "github": {
+        "runId": "48536831917",
+        "runAttempt": "1",
+        "sha": "69489a8621554704c4e589a2dc050613502eff1d",
+        "workflow": "SMC Expanded Forward Cohorts",
+        "ref": "refs/heads/main"
+      },
+      "fetchFailures": [
+        {
+          "symbol": "ARX.TO",
+          "error": "empty"
+        }
+      ],
+      "dataQuality": [
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 0,
+          "expected": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "present": [
+            0
+          ]
+        },
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "GSY.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-10-26",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "WSP.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-22",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            4,
+            6
+          ]
+        }
+      ],
+      "markQuality": "fresh",
+      "missingMarkSymbols": [],
+      "staleMarkSymbols": [],
+      "newRecords": 0,
+      "lifecycleUpdates": 1,
+      "missingPreviouslyRecorded": 0,
+      "legacyUnprovenancedCount": 2,
+      "reconstructedCount": 25,
+      "prospectiveCount": 4,
+      "pendingCount": 0,
+      "discrepancyCount": 9
     }
   ],
   "discrepancyLog": [
@@ -5506,6 +5598,15 @@
       "quality": "fresh",
       "markedEquity": 1032.5681363808608,
       "totalUnrealizedPnl": 3.2328335209906602,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|48536831917|1",
+      "observedAt": "2026-12-10T11:35:24.189Z",
+      "quality": "fresh",
+      "markedEquity": 1031.4530849512234,
+      "totalUnrealizedPnl": 2.117782091353558,
       "missingSymbols": [],
       "staleSymbols": []
     }
@@ -8193,9 +8294,9 @@
       "stop": 38.39467934199742,
       "target": 42.61063902718681,
       "risk": 1.4053198950631298,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": 2,
+      "exitT": "2026-12-09T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 83.8,
@@ -8274,7 +8375,20 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "target",
+      "exitPriceAssumed": 42.61063902718681,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "gapOpenPrecedence": false,
+        "exitBarStartT": "2026-12-09T14:30:00.000Z",
+        "exitBarEndT": "2026-12-09T18:30:00.000Z"
+      }
     },
     {
       "symbol": "OTEX.TO",
