@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-evidence-v2",
   "cohort": "tsx-extra",
-  "generatedAt": "2026-12-10T11:35:24.189Z",
+  "generatedAt": "2026-12-11T12:20:52.173Z",
   "forwardStart": "2026-10-01",
   "evidenceVersionNote": "Corrected evidence v2. Pre-audit v1 snapshot is preserved in git history at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.",
   "frozenRules": {
@@ -98,25 +98,25 @@
     "run": {
       "tracker": "smc-forward-expanded",
       "cohort": "tsx-extra",
-      "observedAt": "2026-12-10T11:35:24.189Z",
+      "observedAt": "2026-12-11T12:20:52.173Z",
       "marketDataSource": "Yahoo Finance chart API",
       "github": {
-        "runId": "48536831917",
+        "runId": "48781415832",
         "runAttempt": "1",
-        "sha": "69489a8621554704c4e589a2dc050613502eff1d",
+        "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
         "workflow": "SMC Expanded Forward Cohorts",
         "ref": "refs/heads/main"
       },
-      "runKey": "smc-forward-expanded|tsx-extra|48536831917|1"
+      "runKey": "smc-forward-expanded|tsx-extra|48781415832|1"
     },
     "reconciliation": {
-      "newRecords": 0,
-      "lifecycleUpdates": 1,
+      "newRecords": 3,
+      "lifecycleUpdates": 0,
       "missingPreviouslyRecorded": 0,
       "legacyUnprovenancedCount": 2,
-      "reconstructedCount": 25,
+      "reconstructedCount": 26,
       "prospectiveCount": 4,
-      "pendingCount": 0
+      "pendingCount": 2
     },
     "discrepancies": [
       {
@@ -238,8 +238,8 @@
       "sumR": 3.865252284756526,
       "maxDD": -1.4647938058760241
     },
-    "openCount": 2,
-    "pendingCount": 0,
+    "openCount": 3,
+    "pendingCount": 2,
     "performanceByProvenance": {
       "prospective": {
         "raw": {
@@ -384,13 +384,13 @@
     "startingCapital": 1000,
     "currentEquity": 1029.33530285987,
     "realizedReturnPct": 0.02933530285986996,
-    "cash": 767.8545047367923,
-    "reservedNotional": 261.48079812307776,
-    "openRiskAmount": 20.567644484104655,
+    "cash": 619.4439051400108,
+    "reservedNotional": 409.89139771985924,
+    "openRiskAmount": 30.860997512703356,
     "maxDrawdownPct": -0.031097611570477635,
-    "enteredCount": 25,
+    "enteredCount": 26,
     "closedCount": 23,
-    "openCount": 2,
+    "openCount": 3,
     "skippedCount": 6,
     "entered": [
       {
@@ -3184,6 +3184,106 @@
         "riskPctEquity": 0.01,
         "pnl": null,
         "portfolioStatus": "open"
+      },
+      {
+        "symbol": "TECK-B.TO",
+        "signalT": "2026-12-10T14:30:00.000Z",
+        "entryT": "2026-12-10T18:30:00.000Z",
+        "dir": -1,
+        "entry": 77.5199966430664,
+        "stop": 82.896571459089,
+        "target": 66.76684701102121,
+        "risk": 5.376574816022597,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 64.9,
+          "bucket": "medium",
+          "asOfDate": "2026-12-09",
+          "direction": "short",
+          "ret20": -0.10428838253722328,
+          "ret60": -0.09712188100060293,
+          "rsi14": 63.40566808844488,
+          "ma20": 78.3810001373291,
+          "ma50": 85.41720016479492,
+          "ma20Slope5": -0.023526995999304856,
+          "volumeRatio20": 0.8384779574468221,
+          "benchmarkSymbol": "^GSPTSE",
+          "benchmarkRet20": -0.020117160575214288,
+          "benchmarkRet60": 0.0027288342168168,
+          "rs20": -0.08417122196200899,
+          "rs60": -0.09985071521741973,
+          "components": {
+            "return20": {
+              "score": 100,
+              "weight": 20
+            },
+            "return60": {
+              "score": 74.3,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 16.5,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 0,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 100,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 7.1,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 100,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 83.3,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 82.75,
+          "atr14": 1.465714590890067,
+          "signalCompletedAt": "2026-12-10T18:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "TECK-B.TO|2026-12-10T14:30:00.000Z|-1",
+        "firstObservedAt": "2026-12-11T12:20:52.173Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "tsx-extra",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "48781415832",
+            "runAttempt": "1",
+            "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "reconstructed",
+        "accountEquityBefore": 1029.33530285987,
+        "notional": 148.41059959678148,
+        "allocationPct": 0.14418100611573562,
+        "quantity": 1.914481501852022,
+        "stopPct": 0.069357263272063,
+        "riskAmount": 10.2933530285987,
+        "riskPctEquity": 0.01,
+        "pnl": null,
+        "portfolioStatus": "open"
       }
     ],
     "open": [
@@ -3384,6 +3484,106 @@
         "allocationPct": 0.11732129734512015,
         "quantity": 2.5111863745368157,
         "stopPct": 0.08523601619050747,
+        "riskAmount": 10.2933530285987,
+        "riskPctEquity": 0.01,
+        "pnl": null,
+        "portfolioStatus": "open"
+      },
+      {
+        "symbol": "TECK-B.TO",
+        "signalT": "2026-12-10T14:30:00.000Z",
+        "entryT": "2026-12-10T18:30:00.000Z",
+        "dir": -1,
+        "entry": 77.5199966430664,
+        "stop": 82.896571459089,
+        "target": 66.76684701102121,
+        "risk": 5.376574816022597,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 64.9,
+          "bucket": "medium",
+          "asOfDate": "2026-12-09",
+          "direction": "short",
+          "ret20": -0.10428838253722328,
+          "ret60": -0.09712188100060293,
+          "rsi14": 63.40566808844488,
+          "ma20": 78.3810001373291,
+          "ma50": 85.41720016479492,
+          "ma20Slope5": -0.023526995999304856,
+          "volumeRatio20": 0.8384779574468221,
+          "benchmarkSymbol": "^GSPTSE",
+          "benchmarkRet20": -0.020117160575214288,
+          "benchmarkRet60": 0.0027288342168168,
+          "rs20": -0.08417122196200899,
+          "rs60": -0.09985071521741973,
+          "components": {
+            "return20": {
+              "score": 100,
+              "weight": 20
+            },
+            "return60": {
+              "score": 74.3,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 16.5,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 0,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 100,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 7.1,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 100,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 83.3,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 82.75,
+          "atr14": 1.465714590890067,
+          "signalCompletedAt": "2026-12-10T18:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "TECK-B.TO|2026-12-10T14:30:00.000Z|-1",
+        "firstObservedAt": "2026-12-11T12:20:52.173Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "tsx-extra",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "48781415832",
+            "runAttempt": "1",
+            "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "reconstructed",
+        "accountEquityBefore": 1029.33530285987,
+        "notional": 148.41059959678148,
+        "allocationPct": 0.14418100611573562,
+        "quantity": 1.914481501852022,
+        "stopPct": 0.069357263272063,
         "riskAmount": 10.2933530285987,
         "riskPctEquity": 0.01,
         "pnl": null,
@@ -4221,6 +4421,10 @@
       {
         "t": "2026-12-07T18:30:00.000Z",
         "equity": 1029.33530285987
+      },
+      {
+        "t": "2026-12-10T18:30:00.000Z",
+        "equity": 1029.33530285987
       }
     ]
   },
@@ -4235,9 +4439,9 @@
       "fractionalShares": true
     },
     "startingCapital": 1000,
-    "cash": 767.8545047367923,
-    "reservedEntryNotional": 261.48079812307776,
-    "openRiskAmount": 20.567644484104655,
+    "cash": 619.4439051400108,
+    "reservedEntryNotional": 409.89139771985924,
+    "openRiskAmount": 30.860997512703356,
     "realizedCurrentEquity": 1029.33530285987,
     "realizedReturnPct": 0.02933530285986996,
     "realizedMaxDrawdownPct": -0.031097611570477635,
@@ -4437,16 +4641,20 @@
       {
         "t": "2026-12-07T18:30:00.000Z",
         "equity": 1029.33530285987
+      },
+      {
+        "t": "2026-12-10T18:30:00.000Z",
+        "equity": 1029.33530285987
       }
     ],
-    "markedCurrentEquity": 1031.4530849512234,
-    "markedReturnPct": 0.03145308495122334,
+    "markedCurrentEquity": 1034.742044255185,
+    "markedReturnPct": 0.0347420442551849,
     "markedObservation": {
-      "runKey": "smc-forward-expanded|tsx-extra|48536831917|1",
-      "observedAt": "2026-12-10T11:35:24.189Z",
+      "runKey": "smc-forward-expanded|tsx-extra|48781415832|1",
+      "observedAt": "2026-12-11T12:20:52.173Z",
       "quality": "fresh",
-      "markedEquity": 1031.4530849512234,
-      "totalUnrealizedPnl": 2.117782091353558,
+      "markedEquity": 1034.742044255185,
+      "totalUnrealizedPnl": 5.406741395314938,
       "missingSymbols": [],
       "staleSymbols": [],
       "invalidMarkSymbols": [],
@@ -4553,12 +4761,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 113.36000061035156,
-          "markT": "2026-12-09T21:30:00.000Z",
+          "markPrice": 113.43000030517578,
+          "markT": "2026-12-10T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": 2.7204710361853444,
-          "markedPositionValue": 143.43831602461097
+          "unrealizedPnl": 2.8090440627711057,
+          "markedPositionValue": 143.52688905119675
         },
         {
           "symbol": "GIL.TO",
@@ -4662,12 +4870,120 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 48.33000183105469,
-          "markT": "2026-12-09T21:30:00.000Z",
+          "markPrice": 47.33000183105469,
+          "markT": "2026-12-10T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": -0.6026889448317861,
-          "markedPositionValue": 120.16026418982031
+          "unrealizedPnl": 1.9084974297050294,
+          "markedPositionValue": 122.67145056435712
+        },
+        {
+          "symbol": "TECK-B.TO",
+          "signalT": "2026-12-10T14:30:00.000Z",
+          "entryT": "2026-12-10T18:30:00.000Z",
+          "dir": -1,
+          "entry": 77.5199966430664,
+          "stop": 82.896571459089,
+          "target": 66.76684701102121,
+          "risk": 5.376574816022597,
+          "status": "open",
+          "R": null,
+          "exitT": null,
+          "momentumShadow": {
+            "available": true,
+            "score": 64.9,
+            "bucket": "medium",
+            "asOfDate": "2026-12-09",
+            "direction": "short",
+            "ret20": -0.10428838253722328,
+            "ret60": -0.09712188100060293,
+            "rsi14": 63.40566808844488,
+            "ma20": 78.3810001373291,
+            "ma50": 85.41720016479492,
+            "ma20Slope5": -0.023526995999304856,
+            "volumeRatio20": 0.8384779574468221,
+            "benchmarkSymbol": "^GSPTSE",
+            "benchmarkRet20": -0.020117160575214288,
+            "benchmarkRet60": 0.0027288342168168,
+            "rs20": -0.08417122196200899,
+            "rs60": -0.09985071521741973,
+            "components": {
+              "return20": {
+                "score": 100,
+                "weight": 20
+              },
+              "return60": {
+                "score": 74.3,
+                "weight": 20
+              },
+              "rsi14": {
+                "score": 16.5,
+                "weight": 15
+              },
+              "price_vs_ma20": {
+                "score": 0,
+                "weight": 7
+              },
+              "ma20_vs_ma50": {
+                "score": 100,
+                "weight": 7
+              },
+              "ma20_slope5": {
+                "score": 100,
+                "weight": 6
+              },
+              "volume_ratio20": {
+                "score": 7.1,
+                "weight": 10
+              },
+              "relative_strength20": {
+                "score": 100,
+                "weight": 8
+              },
+              "relative_strength60": {
+                "score": 83.3,
+                "weight": 7
+              }
+            }
+          },
+          "signalSnapshot": {
+            "opposingSwing": 82.75,
+            "atr14": 1.465714590890067,
+            "signalCompletedAt": "2026-12-10T18:30:00.000Z",
+            "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+          },
+          "decisionId": "TECK-B.TO|2026-12-10T14:30:00.000Z|-1",
+          "firstObservedAt": "2026-12-11T12:20:52.173Z",
+          "firstObservedProvenance": {
+            "tracker": "smc-forward-expanded",
+            "cohort": "tsx-extra",
+            "marketDataSource": "Yahoo Finance chart API",
+            "github": {
+              "runId": "48781415832",
+              "runAttempt": "1",
+              "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+              "workflow": "SMC Expanded Forward Cohorts",
+              "ref": "refs/heads/main"
+            }
+          },
+          "entryObservationClass": "reconstructed",
+          "accountEquityBefore": 1029.33530285987,
+          "notional": 148.41059959678148,
+          "allocationPct": 0.14418100611573562,
+          "quantity": 1.914481501852022,
+          "stopPct": 0.069357263272063,
+          "riskAmount": 10.2933530285987,
+          "riskPctEquity": 0.01,
+          "pnl": null,
+          "portfolioStatus": "open",
+          "effectiveExitMs": null,
+          "legacyExitTimingAdjusted": false,
+          "markPrice": 77.16000366210938,
+          "markT": "2026-12-10T21:30:00.000Z",
+          "markStatus": "fresh",
+          "markSource": "completed_4h_close",
+          "unrealizedPnl": 0.6891999028388035,
+          "markedPositionValue": 149.09979949962027
         }
       ]
     },
@@ -5130,6 +5446,15 @@
         "totalUnrealizedPnl": 2.117782091353558,
         "missingSymbols": [],
         "staleSymbols": []
+      },
+      {
+        "runKey": "smc-forward-expanded|tsx-extra|48781415832|1",
+        "observedAt": "2026-12-11T12:20:52.173Z",
+        "quality": "fresh",
+        "markedEquity": 1034.742044255185,
+        "totalUnrealizedPnl": 5.406741395314938,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T14:55:45.085Z",
@@ -5145,9 +5470,9 @@
       "markedEquity": "cash + marked open position values",
       "missingOrInvalidMarkMakesTotalMarkedEquityNull": true
     },
-    "enteredCount": 25,
+    "enteredCount": 26,
     "closedCount": 23,
-    "openCount": 2,
+    "openCount": 3,
     "skippedCount": 6,
     "entered": [
       {
@@ -7991,6 +8316,108 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false
+      },
+      {
+        "symbol": "TECK-B.TO",
+        "signalT": "2026-12-10T14:30:00.000Z",
+        "entryT": "2026-12-10T18:30:00.000Z",
+        "dir": -1,
+        "entry": 77.5199966430664,
+        "stop": 82.896571459089,
+        "target": 66.76684701102121,
+        "risk": 5.376574816022597,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 64.9,
+          "bucket": "medium",
+          "asOfDate": "2026-12-09",
+          "direction": "short",
+          "ret20": -0.10428838253722328,
+          "ret60": -0.09712188100060293,
+          "rsi14": 63.40566808844488,
+          "ma20": 78.3810001373291,
+          "ma50": 85.41720016479492,
+          "ma20Slope5": -0.023526995999304856,
+          "volumeRatio20": 0.8384779574468221,
+          "benchmarkSymbol": "^GSPTSE",
+          "benchmarkRet20": -0.020117160575214288,
+          "benchmarkRet60": 0.0027288342168168,
+          "rs20": -0.08417122196200899,
+          "rs60": -0.09985071521741973,
+          "components": {
+            "return20": {
+              "score": 100,
+              "weight": 20
+            },
+            "return60": {
+              "score": 74.3,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 16.5,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 0,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 100,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 7.1,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 100,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 83.3,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 82.75,
+          "atr14": 1.465714590890067,
+          "signalCompletedAt": "2026-12-10T18:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "TECK-B.TO|2026-12-10T14:30:00.000Z|-1",
+        "firstObservedAt": "2026-12-11T12:20:52.173Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "tsx-extra",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "48781415832",
+            "runAttempt": "1",
+            "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "reconstructed",
+        "accountEquityBefore": 1029.33530285987,
+        "notional": 148.41059959678148,
+        "allocationPct": 0.14418100611573562,
+        "quantity": 1.914481501852022,
+        "stopPct": 0.069357263272063,
+        "riskAmount": 10.2933530285987,
+        "riskPctEquity": 0.01,
+        "pnl": null,
+        "portfolioStatus": "open",
+        "effectiveExitMs": null,
+        "legacyExitTimingAdjusted": false
       }
     ],
     "open": [
@@ -8096,12 +8523,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 113.36000061035156,
-        "markT": "2026-12-09T21:30:00.000Z",
+        "markPrice": 113.43000030517578,
+        "markT": "2026-12-10T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": 2.7204710361853444,
-        "markedPositionValue": 143.43831602461097
+        "unrealizedPnl": 2.8090440627711057,
+        "markedPositionValue": 143.52688905119675
       },
       {
         "symbol": "GIL.TO",
@@ -8205,12 +8632,120 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 48.33000183105469,
-        "markT": "2026-12-09T21:30:00.000Z",
+        "markPrice": 47.33000183105469,
+        "markT": "2026-12-10T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": -0.6026889448317861,
-        "markedPositionValue": 120.16026418982031
+        "unrealizedPnl": 1.9084974297050294,
+        "markedPositionValue": 122.67145056435712
+      },
+      {
+        "symbol": "TECK-B.TO",
+        "signalT": "2026-12-10T14:30:00.000Z",
+        "entryT": "2026-12-10T18:30:00.000Z",
+        "dir": -1,
+        "entry": 77.5199966430664,
+        "stop": 82.896571459089,
+        "target": 66.76684701102121,
+        "risk": 5.376574816022597,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 64.9,
+          "bucket": "medium",
+          "asOfDate": "2026-12-09",
+          "direction": "short",
+          "ret20": -0.10428838253722328,
+          "ret60": -0.09712188100060293,
+          "rsi14": 63.40566808844488,
+          "ma20": 78.3810001373291,
+          "ma50": 85.41720016479492,
+          "ma20Slope5": -0.023526995999304856,
+          "volumeRatio20": 0.8384779574468221,
+          "benchmarkSymbol": "^GSPTSE",
+          "benchmarkRet20": -0.020117160575214288,
+          "benchmarkRet60": 0.0027288342168168,
+          "rs20": -0.08417122196200899,
+          "rs60": -0.09985071521741973,
+          "components": {
+            "return20": {
+              "score": 100,
+              "weight": 20
+            },
+            "return60": {
+              "score": 74.3,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 16.5,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 0,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 100,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 7.1,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 100,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 83.3,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 82.75,
+          "atr14": 1.465714590890067,
+          "signalCompletedAt": "2026-12-10T18:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "TECK-B.TO|2026-12-10T14:30:00.000Z|-1",
+        "firstObservedAt": "2026-12-11T12:20:52.173Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "tsx-extra",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "48781415832",
+            "runAttempt": "1",
+            "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "reconstructed",
+        "accountEquityBefore": 1029.33530285987,
+        "notional": 148.41059959678148,
+        "allocationPct": 0.14418100611573562,
+        "quantity": 1.914481501852022,
+        "stopPct": 0.069357263272063,
+        "riskAmount": 10.2933530285987,
+        "riskPctEquity": 0.01,
+        "pnl": null,
+        "portfolioStatus": "open",
+        "effectiveExitMs": null,
+        "legacyExitTimingAdjusted": false,
+        "markPrice": 77.16000366210938,
+        "markT": "2026-12-10T21:30:00.000Z",
+        "markStatus": "fresh",
+        "markSource": "completed_4h_close",
+        "unrealizedPnl": 0.6891999028388035,
+        "markedPositionValue": 149.09979949962027
       }
     ],
     "skipped": [
@@ -12020,6 +12555,269 @@
       },
       "entryObservationClass": "reconstructed",
       "lifecycleRefreshSource": "recorded_immutable_fields"
+    },
+    {
+      "symbol": "CCO.TO",
+      "signalT": "2026-12-10T18:30:00.000Z",
+      "dir": -1,
+      "status": "pending_entry",
+      "R": null,
+      "exitT": null,
+      "momentumShadow": {
+        "available": true,
+        "score": 71.9,
+        "bucket": "high",
+        "asOfDate": "2026-12-09",
+        "direction": "short",
+        "ret20": -0.10966279691275804,
+        "ret60": -0.2577368003632118,
+        "rsi14": 59.720011243826455,
+        "ma20": 92.37950134277344,
+        "ma50": 105.3456005859375,
+        "ma20Slope5": -0.021636792086673906,
+        "volumeRatio20": 0.6569607655754668,
+        "benchmarkSymbol": "^GSPTSE",
+        "benchmarkRet20": -0.020117160575214288,
+        "benchmarkRet60": 0.0027288342168168,
+        "rs20": -0.08954563633754375,
+        "rs60": -0.2604656345800286,
+        "components": {
+          "return20": {
+            "score": 100,
+            "weight": 20
+          },
+          "return60": {
+            "score": 100,
+            "weight": 20
+          },
+          "rsi14": {
+            "score": 25.7,
+            "weight": 15
+          },
+          "price_vs_ma20": {
+            "score": 0,
+            "weight": 7
+          },
+          "ma20_vs_ma50": {
+            "score": 100,
+            "weight": 7
+          },
+          "ma20_slope5": {
+            "score": 100,
+            "weight": 6
+          },
+          "volume_ratio20": {
+            "score": 0,
+            "weight": 10
+          },
+          "relative_strength20": {
+            "score": 100,
+            "weight": 8
+          },
+          "relative_strength60": {
+            "score": 100,
+            "weight": 7
+          }
+        }
+      },
+      "signalSnapshot": {
+        "opposingSwing": 94.87999725341797,
+        "atr14": 2.0303568158830916,
+        "signalCompletedAt": "2026-12-10T21:30:00.000Z",
+        "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+      },
+      "decisionId": "CCO.TO|2026-12-10T18:30:00.000Z|-1",
+      "firstObservedAt": "2026-12-11T12:20:52.173Z",
+      "firstObservedProvenance": {
+        "tracker": "smc-forward-expanded",
+        "cohort": "tsx-extra",
+        "marketDataSource": "Yahoo Finance chart API",
+        "github": {
+          "runId": "48781415832",
+          "runAttempt": "1",
+          "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+          "workflow": "SMC Expanded Forward Cohorts",
+          "ref": "refs/heads/main"
+        }
+      },
+      "entryObservationClass": "pending"
+    },
+    {
+      "symbol": "PAAS.TO",
+      "signalT": "2026-12-10T18:30:00.000Z",
+      "dir": -1,
+      "status": "pending_entry",
+      "R": null,
+      "exitT": null,
+      "momentumShadow": {
+        "available": true,
+        "score": 66.7,
+        "bucket": "medium",
+        "asOfDate": "2026-12-09",
+        "direction": "short",
+        "ret20": -0.06363635992737249,
+        "ret60": -0.22050750474756886,
+        "rsi14": 68.97208178653716,
+        "ma20": 49.4024995803833,
+        "ma50": 55.822399673461916,
+        "ma20Slope5": -0.03094350678732527,
+        "volumeRatio20": 1.2280438737596182,
+        "benchmarkSymbol": "^GSPTSE",
+        "benchmarkRet20": -0.020117160575214288,
+        "benchmarkRet60": 0.0027288342168168,
+        "rs20": -0.0435191993521582,
+        "rs60": -0.22323633896438566,
+        "components": {
+          "return20": {
+            "score": 81.8,
+            "weight": 20
+          },
+          "return60": {
+            "score": 100,
+            "weight": 20
+          },
+          "rsi14": {
+            "score": 2.6,
+            "weight": 15
+          },
+          "price_vs_ma20": {
+            "score": 0,
+            "weight": 7
+          },
+          "ma20_vs_ma50": {
+            "score": 100,
+            "weight": 7
+          },
+          "ma20_slope5": {
+            "score": 100,
+            "weight": 6
+          },
+          "volume_ratio20": {
+            "score": 38.2,
+            "weight": 10
+          },
+          "relative_strength20": {
+            "score": 77.2,
+            "weight": 8
+          },
+          "relative_strength60": {
+            "score": 100,
+            "weight": 7
+          }
+        }
+      },
+      "signalSnapshot": {
+        "opposingSwing": 52.16999816894531,
+        "atr14": 1.250713893345424,
+        "signalCompletedAt": "2026-12-10T21:30:00.000Z",
+        "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+      },
+      "decisionId": "PAAS.TO|2026-12-10T18:30:00.000Z|-1",
+      "firstObservedAt": "2026-12-11T12:20:52.173Z",
+      "firstObservedProvenance": {
+        "tracker": "smc-forward-expanded",
+        "cohort": "tsx-extra",
+        "marketDataSource": "Yahoo Finance chart API",
+        "github": {
+          "runId": "48781415832",
+          "runAttempt": "1",
+          "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+          "workflow": "SMC Expanded Forward Cohorts",
+          "ref": "refs/heads/main"
+        }
+      },
+      "entryObservationClass": "pending"
+    },
+    {
+      "symbol": "TECK-B.TO",
+      "signalT": "2026-12-10T14:30:00.000Z",
+      "entryT": "2026-12-10T18:30:00.000Z",
+      "dir": -1,
+      "entry": 77.5199966430664,
+      "stop": 82.896571459089,
+      "target": 66.76684701102121,
+      "risk": 5.376574816022597,
+      "status": "open",
+      "R": null,
+      "exitT": null,
+      "momentumShadow": {
+        "available": true,
+        "score": 64.9,
+        "bucket": "medium",
+        "asOfDate": "2026-12-09",
+        "direction": "short",
+        "ret20": -0.10428838253722328,
+        "ret60": -0.09712188100060293,
+        "rsi14": 63.40566808844488,
+        "ma20": 78.3810001373291,
+        "ma50": 85.41720016479492,
+        "ma20Slope5": -0.023526995999304856,
+        "volumeRatio20": 0.8384779574468221,
+        "benchmarkSymbol": "^GSPTSE",
+        "benchmarkRet20": -0.020117160575214288,
+        "benchmarkRet60": 0.0027288342168168,
+        "rs20": -0.08417122196200899,
+        "rs60": -0.09985071521741973,
+        "components": {
+          "return20": {
+            "score": 100,
+            "weight": 20
+          },
+          "return60": {
+            "score": 74.3,
+            "weight": 20
+          },
+          "rsi14": {
+            "score": 16.5,
+            "weight": 15
+          },
+          "price_vs_ma20": {
+            "score": 0,
+            "weight": 7
+          },
+          "ma20_vs_ma50": {
+            "score": 100,
+            "weight": 7
+          },
+          "ma20_slope5": {
+            "score": 100,
+            "weight": 6
+          },
+          "volume_ratio20": {
+            "score": 7.1,
+            "weight": 10
+          },
+          "relative_strength20": {
+            "score": 100,
+            "weight": 8
+          },
+          "relative_strength60": {
+            "score": 83.3,
+            "weight": 7
+          }
+        }
+      },
+      "signalSnapshot": {
+        "opposingSwing": 82.75,
+        "atr14": 1.465714590890067,
+        "signalCompletedAt": "2026-12-10T18:30:00.000Z",
+        "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+      },
+      "decisionId": "TECK-B.TO|2026-12-10T14:30:00.000Z|-1",
+      "firstObservedAt": "2026-12-11T12:20:52.173Z",
+      "firstObservedProvenance": {
+        "tracker": "smc-forward-expanded",
+        "cohort": "tsx-extra",
+        "marketDataSource": "Yahoo Finance chart API",
+        "github": {
+          "runId": "48781415832",
+          "runAttempt": "1",
+          "sha": "ca2f1e485616a96f9123b47f9d4c26f11f9c048f",
+          "workflow": "SMC Expanded Forward Cohorts",
+          "ref": "refs/heads/main"
+        }
+      },
+      "entryObservationClass": "reconstructed"
     }
   ]
 }
