@@ -1,8 +1,8 @@
 # Mean Reversion V1 — tsx-core
-Generated: 2026-12-10T10:51:04.342Z; mode: forward_shadow.
+Generated: 2026-12-11T04:47:21.138Z; mode: forward_shadow.
 Forward start: 2026-10-04T20:24:23.948534+00:00; universe 33; failed fetch/review symbols 1.
 Open 1; pending 0; closed 14; lifecycle reviews 0.
-Realized equity $965.02; marked equity $964.48; mark quality fresh.
+Realized equity $965.02; marked equity $962.40; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -19,8 +19,8 @@ Realized equity $965.02; marked equity $964.48; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-09T07:47:35.117Z; stale false. Trend ledger as of 2026-12-09T22:41:05.166Z; stale false.
+SMC ledger as of 2026-12-10T11:24:32.905Z; stale false. Trend ledger as of 2026-12-11T04:36:46.657Z; stale false.
 New entries in the common forward window only; existing SMC and Trend positions before launch are excluded. Baseline source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules and holding horizons. Comparisons include newly entered positions only, even if the baseline signal predates launch; they are parallel observational evidence, not matched-price replay.
-SMC closed 16; Trend closed 71; challenger closed 14. No winner is claimed from a small sample.
+SMC closed 17; Trend closed 73; challenger closed 14. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical fractional shares, fixed-R costs excluding FX/dividends and variable spreads, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.
