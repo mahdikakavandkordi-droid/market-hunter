@@ -1,7 +1,7 @@
 {
   "version": "mean-reversion-v1",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "updatedAt": "2026-12-11T04:47:21.138Z",
+  "updatedAt": "2026-12-11T22:27:19.102Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "trades": [
     {
@@ -830,7 +830,7 @@
       "symbol": "TD.TO",
       "signalT": "2026-12-08T14:30:00.000Z",
       "dir": 1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-08T22:00:00.000Z",
         "dailyAsOf": "2026-12-08",
@@ -850,8 +850,8 @@
       "stop": 156.35000664847237,
       "target": 167.46550216674805,
       "risk": 4.819991520472939,
-      "R": null,
-      "exitT": null,
+      "R": -1,
+      "exitT": "2026-12-11T21:30:00.000Z",
       "decisionId": "TD.TO|2026-12-08T14:30:00.000Z|1",
       "entryWaitHours": 120,
       "historicalDiagnostic": false,
@@ -864,9 +864,20 @@
       },
       "entryObservationClass": "prospective",
       "currentStop": 156.35000664847237,
-      "holdingBars": 4,
-      "lastEvaluatedEndT": "2026-12-10T21:30:00.000Z",
-      "entryObservedAt": "2026-12-09T21:45:55.856Z"
+      "holdingBars": 6,
+      "lastEvaluatedEndT": "2026-12-11T21:30:00.000Z",
+      "entryObservedAt": "2026-12-09T21:45:55.856Z",
+      "exitPriceAssumed": 156.35000664847237,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "stopTargetCollision": false,
+        "collisionPolicy": "stop_first",
+        "exitBarStartT": "2026-12-11T18:30:00.000Z",
+        "exitBarEndT": "2026-12-11T21:30:00.000Z"
+      }
     }
   ],
   "runLog": [
@@ -5002,6 +5013,17 @@
         }
       ],
       "diagnosticCount": 0
+    },
+    {
+      "runKey": "mean-reversion-v1|48888987278|1",
+      "observedAt": "2026-12-11T22:27:19.102Z",
+      "failures": [
+        {
+          "symbol": "CSU.TO",
+          "error": "invalid_source_quotes_require_review"
+        }
+      ],
+      "diagnosticCount": 0
     }
   ],
   "markedEquitySeries": [
@@ -7803,6 +7825,15 @@
       "quality": "fresh",
       "markedEquity": 962.4016644753842,
       "totalUnrealizedPnl": -2.62241979972882,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "mean-reversion-v1|48888987278|1",
+      "observedAt": "2026-12-11T22:27:19.102Z",
+      "quality": "fresh",
+      "markedEquity": 957.440059556425,
+      "totalUnrealizedPnl": 0,
       "missingSymbols": [],
       "staleSymbols": []
     }
