@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-10T11:24:32.905Z
+Generated: 2026-12-11T12:11:20.670Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -17,8 +17,8 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $968.42; realized return: -3.2%.
-Marked equity: $966.83; marked return: -3.3%; mark quality: fresh.
-Unrealized P/L: $-1.59.
+Marked equity: $969.46; marked return: -3.1%; mark quality: fresh.
+Unrealized P/L: $1.04.
 Realized-event max drawdown: -4.5%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,13 +28,16 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| FTS.TO | Long | 85.610 | 85.050 | 2026-12-09T21:30:00.000Z | fresh | $-1.59 |
+| FTS.TO | Long | 85.610 | 85.300 | 2026-12-10T21:30:00.000Z | fresh | $-0.88 |
+| ABX.TO | Short | 50.120 | 50.300 | 2026-12-10T21:30:00.000Z | fresh | $-0.40 |
+| AEM.TO | Short | 249.510 | 248.710 | 2026-12-10T21:30:00.000Z | fresh | $0.55 |
+| CM.TO | Short | 151.540 | 150.320 | 2026-12-10T21:30:00.000Z | fresh | $1.77 |
 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 3; reconstructed entries: 15; pending signals: 0.
-This run discrepancies: 10; prior records not re-observed: 1; candle/data diagnostics: 1.
+Prospective entries: 3; reconstructed entries: 20; pending signals: 0.
+This run discrepancies: 5; prior records not re-observed: 2; candle/data diagnostics: 1.
 
 ### Performance by evidence provenance
 
