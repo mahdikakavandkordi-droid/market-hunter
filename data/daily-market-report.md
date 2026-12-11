@@ -1,23 +1,25 @@
 # Market Hunter — Daily Market Report
 
-**As of:** 2026-12-09
+**As of:** 2026-12-10
 
 ## Executive read
 
 - Mixed cross-market environment.
-- All tracked markets are aligned to 2026-12-09.
+- All tracked markets are aligned to 2026-12-10.
 - The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets.
 
 ## Key developments
 
 - **Caution:** Nasdaq-100: broader analog is usable, but the exact current setup has materially weaker recent follow-through.
 - **Caution:** S&P 500: broader analog is usable, but the exact current setup has materially weaker recent follow-through.
+- **Caution:** TSX Composite: broader analog is usable, but the exact current setup has materially weaker recent follow-through.
 - **Context:** Gold: trend is strong near highs, but historical follow-through is not automatically stronger than baseline.
+- **Watch:** Silver: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now.
 
 ## Group read
 
 - **Equities: Weakening** — Most tracked markets in this group show weakening short-term conditions.
-- **Metals: Mixed** — Signals are mixed across the tracked markets.
+- **Metals: Weakening** — Most tracked markets in this group show weakening short-term conditions.
 - **Crypto: Mixed** — Signals are mixed across the tracked markets.
 
 ## Key divergences
@@ -26,83 +28,84 @@
 
 ## What to watch next
 
-- **Ethereum:** bullish continuation above 1722.61 · trend warning near 1594.11 · structure risk below 1245.52.
-- **Nasdaq-100:** bullish continuation above 27747.08 · trend warning near 26983.16 · structure risk below 26606.43.
-- **S&P 500:** bullish continuation above 7415.64 · trend warning near 7322.49 · structure risk below 6970.11.
-- **Gold:** bullish continuation above 4097.2 · trend warning near 3736.58 · structure risk below 3594.8.
-- **Bitcoin:** bullish continuation above 61417.13 · trend warning near 55586.33 · structure risk below 40863.93.
+- **Nasdaq-100:** bullish continuation above 27747.08 · trend warning near 26863.45 · structure risk below 24970.66.
+- **S&P 500:** bullish continuation above 7415.64 · trend warning near 7293.85 · structure risk below 6970.11.
+- **Ethereum:** bullish continuation above 1722.61 · trend warning near 1585.54 · structure risk below 1245.52.
+- **TSX Composite:** bullish continuation above 35123.6 · trend warning near 34898.02 · structure risk below 34691.2.
+- **Gold:** bullish continuation above 4097.2 · trend warning near 3723.85 · structure risk below 3594.8.
 
 ## Market detail
 
 ### TSX Composite
-- **State:** Mixed / Range / Mixed
-- **Returns:** 1D +0.7% · 5D +0.8% · 20D -2% · 60D +0.3%
-- **Historical read:** 5 sessions: Mixed · 10: Cautious · 20: Mixed
-- **Framing:** Two-sided / evidence mixed
-- **Outlook:** Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.
-- **Watch next:** bullish continuation above 35730.8 · trend warning near 34962.6 · structure risk below 35491.6.
+- **State:** Bear / Weakening
+- **Returns:** 1D -2.3% · 5D -1.8% · 20D -3.6% · 60D -1.8%
+- **Historical read:** 5 sessions: Mixed · 10: Supportive · 20: Supportive
+- **Framing:** Broader setup constructive, exact setup caution
+- **Outlook:** Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.
+- **Watch next:** bullish continuation above 35123.6 · trend warning near 34898.02 · structure risk below 34691.2.
+- **Specific setup caution:** Broader analog is more robust, but the exact current setup has shown materially weaker recent follow-through.
 
 ### S&P 500
 - **State:** Bear / Weakening
-- **Returns:** 1D +0% · 5D -1.9% · 20D -3.5% · 60D -4.3%
+- **Returns:** 1D -2.9% · 5D -4.8% · 20D -7.5% · 60D -6.7%
 - **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Mixed
 - **Framing:** Broader setup constructive, exact setup caution
 - **Outlook:** Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.
-- **Watch next:** bullish continuation above 7415.64 · trend warning near 7322.49 · structure risk below 6970.11.
+- **Watch next:** bullish continuation above 7415.64 · trend warning near 7293.85 · structure risk below 6970.11.
 - **Specific setup caution:** Broader analog is more robust, but the exact current setup has shown materially weaker recent follow-through.
 
 ### Nasdaq-100
 - **State:** Bear / Weakening
-- **Returns:** 1D +0.6% · 5D -1.9% · 20D -3.2% · 60D -7.2%
+- **Returns:** 1D -3.3% · 5D -5.9% · 20D -8.4% · 60D -10.2%
 - **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Mixed
 - **Framing:** Broader setup constructive, exact setup caution
 - **Outlook:** Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.
-- **Watch next:** bullish continuation above 27747.08 · trend warning near 26983.16 · structure risk below 26606.43.
+- **Watch next:** bullish continuation above 27747.08 · trend warning near 26863.45 · structure risk below 24970.66.
 - **Specific setup caution:** Broader analog is more robust, but the exact current setup has shown materially weaker recent follow-through.
 
 ### Gold
 - **State:** Bear / Breakout / Near High
-- **Returns:** 1D +0.1% · 5D +3.3% · 20D -5.7% · 60D -12.3%
+- **Returns:** 1D -1.5% · 5D -0.7% · 20D -6.4% · 60D -14.6%
 - **Historical read:** 5 sessions: Cautious · 10: Cautious · 20: Cautious
 - **Framing:** Historical analogs cautious
 - **Outlook:** Current analogs have historically underperformed this market's baseline across the tested horizons.
-- **Watch next:** bullish continuation above 4097.2 · trend warning near 3736.58 · structure risk below 3594.8.
+- **Watch next:** bullish continuation above 4097.2 · trend warning near 3723.85 · structure risk below 3594.8.
 
 ### Silver
-- **State:** Bear / Range / Mixed
-- **Returns:** 1D +1.2% · 5D +2.8% · 20D -11% · 60D -28.1%
-- **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Supportive
+- **State:** Strong Bear / Weakening
+- **Returns:** 1D -3.4% · 5D -4.4% · 20D -15.4% · 60D -31.7%
+- **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Mixed
 - **Framing:** Historical analogs supportive
 - **Outlook:** Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.
-- **Watch next:** bullish continuation above 46.42 · trend warning near 44.95 · structure risk below 42.
+- **Watch next:** bullish continuation above 44.6 · trend warning near 44.55 · structure risk below 42.
 
 ### Bitcoin
 - **State:** Strong Bear / Recovery Attempt
-- **Returns:** 1D +6.6% · 5D +11.2% · 20D -18.6% · 60D -39.2%
+- **Returns:** 1D -7% · 5D +9% · 20D -20.3% · 60D -44%
 - **Historical read:** 5 sessions: Mixed · 10: Improving, longer-term caution · 20: Improving, longer-term caution
 - **Framing:** Two-sided / evidence mixed
 - **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
-- **Watch next:** bullish continuation above 61417.13 · trend warning near 55586.33 · structure risk below 40863.93.
+- **Watch next:** bullish continuation above 61417.13 · trend warning near 54990.22 · structure risk below 40863.93.
 
 ### Ethereum
 - **State:** Strong Bear / Recovery Attempt
-- **Returns:** 1D +5.7% · 5D +6.9% · 20D -14% · 60D -39.7%
+- **Returns:** 1D -4.1% · 5D +9.1% · 20D -10.6% · 60D -42.9%
 - **Historical read:** 5 sessions: Cautious · 10: Improving, longer-term caution · 20: Mixed
 - **Framing:** Two-sided / evidence mixed
 - **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
-- **Watch next:** bullish continuation above 1722.61 · trend warning near 1594.11 · structure risk below 1245.52.
+- **Watch next:** bullish continuation above 1722.61 · trend warning near 1585.54 · structure risk below 1245.52.
 
 
 ## Hunter context
 
 Final shortlist: 6 charts. 5 additional validated stage picks remain in the backend.
 
-1. GIL.TO — Early Watch
-2. RCI-B.TO — Attractive Growth
-3. KXS.TO — Established Move
-4. EQB.TO — Early Watch
-5. WSP.TO — Attractive Growth
-6. ACO-X.TO — Established Move
+1. RCI-B.TO — Attractive Growth
+2. AAV.TO — Established Move
+3. WSP.TO — Attractive Growth
+4. KXS.TO — Established Move
+5. SOBO.TO — Attractive Growth
+6. PET.TO — Established Move
 
 ---
 Scenario framing is empirical and descriptive. It is not a price target or buy/sell signal.
