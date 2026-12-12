@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — metals-5 — Corrected Evidence v2
 
-Mode: stock; generated 2026-12-11T14:57:45.657Z; start 2026-10-01; universe 5.
+Mode: stock; generated 2026-12-12T14:43:59.682Z; start 2026-10-01; universe 5.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1081.61; return 8.2%; realized-event max DD -0.0%.
-Marked equity $1085.60; return 8.6%; observed marked max DD -0.6%; quality fresh.
+Marked equity $1086.82; return 8.7%; observed marked max DD -0.6%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:48.473Z; first complete marked-equity observation 2026-10-04T14:55:48.473Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,13 +23,13 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---|---|---:|
-| PPLT | Short | 11.929 | 11.840 | 2026-12-10T21:30:00.000Z | fresh | $1.57 |
-| SLV | Short | 39.840 | 39.280 | 2026-12-10T21:30:00.000Z | fresh | $2.42 |
+| PPLT | Short | 11.929 | 11.760 | 2026-12-11T21:30:00.000Z | fresh | $2.98 |
+| SLV | Short | 39.840 | 39.325 | 2026-12-11T21:30:00.000Z | fresh | $2.22 |
 
 ## Evidence integrity
 
 Legacy provenance unknown 0; prospective 0; reconstructed 8; pending 0.
-This run discrepancies 0; prior not re-observed 0; candle/data diagnostics 20.
+This run discrepancies 5; prior not re-observed 0; candle/data diagnostics 10.
 
 ### Performance by evidence provenance
 
@@ -52,22 +52,12 @@ This run discrepancies 0; prior not re-observed 0; candle/data diagnostics 20.
 
 - No fetch failures this run.
 - Data diagnostic: {"symbol":"GLD","mode":"stock","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
-- Data diagnostic: {"symbol":"GLD","mode":"stock","type":"off_session_grid","date":"2026-12-11","t":1797001064000}
 - Data diagnostic: {"symbol":"GLD","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"GLD","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-12-11","segment":0,"expected":[0,1,2,3],"present":[0]}
 - Data diagnostic: {"symbol":"SLV","mode":"stock","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
-- Data diagnostic: {"symbol":"SLV","mode":"stock","type":"off_session_grid","date":"2026-12-11","t":1797001060000}
 - Data diagnostic: {"symbol":"SLV","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"SLV","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-12-11","segment":0,"expected":[0,1,2,3],"present":[0]}
 - Data diagnostic: {"symbol":"CPER","mode":"stock","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
-- Data diagnostic: {"symbol":"CPER","mode":"stock","type":"off_session_grid","date":"2026-12-11","t":1797001000000}
 - Data diagnostic: {"symbol":"CPER","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"CPER","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-12-11","segment":0,"expected":[0,1,2,3],"present":[0]}
 - Data diagnostic: {"symbol":"PPLT","mode":"stock","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
-- Data diagnostic: {"symbol":"PPLT","mode":"stock","type":"off_session_grid","date":"2026-12-11","t":1797001063000}
 - Data diagnostic: {"symbol":"PPLT","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"PPLT","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-12-11","segment":0,"expected":[0,1,2,3],"present":[0]}
 - Data diagnostic: {"symbol":"PALL","mode":"stock","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
-- Data diagnostic: {"symbol":"PALL","mode":"stock","type":"off_session_grid","date":"2026-12-11","t":1797000952000}
 - Data diagnostic: {"symbol":"PALL","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"PALL","mode":"stock","type":"incomplete_or_missing_exchange_bar","date":"2026-12-11","segment":0,"expected":[0,1,2,3],"present":[0]}
