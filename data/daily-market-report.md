@@ -1,11 +1,11 @@
 # Market Hunter — Daily Market Report
 
-**As of:** 2026-12-10
+**As of:** 2026-12-10 to 2026-12-11 (TSX 2026-12-10 · SP500 2026-12-10 · NASDAQ100 2026-12-10 · GOLD 2026-12-10 · SILVER 2026-12-10 · BTC 2026-12-11 · ETH 2026-12-11)
 
 ## Executive read
 
 - Mixed cross-market environment.
-- All tracked markets are aligned to 2026-12-10.
+- Completed-session dates differ by instrument: TSX 2026-12-10 · SP500 2026-12-10 · NASDAQ100 2026-12-10 · GOLD 2026-12-10 · SILVER 2026-12-10 · BTC 2026-12-11 · ETH 2026-12-11.
 - The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets.
 
 ## Key developments
@@ -30,8 +30,8 @@
 
 - **Nasdaq-100:** bullish continuation above 27747.08 · trend warning near 26863.45 · structure risk below 24970.66.
 - **S&P 500:** bullish continuation above 7415.64 · trend warning near 7293.85 · structure risk below 6970.11.
-- **Ethereum:** bullish continuation above 1722.61 · trend warning near 1585.54 · structure risk below 1245.52.
 - **TSX Composite:** bullish continuation above 35123.6 · trend warning near 34898.02 · structure risk below 34691.2.
+- **Ethereum:** bullish continuation above 1539.9 · trend warning near 1573.86 · structure risk below 1402.73.
 - **Gold:** bullish continuation above 4097.2 · trend warning near 3723.85 · structure risk below 3594.8.
 
 ## Market detail
@@ -81,19 +81,19 @@
 
 ### Bitcoin
 - **State:** Strong Bear / Recovery Attempt
-- **Returns:** 1D -7% · 5D +9% · 20D -20.3% · 60D -44%
+- **Returns:** 1D +0.1% · 5D +1.1% · 20D -21.9% · 60D -42.6%
 - **Historical read:** 5 sessions: Mixed · 10: Improving, longer-term caution · 20: Improving, longer-term caution
 - **Framing:** Two-sided / evidence mixed
 - **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
-- **Watch next:** bullish continuation above 61417.13 · trend warning near 54990.22 · structure risk below 40863.93.
+- **Watch next:** bullish continuation above 51023.45 · trend warning near 54332.04 · structure risk below 40863.93.
 
 ### Ethereum
 - **State:** Strong Bear / Recovery Attempt
-- **Returns:** 1D -4.1% · 5D +9.1% · 20D -10.6% · 60D -42.9%
+- **Returns:** 1D +0% · 5D +1.2% · 20D -13.9% · 60D -40.7%
 - **Historical read:** 5 sessions: Cautious · 10: Improving, longer-term caution · 20: Mixed
 - **Framing:** Two-sided / evidence mixed
 - **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
-- **Watch next:** bullish continuation above 1722.61 · trend warning near 1585.54 · structure risk below 1245.52.
+- **Watch next:** bullish continuation above 1539.9 · trend warning near 1573.86 · structure risk below 1402.73.
 
 
 ## Hunter context
