@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-11T12:11:20.670Z
+Generated: 2026-12-12T12:23:53.610Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -17,8 +17,8 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $968.42; realized return: -3.2%.
-Marked equity: $969.46; marked return: -3.1%; mark quality: fresh.
-Unrealized P/L: $1.04.
+Marked equity: $968.64; marked return: -3.1%; mark quality: fresh.
+Unrealized P/L: $0.22.
 Realized-event max drawdown: -4.5%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,16 +28,16 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| FTS.TO | Long | 85.610 | 85.300 | 2026-12-10T21:30:00.000Z | fresh | $-0.88 |
-| ABX.TO | Short | 50.120 | 50.300 | 2026-12-10T21:30:00.000Z | fresh | $-0.40 |
-| AEM.TO | Short | 249.510 | 248.710 | 2026-12-10T21:30:00.000Z | fresh | $0.55 |
-| CM.TO | Short | 151.540 | 150.320 | 2026-12-10T21:30:00.000Z | fresh | $1.77 |
+| FTS.TO | Long | 85.610 | 84.660 | 2026-12-11T21:30:00.000Z | fresh | $-2.70 |
+| ABX.TO | Short | 50.120 | 50.670 | 2026-12-11T21:30:00.000Z | fresh | $-1.23 |
+| AEM.TO | Short | 249.510 | 249.780 | 2026-12-11T21:30:00.000Z | fresh | $-0.19 |
+| CM.TO | Short | 151.540 | 148.550 | 2026-12-11T21:30:00.000Z | fresh | $4.34 |
 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 3; reconstructed entries: 20; pending signals: 0.
-This run discrepancies: 5; prior records not re-observed: 2; candle/data diagnostics: 1.
+Prospective entries: 3; reconstructed entries: 22; pending signals: 0.
+This run discrepancies: 15; prior records not re-observed: 3; candle/data diagnostics: 1.
 
 ### Performance by evidence provenance
 
