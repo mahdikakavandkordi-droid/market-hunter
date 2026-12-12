@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-11T12:20:52.173Z; forward start: 2026-10-01; universe: 37.
+Generated: 2026-12-12T12:29:37.032Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1029.34; return 2.9%; realized-event max DD -3.1%.
-Marked equity $1034.74; return 3.5%; observed marked max DD -3.2%; quality fresh.
+Marked equity $1029.13; return 2.9%; observed marked max DD -3.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:45.085Z; first complete marked-equity observation 2026-10-04T14:55:45.085Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,14 +23,15 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| QSR.TO | Long | 111.210 | 113.430 | fresh | $2.81 |
-| GIL.TO | Short | 48.090 | 47.330 | fresh | $1.91 |
-| TECK-B.TO | Short | 77.520 | 77.160 | fresh | $0.69 |
+| QSR.TO | Long | 111.210 | 114.780 | fresh | $4.52 |
+| GIL.TO | Short | 48.090 | 49.480 | fresh | $-3.49 |
+| TECK-B.TO | Short | 77.520 | 77.640 | fresh | $-0.23 |
+| CCO.TO | Short | 90.960 | 91.360 | fresh | $-1.00 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 2; prospective 4; reconstructed 26; pending 2.
-This run discrepancies 9; prior not re-observed 0; candle/data diagnostics 4.
+Legacy provenance unknown 2; prospective 6; reconstructed 27; pending 1.
+This run discrepancies 9; prior not re-observed 1; candle/data diagnostics 4.
 
 ### Performance by evidence provenance
 
