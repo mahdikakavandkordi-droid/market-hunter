@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-12T11:56:05.242Z; mode: forward_shadow.
+Generated: 2026-12-13T04:48:56.369Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
 Open 7; pending 0; closed 106; lifecycle reviews 0.
-Realized equity $1038.82; marked equity $1021.39; mark quality fresh.
+Realized equity $1038.82; marked equity $1026.34; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -16,17 +16,17 @@ Realized equity $1038.82; marked equity $1021.39; mark quality fresh.
 ## Positions
 
 - ADA-USD: Short open; entry 0.12363000214099884; current stop 0.12998000106641225; provenance prospective; gap none
-- DOGE-USD: Short open; entry 0.046709999442100525; current stop 0.04933571283306394; provenance prospective; gap none
-- LINK-USD: Short open; entry 6.988999843597412; current stop 7.416142736162458; provenance prospective; gap none
-- SOL-USD: Short open; entry 56.599998474121094; current stop 59.7542849949428; provenance prospective; gap none
+- DOGE-USD: Short open; entry 0.046709999442100525; current stop 0.04906357212790421; provenance prospective; gap none
+- LINK-USD: Short open; entry 6.988999843597412; current stop 7.396357195717948; provenance prospective; gap none
+- SOL-USD: Short open; entry 56.599998474121094; current stop 59.26357242039272; provenance prospective; gap none
 - XLM-USD: Short open; entry 0.12223000079393387; current stop 0.12776171416044235; provenance prospective; gap none
-- BCH-USD: Short open; entry 188.66000366210938; current stop 197.67857360839844; provenance prospective; gap none
-- XRP-USD: Short open; entry 0.7741000056266785; current stop 0.8108999729156494; provenance prospective; gap none
+- BCH-USD: Short open; entry 188.66000366210938; current stop 196.54927934919084; provenance prospective; gap none
+- XRP-USD: Short open; entry 0.7741000056266785; current stop 0.806799978017807; provenance prospective; gap none
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-11T14:57:40.139Z; stale true.
+SMC ledger as of 2026-12-12T14:43:54.982Z; stale true.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
-SMC closed 56; challenger closed 106. No winner is claimed from a small sample.
+SMC closed 57; challenger closed 106. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical shorts/fractional shares, fixed-R costs excluding borrow/funding/FX/dividends, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.
