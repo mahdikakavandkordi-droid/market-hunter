@@ -1,6 +1,6 @@
 # Mean Reversion V1 — crypto-15
-Generated: 2026-12-13T04:56:04.227Z; mode: forward_shadow.
-Forward start: 2026-10-04T20:24:23.948534+00:00; universe 15; failed fetch/review symbols 15.
+Generated: 2026-12-13T20:24:42.419Z; mode: forward_shadow.
+Forward start: 2026-10-04T20:24:23.948534+00:00; universe 15; failed fetch/review symbols 0.
 Open 0; pending 0; closed 15; lifecycle reviews 0.
 Realized equity $926.22; marked equity $926.22; mark quality fresh.
 ## Evidence provenance
@@ -18,8 +18,8 @@ Realized equity $926.22; marked equity $926.22; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-12T14:43:54.982Z; stale true. Trend ledger as of 2026-12-13T04:48:56.369Z; stale false.
+SMC ledger as of 2026-12-13T13:18:21.557Z; stale false. Trend ledger as of 2026-12-13T20:13:12.470Z; stale false.
 New entries in the common forward window only; existing SMC and Trend positions before launch are excluded. Baseline source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules and holding horizons. Comparisons include newly entered positions only, even if the baseline signal predates launch; they are parallel observational evidence, not matched-price replay.
-SMC closed 57; Trend closed 106; challenger closed 15. No winner is claimed from a small sample.
+SMC closed 58; Trend closed 108; challenger closed 15. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical fractional shares, fixed-R costs excluding FX/dividends and variable spreads, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.
