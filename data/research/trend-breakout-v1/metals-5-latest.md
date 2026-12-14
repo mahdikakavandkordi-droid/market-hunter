@@ -1,8 +1,8 @@
 # Trend Breakout V1 — metals-5
-Generated: 2026-12-13T20:13:12.470Z; mode: forward_shadow.
-Forward start: 2026-10-04T19:55:57.808303+00:00; universe 5; failed fetch/review symbols 0.
+Generated: 2026-12-14T09:04:40.323Z; mode: forward_shadow.
+Forward start: 2026-10-04T19:55:57.808303+00:00; universe 5; failed fetch/review symbols 5.
 Open 3; pending 0; closed 11; lifecycle reviews 3.
-Realized equity $1060.45; marked equity $1087.48; mark quality fresh.
+Realized equity $1060.45; marked equity n/a; mark quality incomplete_missing_marks.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |

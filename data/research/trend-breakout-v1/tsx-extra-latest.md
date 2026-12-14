@@ -1,8 +1,8 @@
 # Trend Breakout V1 — tsx-extra
-Generated: 2026-12-13T20:13:12.470Z; mode: forward_shadow.
-Forward start: 2026-10-04T19:55:57.808303+00:00; universe 37; failed fetch/review symbols 1.
+Generated: 2026-12-14T09:04:40.323Z; mode: forward_shadow.
+Forward start: 2026-10-04T19:55:57.808303+00:00; universe 37; failed fetch/review symbols 37.
 Open 13; pending 2; closed 74; lifecycle reviews 0.
-Realized equity $1042.89; marked equity $1042.67; mark quality fresh.
+Realized equity $1042.89; marked equity n/a; mark quality incomplete_missing_marks.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |

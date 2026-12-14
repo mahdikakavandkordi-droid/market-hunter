@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-13T20:13:12.470Z; mode: forward_shadow.
-Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
+Generated: 2026-12-14T09:04:40.323Z; mode: forward_shadow.
+Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 15.
 Open 5; pending 0; closed 108; lifecycle reviews 0.
-Realized equity $1028.99; marked equity $1017.85; mark quality fresh.
+Realized equity $1028.99; marked equity n/a; mark quality incomplete_missing_marks.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -23,7 +23,7 @@ Realized equity $1028.99; marked equity $1017.85; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-13T13:18:21.557Z; stale false.
+SMC ledger as of 2026-12-13T13:18:21.557Z; stale true.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 58; challenger closed 108. No winner is claimed from a small sample.
 
