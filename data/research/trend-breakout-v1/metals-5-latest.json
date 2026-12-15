@@ -2,34 +2,150 @@
   "version": "trend-breakout-v1",
   "mode": "forward_shadow",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "generatedAt": "2026-12-14T09:04:40.323Z",
+  "generatedAt": "2026-12-15T06:56:05.328Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "cohort": "metals-5",
   "universe": 5,
-  "failures": [
+  "failures": [],
+  "diagnostics": [
     {
-      "symbol": "CPER",
-      "error": "http_429"
-    },
-    {
-      "symbol": "SLV",
-      "error": "http_429"
-    },
-    {
-      "symbol": "GLD",
-      "error": "http_429"
+      "symbol": "PPLT",
+      "type": "off_session_grid",
+      "date": "2026-11-27",
+      "t": 1795802400000
     },
     {
       "symbol": "PPLT",
-      "error": "http_429"
+      "type": "incomplete_or_missing_exchange_bar",
+      "date": "2026-11-27",
+      "segment": 0,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "symbol": "CPER",
+      "type": "off_session_grid",
+      "date": "2026-11-27",
+      "t": 1795802400000
+    },
+    {
+      "symbol": "CPER",
+      "type": "incomplete_or_missing_exchange_bar",
+      "date": "2026-11-27",
+      "segment": 0,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "symbol": "GLD",
+      "type": "off_session_grid",
+      "date": "2026-11-27",
+      "t": 1795802400000
+    },
+    {
+      "symbol": "GLD",
+      "type": "incomplete_or_missing_exchange_bar",
+      "date": "2026-11-27",
+      "segment": 0,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "symbol": "SLV",
+      "type": "off_session_grid",
+      "date": "2026-11-27",
+      "t": 1795802400000
+    },
+    {
+      "symbol": "SLV",
+      "type": "incomplete_or_missing_exchange_bar",
+      "date": "2026-11-27",
+      "segment": 0,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1,
+        2
+      ]
     },
     {
       "symbol": "PALL",
-      "error": "http_429"
+      "type": "off_session_grid",
+      "date": "2026-11-27",
+      "t": 1795802400000
+    },
+    {
+      "symbol": "PALL",
+      "type": "incomplete_or_missing_exchange_bar",
+      "date": "2026-11-27",
+      "segment": 0,
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "present": [
+        0,
+        1,
+        2
+      ]
     }
   ],
-  "diagnostics": [],
-  "inputs": [],
+  "inputs": [
+    {
+      "symbol": "PPLT",
+      "sha256": "b3a8ecf12fdb44180d7a5ed2a5a8a52095714ace8c7be0a9d719b61075d2edb6"
+    },
+    {
+      "symbol": "CPER",
+      "sha256": "e47be591619f94417c06632b183a9f856e11f48fcd389f5e0d2efa909f019498"
+    },
+    {
+      "symbol": "GLD",
+      "sha256": "6e9999f8d78b2e1691d217e7baa565deb6fc837958c19b14d4a8aa841842a47c"
+    },
+    {
+      "symbol": "SLV",
+      "sha256": "7dd2bd953fa7f4e65df72f7e720f5e6b2658e48a540dd247bff87651f09aefbc"
+    },
+    {
+      "symbol": "PALL",
+      "sha256": "abf7c23ef8abdee0d31e74fcb76cbe65446e22ebc04291a83fdae454a0af73f6"
+    }
+  ],
   "trades": [
     {
       "symbol": "PALL",
@@ -670,6 +786,39 @@
         "exitBarStartT": "2026-11-27T14:30:00.000Z",
         "exitBarEndT": "2026-11-27T18:30:00.000Z"
       }
+    },
+    {
+      "symbol": "CPER",
+      "signalT": "2026-12-14T14:30:00.000Z",
+      "dir": -1,
+      "status": "pending_entry",
+      "signalSnapshot": {
+        "signalCompletedAt": "2026-12-14T18:30:00.000Z",
+        "dailyAsOf": "2026-12-11",
+        "dailyClose": 32.4900016784668,
+        "dailySma": 37.72704996109009,
+        "breakoutHigh": 33.91999816894531,
+        "breakoutLow": 32.20500183105469,
+        "atr14": 0.4298349108014788,
+        "signalClose": 31.530000686645508
+      },
+      "entryT": null,
+      "entry": null,
+      "stop": null,
+      "target": null,
+      "risk": null,
+      "R": null,
+      "exitT": null,
+      "decisionId": "CPER|2026-12-14T14:30:00.000Z|-1",
+      "historicalDiagnostic": false,
+      "decisionAvailableAt": "2026-12-15T06:56:05.328Z",
+      "firstObservedAt": "2026-12-15T06:56:05.328Z",
+      "firstObservedProvenance": {
+        "tracker": "trend-breakout-v1",
+        "runKey": "trend-breakout-v1|49483363240|1",
+        "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+      },
+      "entryObservationClass": "pending"
     }
   ],
   "summary": {
@@ -786,7 +935,7 @@
         "open": 0
       }
     },
-    "pending": 0,
+    "pending": 1,
     "open": 3,
     "needsReview": 3
   },
@@ -901,18 +1050,15 @@
         "equity": 1060.4522830418805
       }
     ],
-    "markedCurrentEquity": null,
-    "markedReturnPct": null,
+    "markedCurrentEquity": 1103.652849596977,
+    "markedReturnPct": 0.10365284959697685,
     "markedObservation": {
-      "runKey": "trend-breakout-v1|49250266450|1",
-      "observedAt": "2026-12-14T09:04:40.323Z",
-      "quality": "incomplete_missing_marks",
-      "markedEquity": null,
-      "totalUnrealizedPnl": null,
-      "missingSymbols": [
-        "SLV",
-        "PALL"
-      ],
+      "runKey": "trend-breakout-v1|49483363240|1",
+      "observedAt": "2026-12-15T06:56:05.328Z",
+      "quality": "fresh",
+      "markedEquity": 1103.652849596977,
+      "totalUnrealizedPnl": 43.200566555096614,
+      "missingSymbols": [],
       "staleSymbols": [],
       "invalidMarkSymbols": [],
       "positions": [
@@ -967,11 +1113,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": null,
-          "markT": null,
-          "markStatus": "missing",
-          "unrealizedPnl": null,
-          "markedPositionValue": null
+          "markPrice": 37.7599983215332,
+          "markT": "2026-12-14T21:30:00.000Z",
+          "markStatus": "fresh",
+          "markSource": "completed_4h_close",
+          "unrealizedPnl": 29.41058555763235,
+          "markedPositionValue": 275.63946552876865
         },
         {
           "symbol": "PALL",
@@ -1024,11 +1171,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": null,
-          "markT": null,
-          "markStatus": "missing",
-          "unrealizedPnl": null,
-          "markedPositionValue": null
+          "markPrice": 16,
+          "markT": "2026-12-14T21:30:00.000Z",
+          "markStatus": "fresh",
+          "markSource": "completed_4h_close",
+          "unrealizedPnl": 13.789980997464268,
+          "markedPositionValue": 262.30290944583305
         }
       ]
     },
@@ -4000,6 +4148,15 @@
           "PALL"
         ],
         "staleSymbols": []
+      },
+      {
+        "runKey": "trend-breakout-v1|49483363240|1",
+        "observedAt": "2026-12-15T06:56:05.328Z",
+        "quality": "fresh",
+        "markedEquity": 1103.652849596977,
+        "totalUnrealizedPnl": 43.200566555096614,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T19:58:21.240Z",
@@ -4767,11 +4924,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": null,
-        "markT": null,
-        "markStatus": "missing",
-        "unrealizedPnl": null,
-        "markedPositionValue": null
+        "markPrice": 37.7599983215332,
+        "markT": "2026-12-14T21:30:00.000Z",
+        "markStatus": "fresh",
+        "markSource": "completed_4h_close",
+        "unrealizedPnl": 29.41058555763235,
+        "markedPositionValue": 275.63946552876865
       },
       {
         "symbol": "PALL",
@@ -4824,11 +4982,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": null,
-        "markT": null,
-        "markStatus": "missing",
-        "unrealizedPnl": null,
-        "markedPositionValue": null
+        "markPrice": 16,
+        "markT": "2026-12-14T21:30:00.000Z",
+        "markStatus": "fresh",
+        "markSource": "completed_4h_close",
+        "unrealizedPnl": 13.789980997464268,
+        "markedPositionValue": 262.30290944583305
       }
     ],
     "skipped": [
@@ -4926,7 +5085,7 @@
   },
   "comparison": {
     "commonStart": "2026-10-04T19:55:57.808303+00:00",
-    "smcLedgerAsOf": "2026-12-13T13:18:26.313Z",
+    "smcLedgerAsOf": "2026-12-14T13:56:40.094Z",
     "smcStale": false,
     "description": "New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.",
     "smc": {
@@ -5122,18 +5281,15 @@
             "equity": 1081.6120715682102
           }
         ],
-        "markedCurrentEquity": null,
-        "markedReturnPct": null,
+        "markedCurrentEquity": 1097.2678931318878,
+        "markedReturnPct": 0.09726789313188777,
         "markedObservation": {
-          "runKey": "trend-breakout-v1|49250266450|1",
-          "observedAt": "2026-12-14T09:04:40.323Z",
-          "quality": "incomplete_missing_marks",
-          "markedEquity": null,
-          "totalUnrealizedPnl": null,
-          "missingSymbols": [
-            "PPLT",
-            "SLV"
-          ],
+          "runKey": "trend-breakout-v1|49483363240|1",
+          "observedAt": "2026-12-15T06:56:05.328Z",
+          "quality": "fresh",
+          "markedEquity": 1097.2678931318878,
+          "totalUnrealizedPnl": 15.655821563677694,
+          "missingSymbols": [],
           "staleSymbols": [],
           "invalidMarkSymbols": [],
           "positions": [
@@ -5240,11 +5396,12 @@
               "portfolioStatus": "open",
               "effectiveExitMs": null,
               "legacyExitTimingAdjusted": false,
-              "markPrice": null,
-              "markT": null,
-              "markStatus": "missing",
-              "unrealizedPnl": null,
-              "markedPositionValue": null
+              "markPrice": 11.550000190734863,
+              "markT": "2026-12-14T21:30:00.000Z",
+              "markStatus": "fresh",
+              "markSource": "completed_4h_close",
+              "unrealizedPnl": 6.673187222128772,
+              "markedPositionValue": 216.44368235492698
             },
             {
               "symbol": "SLV",
@@ -5349,31 +5506,29 @@
               "portfolioStatus": "open",
               "effectiveExitMs": null,
               "legacyExitTimingAdjusted": false,
-              "markPrice": null,
-              "markT": null,
-              "markStatus": "missing",
-              "unrealizedPnl": null,
-              "markedPositionValue": null
+              "markPrice": 37.7599983215332,
+              "markT": "2026-12-14T21:30:00.000Z",
+              "markStatus": "fresh",
+              "markSource": "completed_4h_close",
+              "unrealizedPnl": 8.982634341548922,
+              "markedPositionValue": 181.03447977501634
             }
           ]
         },
         "markedEquitySeries": [
           {
-            "runKey": "trend-breakout-v1|49250266450|1",
-            "observedAt": "2026-12-14T09:04:40.323Z",
-            "quality": "incomplete_missing_marks",
-            "markedEquity": null,
-            "totalUnrealizedPnl": null,
-            "missingSymbols": [
-              "PPLT",
-              "SLV"
-            ],
+            "runKey": "trend-breakout-v1|49483363240|1",
+            "observedAt": "2026-12-15T06:56:05.328Z",
+            "quality": "fresh",
+            "markedEquity": 1097.2678931318878,
+            "totalUnrealizedPnl": 15.655821563677694,
+            "missingSymbols": [],
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-14T09:04:40.323Z",
-        "firstCompleteMarkedEquityAt": null,
-        "markedObservedMaxDrawdownPct": null,
+        "markedSeriesCoverageStartAt": "2026-12-15T06:56:05.328Z",
+        "firstCompleteMarkedEquityAt": "2026-12-15T06:56:05.328Z",
+        "markedObservedMaxDrawdownPct": 0,
         "costAccounting": {
           "closedTradeCostR": 0.05,
           "chargedOnceOnSettlement": true,
@@ -6407,11 +6562,12 @@
             "portfolioStatus": "open",
             "effectiveExitMs": null,
             "legacyExitTimingAdjusted": false,
-            "markPrice": null,
-            "markT": null,
-            "markStatus": "missing",
-            "unrealizedPnl": null,
-            "markedPositionValue": null
+            "markPrice": 11.550000190734863,
+            "markT": "2026-12-14T21:30:00.000Z",
+            "markStatus": "fresh",
+            "markSource": "completed_4h_close",
+            "unrealizedPnl": 6.673187222128772,
+            "markedPositionValue": 216.44368235492698
           },
           {
             "symbol": "SLV",
@@ -6516,11 +6672,12 @@
             "portfolioStatus": "open",
             "effectiveExitMs": null,
             "legacyExitTimingAdjusted": false,
-            "markPrice": null,
-            "markT": null,
-            "markStatus": "missing",
-            "unrealizedPnl": null,
-            "markedPositionValue": null
+            "markPrice": 37.7599983215332,
+            "markT": "2026-12-14T21:30:00.000Z",
+            "markStatus": "fresh",
+            "markSource": "completed_4h_close",
+            "unrealizedPnl": 8.982634341548922,
+            "markedPositionValue": 181.03447977501634
           }
         ],
         "skipped": []

@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-14T09:04:40.323Z; mode: forward_shadow.
-Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 75.
-Open 25; pending 2; closed 118; lifecycle reviews 27.
-Realized equity $1032.07; marked equity n/a; mark quality incomplete_missing_marks.
+Generated: 2026-12-15T06:56:05.328Z; mode: forward_shadow.
+Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
+Open 25; pending 15; closed 118; lifecycle reviews 27.
+Realized equity $1032.07; marked equity $998.72; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -42,6 +42,19 @@ Realized equity $1032.07; marked equity n/a; mark quality incomplete_missing_mar
 - MCD: Long open; entry 283.0849914550781; current stop 274.97713361467635; provenance prospective; gap entry_history_unavailable
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
+- BA: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- BAC: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- CVX: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- FCX: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- MSFT: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- NEM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- QCOM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- SLB: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- XOM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- APD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- AXP: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- HON: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- NVDA: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
