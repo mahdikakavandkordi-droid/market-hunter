@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-15T06:56:05.328Z; mode: forward_shadow.
+Generated: 2026-12-16T03:04:42.338Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
-Open 25; pending 15; closed 118; lifecycle reviews 27.
-Realized equity $1032.07; marked equity $998.72; mark quality fresh.
+Open 38; pending 10; closed 118; lifecycle reviews 27.
+Realized equity $1032.07; marked equity $1000.29; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -42,24 +42,32 @@ Realized equity $1032.07; marked equity $998.72; mark quality fresh.
 - MCD: Long open; entry 283.0849914550781; current stop 274.97713361467635; provenance prospective; gap entry_history_unavailable
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
-- BA: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- BAC: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- CVX: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- FCX: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- MSFT: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- NEM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- QCOM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- SLB: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- XOM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- APD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- AXP: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- HON: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- NVDA: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- EOG: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- APD: Short open; entry 292.239990234375; current stop 297.41429574149; provenance prospective; gap none
+- AXP: Short open; entry 300.1099853515625; current stop 304.52874537876676; provenance prospective; gap none
+- BA: Short open; entry 151.39999389648438; current stop 158.71063668387276; provenance prospective; gap none
+- BAC: Short open; entry 44.130001068115234; current stop 45.61504473005022; provenance prospective; gap none
+- BLK: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- COP: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- CRM: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- CVX: Short open; entry 193.80999755859375; current stop 199.44642421177454; provenance prospective; gap none
+- FCX: Short open; entry 48.59000015258789; current stop 51.138572692871094; provenance prospective; gap none
+- HON: Short open; entry 224.5800018310547; current stop 229.33943067278182; provenance prospective; gap none
+- MSFT: Short open; entry 434; current stop 451.59893362862726; provenance prospective; gap none
+- NEE: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- NEM: Short open; entry 105; current stop 110.56427110944476; provenance prospective; gap none
+- NKE: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- NVDA: Short open; entry 123.1500015258789; current stop 132.0385616847447; provenance prospective; gap none
+- QCOM: Short open; entry 150.60000610351562; current stop 159.29286520821708; provenance prospective; gap none
+- SCHW: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- SLB: Short open; entry 42.150001525878906; current stop 44.17151696341379; provenance prospective; gap none
+- XOM: Short open; entry 148.48500061035156; current stop 153.08934456961495; provenance prospective; gap none
+- TXN: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-12T12:30:03.464Z; stale false.
+SMC ledger as of 2026-12-15T17:04:42.996Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
-SMC closed 45; challenger closed 118. No winner is claimed from a small sample.
+SMC closed 48; challenger closed 118. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical shorts/fractional shares, fixed-R costs excluding borrow/funding/FX/dividends, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.

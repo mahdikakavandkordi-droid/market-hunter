@@ -1,7 +1,7 @@
 {
   "version": "trend-breakout-v1",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "updatedAt": "2026-12-15T06:56:05.328Z",
+  "updatedAt": "2026-12-16T03:04:42.338Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "trades": [
     {
@@ -648,7 +648,7 @@
       "symbol": "CPER",
       "signalT": "2026-12-14T14:30:00.000Z",
       "dir": -1,
-      "status": "pending_entry",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-14T18:30:00.000Z",
         "dailyAsOf": "2026-12-11",
@@ -659,13 +659,13 @@
         "atr14": 0.4298349108014788,
         "signalClose": 31.530000686645508
       },
-      "entryT": null,
-      "entry": null,
-      "stop": null,
+      "entryT": "2026-12-15T14:30:00.000Z",
+      "entry": 31.239999771118164,
+      "stop": 32.09966959272112,
       "target": null,
-      "risk": null,
-      "R": null,
-      "exitT": null,
+      "risk": 0.8596698216029576,
+      "R": -0.9999999999999989,
+      "exitT": "2026-12-15T18:30:00.000Z",
       "decisionId": "CPER|2026-12-14T14:30:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-15T06:56:05.328Z",
@@ -675,7 +675,21 @@
         "runKey": "trend-breakout-v1|49483363240|1",
         "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
       },
-      "entryObservationClass": "pending"
+      "entryObservationClass": "prospective",
+      "currentStop": 32.09966959272112,
+      "bestClose": 31.239999771118164,
+      "holdingBars": 1,
+      "entryObservedAt": "2026-12-16T03:04:42.338Z",
+      "lastEvaluatedEndT": "2026-12-15T18:30:00.000Z",
+      "exitPriceAssumed": 32.09966959272112,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-12-15T14:30:00.000Z",
+        "exitBarEndT": "2026-12-15T18:30:00.000Z"
+      }
     }
   ],
   "runLog": [
@@ -2719,6 +2733,12 @@
     {
       "runKey": "trend-breakout-v1|49483363240|1",
       "observedAt": "2026-12-15T06:56:05.328Z",
+      "failures": [],
+      "diagnosticCount": 10
+    },
+    {
+      "runKey": "trend-breakout-v1|49706815690|1",
+      "observedAt": "2026-12-16T03:04:42.338Z",
       "failures": [],
       "diagnosticCount": 10
     }
@@ -5698,6 +5718,15 @@
       "quality": "fresh",
       "markedEquity": 1103.652849596977,
       "totalUnrealizedPnl": 43.200566555096614,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "trend-breakout-v1|49706815690|1",
+      "observedAt": "2026-12-16T03:04:42.338Z",
+      "quality": "fresh",
+      "markedEquity": 1088.570187404463,
+      "totalUnrealizedPnl": 35.7781218181145,
       "missingSymbols": [],
       "staleSymbols": []
     }
