@@ -1,5 +1,5 @@
 # Trend Breakout V1 — metals-5
-Generated: 2026-12-16T03:04:42.338Z; mode: forward_shadow.
+Generated: 2026-12-16T14:44:57.098Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 5; failed fetch/review symbols 0.
 Open 3; pending 0; closed 12; lifecycle reviews 3.
 Realized equity $1052.79; marked equity $1088.57; mark quality fresh.
@@ -21,7 +21,7 @@ Realized equity $1052.79; marked equity $1088.57; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-15T19:29:45.645Z; stale false.
+SMC ledger as of 2026-12-16T11:43:01.037Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 6; challenger closed 12. No winner is claimed from a small sample.
 
