@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-15T16:54:46.636Z
+Generated: 2026-12-16T10:15:02.627Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -17,8 +17,8 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $968.42; realized return: -3.2%.
-Marked equity: $985.14; marked return: -1.5%; mark quality: fresh.
-Unrealized P/L: $16.72.
+Marked equity: $985.08; marked return: -1.5%; mark quality: fresh.
+Unrealized P/L: $16.66.
 Realized-event max drawdown: -4.5%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,16 +28,16 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| FTS.TO | Long | 85.610 | 85.220 | 2026-12-14T21:30:00.000Z | fresh | $-1.11 |
-| ABX.TO | Short | 50.120 | 48.610 | 2026-12-14T21:30:00.000Z | fresh | $3.38 |
-| AEM.TO | Short | 249.510 | 240.170 | 2026-12-14T21:30:00.000Z | fresh | $6.45 |
-| CM.TO | Short | 151.540 | 146.030 | 2026-12-14T21:30:00.000Z | fresh | $7.99 |
+| FTS.TO | Long | 85.610 | 84.870 | 2026-12-15T21:30:00.000Z | fresh | $-2.10 |
+| ABX.TO | Short | 50.120 | 48.860 | 2026-12-15T21:30:00.000Z | fresh | $2.82 |
+| AEM.TO | Short | 249.510 | 240.930 | 2026-12-15T21:30:00.000Z | fresh | $5.93 |
+| CM.TO | Short | 151.540 | 144.640 | 2026-12-15T21:30:00.000Z | fresh | $10.01 |
 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
 Prospective entries: 3; reconstructed entries: 23; pending signals: 0.
-This run discrepancies: 15; prior records not re-observed: 3; candle/data diagnostics: 66.
+This run discrepancies: 15; prior records not re-observed: 3; candle/data diagnostics: 0.
 
 ### Performance by evidence provenance
 
@@ -66,53 +66,4 @@ This run discrepancies: 15; prior records not re-observed: 3; candle/data diagno
 ## Fetch/data gaps
 
 - No fetch failures this run.
-- Data diagnostic: {"symbol":"RY.TO","type":"off_session_grid","date":"2026-12-15","t":1797353668000}
-- Data diagnostic: {"symbol":"RY.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"TD.TO","type":"off_session_grid","date":"2026-12-15","t":1797353683000}
-- Data diagnostic: {"symbol":"TD.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"BMO.TO","type":"off_session_grid","date":"2026-12-15","t":1797353649000}
-- Data diagnostic: {"symbol":"BMO.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"BNS.TO","type":"off_session_grid","date":"2026-12-15","t":1797353682000}
-- Data diagnostic: {"symbol":"BNS.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"CM.TO","type":"off_session_grid","date":"2026-12-15","t":1797353682000}
-- Data diagnostic: {"symbol":"CM.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"AEM.TO","type":"off_session_grid","date":"2026-12-15","t":1797353650000}
-- Data diagnostic: {"symbol":"AEM.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"WPM.TO","type":"off_session_grid","date":"2026-12-15","t":1797353675000}
-- Data diagnostic: {"symbol":"WPM.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"ABX.TO","type":"off_session_grid","date":"2026-12-15","t":1797353684000}
-- Data diagnostic: {"symbol":"ABX.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"LUN.TO","type":"off_session_grid","date":"2026-12-15","t":1797353686000}
-- Data diagnostic: {"symbol":"LUN.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"CNQ.TO","type":"off_session_grid","date":"2026-12-15","t":1797353683000}
-- Data diagnostic: {"symbol":"CNQ.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"SU.TO","type":"off_session_grid","date":"2026-12-15","t":1797353649000}
-- Data diagnostic: {"symbol":"SU.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"TRP.TO","type":"off_session_grid","date":"2026-12-15","t":1797353682000}
-- Data diagnostic: {"symbol":"TRP.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"CNR.TO","type":"off_session_grid","date":"2026-12-15","t":1797353649000}
-- Data diagnostic: {"symbol":"CNR.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"CP.TO","type":"off_session_grid","date":"2026-12-15","t":1797353668000}
-- Data diagnostic: {"symbol":"CP.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"SHOP.TO","type":"off_session_grid","date":"2026-12-15","t":1797353671000}
-- Data diagnostic: {"symbol":"SHOP.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"NTR.TO","type":"off_session_grid","date":"2026-12-15","t":1797353669000}
-- Data diagnostic: {"symbol":"NTR.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"MFC.TO","type":"off_session_grid","date":"2026-12-15","t":1797353689000}
-- Data diagnostic: {"symbol":"MFC.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"BCE.TO","type":"off_session_grid","date":"2026-12-15","t":1797353680000}
-- Data diagnostic: {"symbol":"BCE.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"NA.TO","type":"off_session_grid","date":"2026-12-15","t":1797353689000}
-- Data diagnostic: {"symbol":"NA.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"SLF.TO","type":"off_session_grid","date":"2026-12-15","t":1797353677000}
-- Data diagnostic: {"symbol":"SLF.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"POW.TO","type":"off_session_grid","date":"2026-12-15","t":1797353645000}
-- Data diagnostic: {"symbol":"POW.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"ENB.TO","type":"off_session_grid","date":"2026-12-15","t":1797353688000}
-- Data diagnostic: {"symbol":"ENB.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"IMO.TO","type":"off_session_grid","date":"2026-12-15","t":1797353503000}
-- Data diagnostic: {"symbol":"IMO.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"TOU.TO","type":"off_session_grid","date":"2026-12-15","t":1797353693000}
-- Data diagnostic: {"symbol":"TOU.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
-- Data diagnostic: {"symbol":"FNV.TO","type":"off_session_grid","date":"2026-12-15","t":1797353673000}
-- Data diagnostic: {"symbol":"FNV.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-12-15","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
+- No candle/data diagnostics this run.
