@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-ledger-v2",
   "cohort": "tsx-extra",
-  "updatedAt": "2026-12-15T17:04:16.849Z",
+  "updatedAt": "2026-12-16T10:19:02.008Z",
   "forwardStart": "2026-10-01",
   "symbols": [
     "RCI-B.TO",
@@ -6079,6 +6079,98 @@
       "prospectiveCount": 7,
       "pendingCount": 1,
       "discrepancyCount": 8
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|49773398247|1",
+      "observedAt": "2026-12-16T10:19:02.008Z",
+      "tracker": "smc-forward-expanded",
+      "cohort": "tsx-extra",
+      "github": {
+        "runId": "49773398247",
+        "runAttempt": "1",
+        "sha": "61dcbe4baf514b9f0957fbaf2ba6d9648cc3bfda",
+        "workflow": "SMC Expanded Forward Cohorts",
+        "ref": "refs/heads/main"
+      },
+      "fetchFailures": [
+        {
+          "symbol": "ARX.TO",
+          "error": "empty"
+        }
+      ],
+      "dataQuality": [
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 0,
+          "expected": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "present": [
+            0
+          ]
+        },
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "GSY.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-10-26",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "WSP.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-22",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            4,
+            6
+          ]
+        }
+      ],
+      "markQuality": "fresh",
+      "missingMarkSymbols": [],
+      "staleMarkSymbols": [],
+      "newRecords": 0,
+      "lifecycleUpdates": 1,
+      "missingPreviouslyRecorded": 2,
+      "legacyUnprovenancedCount": 2,
+      "reconstructedCount": 30,
+      "prospectiveCount": 7,
+      "pendingCount": 0,
+      "discrepancyCount": 13
     }
   ],
   "discrepancyLog": [
@@ -6274,6 +6366,42 @@
       },
       "firstDetectedAt": "2026-12-15T17:04:16.849Z",
       "runKey": "smc-forward-expanded|tsx-extra|49597434459|1"
+    },
+    {
+      "type": "source_revision_conflict",
+      "identity": "QSR.TO|2026-12-02T14:30:00.000Z|1",
+      "field": "entry",
+      "recorded": 111.20999908447266,
+      "recomputed": 111.22000122070312,
+      "firstDetectedAt": "2026-12-16T10:19:02.008Z",
+      "runKey": "smc-forward-expanded|tsx-extra|49773398247|1"
+    },
+    {
+      "type": "source_revision_conflict",
+      "identity": "QSR.TO|2026-12-02T14:30:00.000Z|1",
+      "field": "target",
+      "recorded": 127.4496443612235,
+      "recomputed": 127.47965076991491,
+      "firstDetectedAt": "2026-12-16T10:19:02.008Z",
+      "runKey": "smc-forward-expanded|tsx-extra|49773398247|1"
+    },
+    {
+      "type": "source_revision_conflict",
+      "identity": "QSR.TO|2026-12-02T14:30:00.000Z|1",
+      "field": "risk",
+      "recorded": 8.119822638375425,
+      "recomputed": 8.129824774605893,
+      "firstDetectedAt": "2026-12-16T10:19:02.008Z",
+      "runKey": "smc-forward-expanded|tsx-extra|49773398247|1"
+    },
+    {
+      "type": "closed_outcome_revision",
+      "identity": "QSR.TO|2026-12-02T14:30:00.000Z|1",
+      "field": "R",
+      "recorded": 0.4218076187490557,
+      "recomputed": 0.4200583665953479,
+      "firstDetectedAt": "2026-12-16T10:19:02.008Z",
+      "runKey": "smc-forward-expanded|tsx-extra|49773398247|1"
     }
   ],
   "markedEquitySeries": [
@@ -6760,6 +6888,15 @@
       "quality": "fresh",
       "markedEquity": 1039.8521932745903,
       "totalUnrealizedPnl": 6.696830574314721,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|49773398247|1",
+      "observedAt": "2026-12-16T10:19:02.008Z",
+      "quality": "fresh",
+      "markedEquity": 1044.0184116240891,
+      "totalUnrealizedPnl": 10.863048923813817,
       "missingSymbols": [],
       "staleSymbols": []
     }
@@ -10407,93 +10544,7 @@
       "stop": 71.97007244655065,
       "target": 53.6698633466448,
       "risk": 6.100069699968614,
-      "lifecycleRefreshSource": "recorded_signal_snapshot"
-    },
-    {
-      "symbol": "AGI.TO",
-      "signalT": "2026-12-14T18:30:00.000Z",
-      "dir": -1,
-      "status": "pending_entry",
-      "R": null,
-      "exitT": null,
-      "momentumShadow": {
-        "available": true,
-        "score": 53.9,
-        "bucket": "medium",
-        "asOfDate": "2026-12-11",
-        "direction": "short",
-        "ret20": -0.004163653588506011,
-        "ret60": -0.18761237827742905,
-        "rsi14": 60.239270992586704,
-        "ma20": 39.64650001525879,
-        "ma50": 41.97240005493164,
-        "ma20Slope5": -0.007919828108670646,
-        "volumeRatio20": 0.64070867951334,
-        "benchmarkSymbol": "^GSPTSE",
-        "benchmarkRet20": -0.03860583721279964,
-        "benchmarkRet60": -0.03239925952389533,
-        "rs20": 0.03444218362429363,
-        "rs60": -0.15521311875353372,
-        "components": {
-          "return20": {
-            "score": 52.1,
-            "weight": 20
-          },
-          "return60": {
-            "score": 96.9,
-            "weight": 20
-          },
-          "rsi14": {
-            "score": 24.4,
-            "weight": 15
-          },
-          "price_vs_ma20": {
-            "score": 0,
-            "weight": 7
-          },
-          "ma20_vs_ma50": {
-            "score": 100,
-            "weight": 7
-          },
-          "ma20_slope5": {
-            "score": 69.8,
-            "weight": 6
-          },
-          "volume_ratio20": {
-            "score": 0,
-            "weight": 10
-          },
-          "relative_strength20": {
-            "score": 28.5,
-            "weight": 8
-          },
-          "relative_strength60": {
-            "score": 100,
-            "weight": 7
-          }
-        }
-      },
-      "signalSnapshot": {
-        "opposingSwing": 43.33000183105469,
-        "atr14": 1.0417861938476562,
-        "signalCompletedAt": "2026-12-14T21:30:00.000Z",
-        "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-      },
-      "decisionId": "AGI.TO|2026-12-14T18:30:00.000Z|-1",
-      "firstObservedAt": "2026-12-15T17:04:16.849Z",
-      "firstObservedProvenance": {
-        "tracker": "smc-forward-expanded",
-        "cohort": "tsx-extra",
-        "marketDataSource": "Yahoo Finance chart API",
-        "github": {
-          "runId": "49597434459",
-          "runAttempt": "1",
-          "sha": "1d292a6a50e26d55152e33919cfc3929a0697568",
-          "workflow": "SMC Expanded Forward Cohorts",
-          "ref": "refs/heads/main"
-        }
-      },
-      "entryObservationClass": "pending"
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     },
     {
       "symbol": "FM.TO",
@@ -10584,7 +10635,8 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     },
     {
       "symbol": "TIH.TO",
@@ -10675,7 +10727,100 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
+    },
+    {
+      "symbol": "AGI.TO",
+      "signalT": "2026-12-14T18:30:00.000Z",
+      "dir": -1,
+      "status": "open",
+      "R": null,
+      "exitT": null,
+      "momentumShadow": {
+        "available": true,
+        "score": 53.9,
+        "bucket": "medium",
+        "asOfDate": "2026-12-11",
+        "direction": "short",
+        "ret20": -0.004163653588506011,
+        "ret60": -0.18761237827742905,
+        "rsi14": 60.239270992586704,
+        "ma20": 39.64650001525879,
+        "ma50": 41.97240005493164,
+        "ma20Slope5": -0.007919828108670646,
+        "volumeRatio20": 0.64070867951334,
+        "benchmarkSymbol": "^GSPTSE",
+        "benchmarkRet20": -0.03860583721279964,
+        "benchmarkRet60": -0.03239925952389533,
+        "rs20": 0.03444218362429363,
+        "rs60": -0.15521311875353372,
+        "components": {
+          "return20": {
+            "score": 52.1,
+            "weight": 20
+          },
+          "return60": {
+            "score": 96.9,
+            "weight": 20
+          },
+          "rsi14": {
+            "score": 24.4,
+            "weight": 15
+          },
+          "price_vs_ma20": {
+            "score": 0,
+            "weight": 7
+          },
+          "ma20_vs_ma50": {
+            "score": 100,
+            "weight": 7
+          },
+          "ma20_slope5": {
+            "score": 69.8,
+            "weight": 6
+          },
+          "volume_ratio20": {
+            "score": 0,
+            "weight": 10
+          },
+          "relative_strength20": {
+            "score": 28.5,
+            "weight": 8
+          },
+          "relative_strength60": {
+            "score": 100,
+            "weight": 7
+          }
+        }
+      },
+      "signalSnapshot": {
+        "opposingSwing": 43.33000183105469,
+        "atr14": 1.0417861938476562,
+        "signalCompletedAt": "2026-12-14T21:30:00.000Z",
+        "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+      },
+      "decisionId": "AGI.TO|2026-12-14T18:30:00.000Z|-1",
+      "firstObservedAt": "2026-12-15T17:04:16.849Z",
+      "firstObservedProvenance": {
+        "tracker": "smc-forward-expanded",
+        "cohort": "tsx-extra",
+        "marketDataSource": "Yahoo Finance chart API",
+        "github": {
+          "runId": "49597434459",
+          "runAttempt": "1",
+          "sha": "1d292a6a50e26d55152e33919cfc3929a0697568",
+          "workflow": "SMC Expanded Forward Cohorts",
+          "ref": "refs/heads/main"
+        }
+      },
+      "entryObservationClass": "reconstructed",
+      "entryT": "2026-12-15T14:30:00.000Z",
+      "entry": 39.720001220703125,
+      "stop": 43.434180450439456,
+      "target": 32.29164276123046,
+      "risk": 3.714179229736331,
+      "lifecycleRefreshSource": "recorded_signal_snapshot"
     }
   ]
 }
