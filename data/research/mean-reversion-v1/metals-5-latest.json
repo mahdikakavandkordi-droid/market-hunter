@@ -2,13 +2,17 @@
   "version": "mean-reversion-v1",
   "mode": "forward_shadow",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "generatedAt": "2026-12-17T16:58:05.321Z",
+  "generatedAt": "2026-12-17T21:31:48.071Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "cohort": "metals-5",
   "universe": 5,
   "failures": [
     {
-      "symbol": "SLV",
+      "symbol": "PPLT",
+      "error": "invalid_source_quotes_require_review"
+    },
+    {
+      "symbol": "GLD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -16,11 +20,7 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "PPLT",
-      "error": "invalid_source_quotes_require_review"
-    },
-    {
-      "symbol": "GLD",
+      "symbol": "SLV",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -217,8 +217,8 @@
     "markedCurrentEquity": 1000,
     "markedReturnPct": 0,
     "markedObservation": {
-      "runKey": "mean-reversion-v1|50107401531|1",
-      "observedAt": "2026-12-17T16:58:05.321Z",
+      "runKey": "mean-reversion-v1|50162345340|1",
+      "observedAt": "2026-12-17T21:31:48.071Z",
       "quality": "fresh",
       "markedEquity": 1000,
       "totalUnrealizedPnl": 0,
@@ -3125,6 +3125,15 @@
         "totalUnrealizedPnl": 0,
         "missingSymbols": [],
         "staleSymbols": []
+      },
+      {
+        "runKey": "mean-reversion-v1|50162345340|1",
+        "observedAt": "2026-12-17T21:31:48.071Z",
+        "quality": "fresh",
+        "markedEquity": 1000,
+        "totalUnrealizedPnl": 0,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T20:32:03.844Z",
@@ -3149,7 +3158,7 @@
     "skipped": []
   },
   "comparison": {
-    "trendLedgerAsOf": "2026-12-17T16:49:24.241Z",
+    "trendLedgerAsOf": "2026-12-17T21:26:34.633Z",
     "trendStale": false,
     "trend": {
       "raw": {
@@ -3186,7 +3195,7 @@
             "sumR": 5.540407943480092,
             "maxDD": -2.134770011078376
           },
-          "open": 3
+          "open": 4
         },
         "reconstructed": {
           "raw": {
@@ -3276,9 +3285,9 @@
           "fractionalShares": true
         },
         "startingCapital": 1000,
-        "cash": 558.0502571668435,
-        "reservedEntryNotional": 494.7418084195051,
-        "openRiskAmount": 20.97835991079358,
+        "cash": 294.85224077025634,
+        "reservedEntryNotional": 757.9398248160923,
+        "openRiskAmount": 28.658669045915143,
         "realizedCurrentEquity": 1052.7920655863486,
         "realizedReturnPct": 0.052792065586348524,
         "realizedMaxDrawdownPct": -0.01799287942244132,
@@ -3382,19 +3391,24 @@
           {
             "t": "2026-12-15T18:30:00.000Z",
             "equity": 1052.7920655863486
+          },
+          {
+            "t": "2026-12-17T14:30:00.000Z",
+            "equity": 1052.7920655863486
           }
         ],
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|50107401531|1",
-          "observedAt": "2026-12-17T16:58:05.321Z",
+          "runKey": "mean-reversion-v1|50162345340|1",
+          "observedAt": "2026-12-17T21:31:48.071Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
           "missingSymbols": [
             "SLV",
-            "PALL"
+            "PALL",
+            "GLD"
           ],
           "staleSymbols": [],
           "invalidMarkSymbols": [],
@@ -3512,24 +3526,79 @@
               "markStatus": "missing",
               "unrealizedPnl": null,
               "markedPositionValue": null
+            },
+            {
+              "symbol": "GLD",
+              "signalT": "2026-12-16T14:30:00.000Z",
+              "dir": -1,
+              "status": "open",
+              "signalSnapshot": {
+                "signalCompletedAt": "2026-12-16T18:30:00.000Z",
+                "dailyAsOf": "2026-12-15",
+                "dailyClose": 339.1300048828125,
+                "dailySma": 395.4469497680664,
+                "breakoutHigh": 352.9100036621094,
+                "breakoutLow": 333.1300048828125,
+                "atr14": 4.898568289620536,
+                "signalClose": 331.4800109863281
+              },
+              "entryT": "2026-12-17T14:30:00.000Z",
+              "entry": 335.739990234375,
+              "stop": 345.53712681361606,
+              "target": null,
+              "risk": 9.797136579241071,
+              "R": null,
+              "exitT": null,
+              "decisionId": "GLD|2026-12-16T14:30:00.000Z|-1",
+              "historicalDiagnostic": false,
+              "decisionAvailableAt": "2026-12-16T22:43:54.895Z",
+              "firstObservedAt": "2026-12-16T22:43:54.895Z",
+              "firstObservedProvenance": {
+                "tracker": "trend-breakout-v1",
+                "runKey": "trend-breakout-v1|49923757768|1",
+                "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+              },
+              "entryObservationClass": "prospective",
+              "currentStop": 345.53712681361606,
+              "bestClose": 335.739990234375,
+              "holdingBars": 1,
+              "entryObservedAt": "2026-12-17T21:26:34.633Z",
+              "lastEvaluatedEndT": "2026-12-17T18:30:00.000Z",
+              "accountEquityBefore": 1052.7920655863486,
+              "notional": 263.19801639658715,
+              "allocationPct": 0.25,
+              "quantity": 0.7839340681842892,
+              "stopPct": 0.029180725752692847,
+              "riskAmount": 7.680309135121565,
+              "riskPctEquity": 0.007295181438173212,
+              "pnl": null,
+              "portfolioStatus": "open",
+              "effectiveExitMs": null,
+              "legacyExitTimingAdjusted": false,
+              "markPrice": null,
+              "markT": null,
+              "markStatus": "missing",
+              "unrealizedPnl": null,
+              "markedPositionValue": null
             }
           ]
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|50107401531|1",
-            "observedAt": "2026-12-17T16:58:05.321Z",
+            "runKey": "mean-reversion-v1|50162345340|1",
+            "observedAt": "2026-12-17T21:31:48.071Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
             "missingSymbols": [
               "SLV",
-              "PALL"
+              "PALL",
+              "GLD"
             ],
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-17T16:58:05.321Z",
+        "markedSeriesCoverageStartAt": "2026-12-17T21:31:48.071Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
@@ -3542,9 +3611,9 @@
           "markedEquity": "cash + marked open position values",
           "missingOrInvalidMarkMakesTotalMarkedEquityNull": true
         },
-        "enteredCount": 13,
+        "enteredCount": 14,
         "closedCount": 11,
-        "openCount": 2,
+        "openCount": 3,
         "skippedCount": 2,
         "entered": [
           {
@@ -4299,6 +4368,55 @@
             "effectiveExitMs": 1797359400000,
             "legacyExitTimingAdjusted": false,
             "accountEquityAfter": 1052.7920655863486
+          },
+          {
+            "symbol": "GLD",
+            "signalT": "2026-12-16T14:30:00.000Z",
+            "dir": -1,
+            "status": "open",
+            "signalSnapshot": {
+              "signalCompletedAt": "2026-12-16T18:30:00.000Z",
+              "dailyAsOf": "2026-12-15",
+              "dailyClose": 339.1300048828125,
+              "dailySma": 395.4469497680664,
+              "breakoutHigh": 352.9100036621094,
+              "breakoutLow": 333.1300048828125,
+              "atr14": 4.898568289620536,
+              "signalClose": 331.4800109863281
+            },
+            "entryT": "2026-12-17T14:30:00.000Z",
+            "entry": 335.739990234375,
+            "stop": 345.53712681361606,
+            "target": null,
+            "risk": 9.797136579241071,
+            "R": null,
+            "exitT": null,
+            "decisionId": "GLD|2026-12-16T14:30:00.000Z|-1",
+            "historicalDiagnostic": false,
+            "decisionAvailableAt": "2026-12-16T22:43:54.895Z",
+            "firstObservedAt": "2026-12-16T22:43:54.895Z",
+            "firstObservedProvenance": {
+              "tracker": "trend-breakout-v1",
+              "runKey": "trend-breakout-v1|49923757768|1",
+              "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+            },
+            "entryObservationClass": "prospective",
+            "currentStop": 345.53712681361606,
+            "bestClose": 335.739990234375,
+            "holdingBars": 1,
+            "entryObservedAt": "2026-12-17T21:26:34.633Z",
+            "lastEvaluatedEndT": "2026-12-17T18:30:00.000Z",
+            "accountEquityBefore": 1052.7920655863486,
+            "notional": 263.19801639658715,
+            "allocationPct": 0.25,
+            "quantity": 0.7839340681842892,
+            "stopPct": 0.029180725752692847,
+            "riskAmount": 7.680309135121565,
+            "riskPctEquity": 0.007295181438173212,
+            "pnl": null,
+            "portfolioStatus": "open",
+            "effectiveExitMs": null,
+            "legacyExitTimingAdjusted": false
           }
         ],
         "open": [
@@ -4406,6 +4524,60 @@
             "stopPct": 0.04220778379977132,
             "riskAmount": 10.48917995539679,
             "riskPctEquity": 0.01,
+            "pnl": null,
+            "portfolioStatus": "open",
+            "effectiveExitMs": null,
+            "legacyExitTimingAdjusted": false,
+            "markPrice": null,
+            "markT": null,
+            "markStatus": "missing",
+            "unrealizedPnl": null,
+            "markedPositionValue": null
+          },
+          {
+            "symbol": "GLD",
+            "signalT": "2026-12-16T14:30:00.000Z",
+            "dir": -1,
+            "status": "open",
+            "signalSnapshot": {
+              "signalCompletedAt": "2026-12-16T18:30:00.000Z",
+              "dailyAsOf": "2026-12-15",
+              "dailyClose": 339.1300048828125,
+              "dailySma": 395.4469497680664,
+              "breakoutHigh": 352.9100036621094,
+              "breakoutLow": 333.1300048828125,
+              "atr14": 4.898568289620536,
+              "signalClose": 331.4800109863281
+            },
+            "entryT": "2026-12-17T14:30:00.000Z",
+            "entry": 335.739990234375,
+            "stop": 345.53712681361606,
+            "target": null,
+            "risk": 9.797136579241071,
+            "R": null,
+            "exitT": null,
+            "decisionId": "GLD|2026-12-16T14:30:00.000Z|-1",
+            "historicalDiagnostic": false,
+            "decisionAvailableAt": "2026-12-16T22:43:54.895Z",
+            "firstObservedAt": "2026-12-16T22:43:54.895Z",
+            "firstObservedProvenance": {
+              "tracker": "trend-breakout-v1",
+              "runKey": "trend-breakout-v1|49923757768|1",
+              "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be"
+            },
+            "entryObservationClass": "prospective",
+            "currentStop": 345.53712681361606,
+            "bestClose": 335.739990234375,
+            "holdingBars": 1,
+            "entryObservedAt": "2026-12-17T21:26:34.633Z",
+            "lastEvaluatedEndT": "2026-12-17T18:30:00.000Z",
+            "accountEquityBefore": 1052.7920655863486,
+            "notional": 263.19801639658715,
+            "allocationPct": 0.25,
+            "quantity": 0.7839340681842892,
+            "stopPct": 0.029180725752692847,
+            "riskAmount": 7.680309135121565,
+            "riskPctEquity": 0.007295181438173212,
             "pnl": null,
             "portfolioStatus": "open",
             "effectiveExitMs": null,
@@ -4715,8 +4887,8 @@
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|50107401531|1",
-          "observedAt": "2026-12-17T16:58:05.321Z",
+          "runKey": "mean-reversion-v1|50162345340|1",
+          "observedAt": "2026-12-17T21:31:48.071Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
@@ -5058,8 +5230,8 @@
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|50107401531|1",
-            "observedAt": "2026-12-17T16:58:05.321Z",
+            "runKey": "mean-reversion-v1|50162345340|1",
+            "observedAt": "2026-12-17T21:31:48.071Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
@@ -5071,7 +5243,7 @@
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-17T16:58:05.321Z",
+        "markedSeriesCoverageStartAt": "2026-12-17T21:31:48.071Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
