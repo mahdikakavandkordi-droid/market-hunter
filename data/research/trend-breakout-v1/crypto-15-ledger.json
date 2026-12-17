@@ -1,7 +1,7 @@
 {
   "version": "trend-breakout-v1",
   "configHash": "cef405ea31bbe69307c9765b8aad34a1471e79abb4e17afe407cf63a791ab6be",
-  "updatedAt": "2026-12-17T16:49:24.241Z",
+  "updatedAt": "2026-12-17T21:26:34.633Z",
   "forwardStart": "2026-10-04T19:55:57.808303+00:00",
   "trades": [
     {
@@ -5554,7 +5554,7 @@
       "symbol": "BNB-USD",
       "signalT": "2026-12-15T04:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-15T08:00:00.000Z",
         "dailyAsOf": "2026-12-14",
@@ -5570,8 +5570,8 @@
       "stop": 447.20143345424106,
       "target": null,
       "risk": 13.031420026506696,
-      "R": null,
-      "exitT": null,
+      "R": -0.78327135805319,
+      "exitT": "2026-12-17T20:00:00.000Z",
       "decisionId": "BNB-USD|2026-12-15T04:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-16T03:04:42.338Z",
@@ -5584,15 +5584,24 @@
       "entryObservationClass": "prospective",
       "currentStop": 444.3771514892578,
       "bestClose": 418.32000732421875,
-      "holdingBars": 9,
+      "holdingBars": 10,
       "entryObservedAt": "2026-12-16T14:44:57.098Z",
-      "lastEvaluatedEndT": "2026-12-17T16:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-17T20:00:00.000Z",
+      "exitPriceAssumed": 444.3771514892578,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-12-17T16:00:00.000Z",
+        "exitBarEndT": "2026-12-17T20:00:00.000Z"
+      }
     },
     {
       "symbol": "BTC-USD",
       "signalT": "2026-12-15T04:00:00.000Z",
       "dir": -1,
-      "status": "open",
+      "status": "closed",
       "signalSnapshot": {
         "signalCompletedAt": "2026-12-15T08:00:00.000Z",
         "dailyAsOf": "2026-12-14",
@@ -5608,8 +5617,8 @@
       "stop": 46479.77008928572,
       "target": null,
       "risk": 1674.4185267857142,
-      "R": null,
-      "exitT": null,
+      "R": -0.9309141832952417,
+      "exitT": "2026-12-17T20:00:00.000Z",
       "decisionId": "BTC-USD|2026-12-15T04:00:00.000Z|-1",
       "historicalDiagnostic": false,
       "decisionAvailableAt": "2026-12-16T03:04:42.338Z",
@@ -5622,9 +5631,18 @@
       "entryObservationClass": "prospective",
       "currentStop": 46364.091517857145,
       "bestClose": 42794.4296875,
-      "holdingBars": 9,
+      "holdingBars": 10,
       "entryObservedAt": "2026-12-16T14:44:57.098Z",
-      "lastEvaluatedEndT": "2026-12-17T16:00:00.000Z"
+      "lastEvaluatedEndT": "2026-12-17T20:00:00.000Z",
+      "exitPriceAssumed": 46364.091517857145,
+      "exitTimeConvention": "bar_end",
+      "exitReason": "trailing_or_initial_stop",
+      "executionAudit": {
+        "gapThroughStop": false,
+        "gapFillAssumption": "boundary stop / completed time-exit close",
+        "exitBarStartT": "2026-12-17T16:00:00.000Z",
+        "exitBarEndT": "2026-12-17T20:00:00.000Z"
+      }
     },
     {
       "symbol": "XLM-USD",
@@ -8012,6 +8030,12 @@
     {
       "runKey": "trend-breakout-v1|50105554780|1",
       "observedAt": "2026-12-17T16:49:24.241Z",
+      "failures": [],
+      "diagnosticCount": 30
+    },
+    {
+      "runKey": "trend-breakout-v1|50161400775|1",
+      "observedAt": "2026-12-17T21:26:34.633Z",
       "failures": [],
       "diagnosticCount": 30
     }
@@ -11048,6 +11072,15 @@
     {
       "runKey": "trend-breakout-v1|50105554780|1",
       "observedAt": "2026-12-17T16:49:24.241Z",
+      "quality": "fresh",
+      "markedEquity": 987.1366342482802,
+      "totalUnrealizedPnl": 0,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "trend-breakout-v1|50161400775|1",
+      "observedAt": "2026-12-17T21:26:34.633Z",
       "quality": "fresh",
       "markedEquity": 987.1366342482802,
       "totalUnrealizedPnl": 0,
