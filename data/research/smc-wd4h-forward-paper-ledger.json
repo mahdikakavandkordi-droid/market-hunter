@@ -1,6 +1,6 @@
 {
   "version": "smc-wd4h-forward-ledger-v2",
-  "updatedAt": "2026-12-16T10:15:02.627Z",
+  "updatedAt": "2026-12-17T03:23:30.639Z",
   "forwardStart": "2026-10-01",
   "runLog": [
     {
@@ -3654,6 +3654,32 @@
       "prospectiveCount": 3,
       "pendingCount": 0,
       "discrepancyCount": 15
+    },
+    {
+      "runKey": "smc-forward-paper|tsx-core|49967174153|1",
+      "observedAt": "2026-12-17T03:23:30.639Z",
+      "tracker": "smc-forward-paper",
+      "cohort": "tsx-core",
+      "github": {
+        "runId": "49967174153",
+        "runAttempt": "1",
+        "sha": "542e0ed6be7dffbcbe45f6fa10a4211f71d5bbd0",
+        "workflow": "SMC Forward Paper Track",
+        "ref": "refs/heads/main"
+      },
+      "fetchFailures": [],
+      "dataQuality": [],
+      "markQuality": "fresh",
+      "missingMarkSymbols": [],
+      "staleMarkSymbols": [],
+      "newRecords": 0,
+      "lifecycleUpdates": 1,
+      "missingPreviouslyRecorded": 4,
+      "legacyUnprovenancedCount": 2,
+      "reconstructedCount": 23,
+      "prospectiveCount": 3,
+      "pendingCount": 0,
+      "discrepancyCount": 5
     }
   ],
   "discrepancyLog": [
@@ -4559,6 +4585,15 @@
       "quality": "fresh",
       "markedEquity": 985.0769694520079,
       "totalUnrealizedPnl": 16.655986529823487,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "smc-forward-paper|tsx-core|49967174153|1",
+      "observedAt": "2026-12-17T03:23:30.639Z",
+      "quality": "fresh",
+      "markedEquity": 980.2850814251809,
+      "totalUnrealizedPnl": 17.21895453294873,
       "missingSymbols": [],
       "staleSymbols": []
     }
@@ -6408,9 +6443,9 @@
       "symbol": "FTS.TO",
       "signalT": "2026-12-04T18:30:00.000Z",
       "dir": 1,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -0.6551588795945544,
+      "exitT": "2026-12-16T21:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 59.4,
@@ -6494,7 +6529,19 @@
       "stop": 82.93889280046736,
       "target": 90.95221623011997,
       "risk": 2.671107809884205,
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 83.86000061035156,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-16T18:30:00.000Z",
+        "exitBarEndT": "2026-12-16T21:30:00.000Z"
+      }
     },
     {
       "symbol": "L.TO",
