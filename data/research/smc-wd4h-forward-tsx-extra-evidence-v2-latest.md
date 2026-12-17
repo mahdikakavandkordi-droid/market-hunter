@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-16T10:19:02.008Z; forward start: 2026-10-01; universe: 37.
+Generated: 2026-12-17T03:33:51.756Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1033.16; return 3.3%; realized-event max DD -3.1%.
-Marked equity $1044.02; return 4.4%; observed marked max DD -3.2%; quality fresh.
+Marked equity $1035.87; return 3.6%; observed marked max DD -3.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:45.085Z; first complete marked-equity observation 2026-10-04T14:55:45.085Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,15 +23,15 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| GIL.TO | Short | 48.090 | 46.810 | fresh | $3.21 |
-| TECK-B.TO | Short | 77.520 | 73.060 | fresh | $8.54 |
-| CCO.TO | Short | 90.960 | 92.050 | fresh | $-2.72 |
-| FM.TO | Short | 26.600 | 26.100 | fresh | $1.83 |
+| GIL.TO | Short | 48.090 | 47.600 | fresh | $1.23 |
+| TECK-B.TO | Short | 77.520 | 73.620 | fresh | $7.47 |
+| CCO.TO | Short | 90.960 | 93.050 | fresh | $-5.22 |
+| FM.TO | Short | 26.600 | 26.810 | fresh | $-0.77 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 2; prospective 7; reconstructed 30; pending 0.
-This run discrepancies 13; prior not re-observed 2; candle/data diagnostics 4.
+Legacy provenance unknown 2; prospective 7; reconstructed 31; pending 0.
+This run discrepancies 13; prior not re-observed 2; candle/data diagnostics 3.
 
 ### Performance by evidence provenance
 
@@ -56,4 +56,3 @@ This run discrepancies 13; prior not re-observed 2; candle/data diagnostics 4.
 - Data diagnostic: {"symbol":"FM.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-09-30","segment":0,"expected":[0,1,2,3],"present":[0]}
 - Data diagnostic: {"symbol":"FM.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-09-30","segment":1,"expected":[4,5,6],"present":[5,6]}
 - Data diagnostic: {"symbol":"GSY.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-10-26","segment":1,"expected":[4,5,6],"present":[5,6]}
-- Data diagnostic: {"symbol":"WSP.TO","type":"incomplete_or_missing_exchange_bar","date":"2026-09-22","segment":1,"expected":[4,5,6],"present":[4,6]}
