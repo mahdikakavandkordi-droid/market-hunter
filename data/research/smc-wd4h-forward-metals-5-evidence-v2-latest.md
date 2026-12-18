@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — metals-5 — Corrected Evidence v2
 
-Mode: stock; generated 2026-12-17T05:44:08.015Z; start 2026-10-01; universe 5.
+Mode: stock; generated 2026-12-18T05:11:58.917Z; start 2026-10-01; universe 5.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1081.61; return 8.2%; realized-event max DD -0.0%.
-Marked equity $1091.49; return 9.1%; observed marked max DD -0.6%; quality fresh.
+Marked equity $1078.25; return 7.8%; observed marked max DD -1.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:48.473Z; first complete marked-equity observation 2026-10-04T14:55:48.473Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,9 +23,9 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---|---|---:|
-| PPLT | Short | 11.929 | 11.660 | 2026-12-16T21:30:00.000Z | fresh | $4.74 |
-| SLV | Short | 39.840 | 38.235 | 2026-12-16T21:30:00.000Z | fresh | $6.93 |
-| GLD | Short | 331.460 | 335.090 | 2026-12-16T21:30:00.000Z | fresh | $-1.79 |
+| PPLT | Short | 11.929 | 12.040 | 2026-12-17T21:30:00.000Z | fresh | $-1.94 |
+| SLV | Short | 39.840 | 39.290 | 2026-12-17T21:30:00.000Z | fresh | $2.38 |
+| GLD | Short | 331.460 | 339.150 | 2026-12-17T21:30:00.000Z | fresh | $-3.79 |
 
 ## Evidence integrity
 
