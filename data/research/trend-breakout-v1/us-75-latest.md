@@ -1,13 +1,13 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-18T14:14:13.581Z; mode: forward_shadow.
+Generated: 2026-12-18T19:10:02.461Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
-Open 42; pending 3; closed 124; lifecycle reviews 27.
-Realized equity $1032.07; marked equity $965.81; mark quality fresh.
+Open 32; pending 4; closed 135; lifecycle reviews 27.
+Realized equity $1032.07; marked equity $966.29; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
 |---|---:|---:|---:|
-| prospective | 124 | -0.19152991846101403 | 0.7073357066885668 |
+| prospective | 135 | -0.25107088094375707 | 0.6287352198183319 |
 | reconstructed | 0 | n/a | n/a |
 | historical_simulated | 0 | n/a | n/a |
 | pending | 0 | n/a | n/a |
@@ -43,28 +43,19 @@ Realized equity $1032.07; marked equity $965.81; mark quality fresh.
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
 - APD: Short open; entry 292.239990234375; current stop 295.09297834123885; provenance prospective; gap none
-- AXP: Short open; entry 300.1099853515625; current stop 303.7530408586775; provenance prospective; gap none
 - BA: Short open; entry 151.39999389648438; current stop 158.4529091971261; provenance prospective; gap none
-- CVX: Short open; entry 193.80999755859375; current stop 199.44642421177454; provenance prospective; gap none
 - FCX: Short open; entry 48.59000015258789; current stop 51.138572692871094; provenance prospective; gap none
-- HON: Short open; entry 224.5800018310547; current stop 227.20370047433036; provenance prospective; gap none
-- MSFT: Short open; entry 434; current stop 449.9535413469587; provenance prospective; gap none
 - NEM: Short open; entry 105; current stop 109.89982169015067; provenance prospective; gap none
-- SLB: Short open; entry 42.150001525878906; current stop 44.17151696341379; provenance prospective; gap none
-- XOM: Short open; entry 148.48500061035156; current stop 153.08934456961495; provenance prospective; gap none
-- BLK: Short open; entry 1057.9200439453125; current stop 1097.566650390625; provenance prospective; gap none
-- COP: Short open; entry 123.2300033569336; current stop 127.86805943080357; provenance prospective; gap none
-- CRM: Short open; entry 158.84500122070312; current stop 167.59600830078125; provenance prospective; gap none
-- EOG: Short open; entry 135.27000427246094; current stop 140.05711364746094; provenance prospective; gap none
-- NKE: Short open; entry 33.41999816894531; current stop 34.89142663138254; provenance prospective; gap none
-- DE: Short open; entry 605.219970703125; current stop 628.4660382952009; provenance prospective; gap none
-- META: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- PM: Short open; entry 176.4199981689453; current stop 182.10864039829798; provenance prospective; gap none
+- CRM: Short open; entry 158.84500122070312; current stop 167.3736528669085; provenance prospective; gap none
+- NKE: Short open; entry 33.41999816894531; current stop 34.80750111171177; provenance prospective; gap none
+- AMZN: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- META: Long open; entry 710.0850219726562; current stop 672.0113961356027; provenance prospective; gap none
+- TXN: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
 SMC ledger as of 2026-12-18T02:46:48.388Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
-SMC closed 53; challenger closed 124. No winner is claimed from a small sample.
+SMC closed 53; challenger closed 135. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical shorts/fractional shares, fixed-R costs excluding borrow/funding/FX/dividends, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.
