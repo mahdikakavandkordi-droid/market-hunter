@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-ledger-v2",
   "cohort": "tsx-extra",
-  "updatedAt": "2026-12-17T03:33:51.756Z",
+  "updatedAt": "2026-12-18T02:46:24.056Z",
   "forwardStart": "2026-10-01",
   "symbols": [
     "RCI-B.TO",
@@ -6248,6 +6248,83 @@
       "prospectiveCount": 7,
       "pendingCount": 0,
       "discrepancyCount": 13
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|50211904276|1",
+      "observedAt": "2026-12-18T02:46:24.056Z",
+      "tracker": "smc-forward-expanded",
+      "cohort": "tsx-extra",
+      "github": {
+        "runId": "50211904276",
+        "runAttempt": "1",
+        "sha": "38cd3ac393cec08e305402a8e9c694d672f06f03",
+        "workflow": "SMC Expanded Forward Cohorts",
+        "ref": "refs/heads/main"
+      },
+      "fetchFailures": [
+        {
+          "symbol": "ARX.TO",
+          "error": "empty"
+        }
+      ],
+      "dataQuality": [
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 0,
+          "expected": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "present": [
+            0
+          ]
+        },
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "GSY.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-10-26",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        }
+      ],
+      "markQuality": "fresh",
+      "missingMarkSymbols": [],
+      "staleMarkSymbols": [],
+      "newRecords": 0,
+      "lifecycleUpdates": 2,
+      "missingPreviouslyRecorded": 2,
+      "legacyUnprovenancedCount": 2,
+      "reconstructedCount": 31,
+      "prospectiveCount": 7,
+      "pendingCount": 0,
+      "discrepancyCount": 8
     }
   ],
   "discrepancyLog": [
@@ -6983,6 +7060,15 @@
       "quality": "fresh",
       "markedEquity": 1035.8653359889715,
       "totalUnrealizedPnl": 2.7099732886961165,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|50211904276|1",
+      "observedAt": "2026-12-18T02:46:24.056Z",
+      "quality": "fresh",
+      "markedEquity": 1018.9481722296412,
+      "totalUnrealizedPnl": -1.7042414777303199,
       "missingSymbols": [],
       "staleSymbols": []
     }
@@ -10089,9 +10175,9 @@
       "stop": 52.18900018419538,
       "target": 39.892000089372914,
       "risk": 4.099000031607488,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -0.11466240963135746,
+      "exitT": "2026-12-17T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 66.7,
@@ -10170,7 +10256,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 48.560001373291016,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-17T14:30:00.000Z",
+        "exitBarEndT": "2026-12-17T18:30:00.000Z"
+      }
     },
     {
       "symbol": "TECK-B.TO",
@@ -10268,9 +10366,9 @@
       "symbol": "CCO.TO",
       "signalT": "2026-12-10T18:30:00.000Z",
       "dir": -1,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -1,
+      "exitT": "2026-12-17T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 71.9,
@@ -10354,7 +10452,20 @@
       "stop": 95.08303293500627,
       "target": 82.71393138340542,
       "risk": 4.123033850533616,
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "gap_stop",
+      "exitPriceAssumed": 95.08303293500627,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": true,
+        "gapThroughTarget": false,
+        "gapFillAssumption": "strategy-level boundary price retained; true gap fill unknown",
+        "gapOpenPrecedence": true,
+        "exitBarStartT": "2026-12-17T14:30:00.000Z",
+        "exitBarEndT": "2026-12-17T18:30:00.000Z"
+      }
     },
     {
       "symbol": "PAAS.TO",
@@ -10997,7 +11108,8 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     }
   ]
 }
