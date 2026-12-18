@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-18T19:10:02.461Z; mode: forward_shadow.
+Generated: 2026-12-18T22:59:34.841Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
 Open 32; pending 4; closed 135; lifecycle reviews 27.
-Realized equity $1032.07; marked equity $966.29; mark quality fresh.
+Realized equity $1032.07; marked equity $966.96; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -43,11 +43,11 @@ Realized equity $1032.07; marked equity $966.29; mark quality fresh.
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
 - APD: Short open; entry 292.239990234375; current stop 295.09297834123885; provenance prospective; gap none
-- BA: Short open; entry 151.39999389648438; current stop 158.4529091971261; provenance prospective; gap none
+- BA: Short open; entry 151.39999389648438; current stop 158.31041063581193; provenance prospective; gap none
 - FCX: Short open; entry 48.59000015258789; current stop 51.138572692871094; provenance prospective; gap none
-- NEM: Short open; entry 105; current stop 109.89982169015067; provenance prospective; gap none
-- CRM: Short open; entry 158.84500122070312; current stop 167.3736528669085; provenance prospective; gap none
-- NKE: Short open; entry 33.41999816894531; current stop 34.80750111171177; provenance prospective; gap none
+- NEM: Short open; entry 105; current stop 109.38017817905971; provenance prospective; gap none
+- CRM: Short open; entry 158.84500122070312; current stop 166.8390110560826; provenance prospective; gap none
+- NKE: Short open; entry 33.41999816894531; current stop 34.21642984662737; provenance prospective; gap none
 - AMZN: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
 - META: Long open; entry 710.0850219726562; current stop 672.0113961356027; provenance prospective; gap none
 - TXN: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
