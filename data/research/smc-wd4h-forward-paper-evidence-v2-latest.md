@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-18T02:33:59.617Z
+Generated: 2026-12-19T02:25:59.351Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -17,8 +17,8 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $963.07; realized return: -3.7%.
-Marked equity: $975.12; marked return: -2.5%; mark quality: fresh.
-Unrealized P/L: $12.06.
+Marked equity: $973.08; marked return: -2.7%; mark quality: fresh.
+Unrealized P/L: $10.01.
 Realized-event max drawdown: -5.0%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,9 +28,9 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| ABX.TO | Short | 50.120 | 49.660 | 2026-12-17T21:30:00.000Z | fresh | $1.03 |
-| AEM.TO | Short | 249.510 | 242.180 | 2026-12-17T21:30:00.000Z | fresh | $5.06 |
-| CM.TO | Short | 151.540 | 147.430 | 2026-12-17T21:30:00.000Z | fresh | $5.96 |
+| ABX.TO | Short | 50.120 | 50.020 | 2026-12-18T21:30:00.000Z | fresh | $0.22 |
+| AEM.TO | Short | 249.510 | 241.160 | 2026-12-18T21:30:00.000Z | fresh | $5.77 |
+| CM.TO | Short | 151.540 | 148.770 | 2026-12-18T21:30:00.000Z | fresh | $4.02 |
 
 ## Evidence integrity
 
