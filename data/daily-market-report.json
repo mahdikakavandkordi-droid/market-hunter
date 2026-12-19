@@ -1,19 +1,19 @@
 {
   "version": "daily-market-report-v0.2-2026-09-26",
-  "generatedAt": "2026-12-19T10:48:37.217Z",
+  "generatedAt": "2026-12-19T12:33:15.785Z",
   "status": "research",
   "asOf": {
-    "earliest": "2026-12-17",
+    "earliest": "2026-12-18",
     "latest": "2026-12-18",
-    "mixedDates": true,
+    "mixedDates": false,
     "byMarket": {
       "TSX": "2026-12-18",
       "SP500": "2026-12-18",
       "NASDAQ100": "2026-12-18",
       "GOLD": "2026-12-18",
       "SILVER": "2026-12-18",
-      "BTC": "2026-12-17",
-      "ETH": "2026-12-17"
+      "BTC": "2026-12-18",
+      "ETH": "2026-12-18"
     }
   },
   "freshness": {
@@ -54,34 +54,34 @@
         "assessedAt": "2026-12-19T10:48:36.839Z"
       },
       "BTC": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-17",
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-18",
         "expectedCompletedSession": "2026-12-18",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-19T06:18:08.080Z"
+        "assessedAt": "2026-12-19T12:33:15.392Z"
       },
       "ETH": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-17",
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-18",
         "expectedCompletedSession": "2026-12-18",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-19T06:18:08.080Z"
+        "assessedAt": "2026-12-19T12:33:15.392Z"
       }
     },
     "source": {
-      "attemptedAt": "2026-12-19T10:48:36.839Z",
+      "attemptedAt": "2026-12-19T12:33:15.392Z",
       "mode": "targeted",
       "targetKeys": [
-        "GOLD",
-        "SILVER"
+        "BTC",
+        "ETH"
       ],
       "failures": []
     }
   },
-  "headline": "Current cross-market assessment is incomplete; some inputs require an update. Precious metals are currently in a weakening short-term phase.",
+  "headline": "Mixed cross-market environment. Precious metals are currently in a weakening short-term phase.",
   "executiveSummary": [
-    "Current cross-market assessment is incomplete; some inputs require an update. Precious metals are currently in a weakening short-term phase.",
-    "Completed-session dates differ by instrument: TSX 2026-12-18 · SP500 2026-12-18 · NASDAQ100 2026-12-18 · GOLD 2026-12-18 · SILVER 2026-12-18 · BTC 2026-12-17 · ETH 2026-12-17.",
+    "Mixed cross-market environment. Precious metals are currently in a weakening short-term phase.",
+    "All tracked markets are aligned to 2026-12-18.",
     "The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets."
   ],
   "groups": [
@@ -141,24 +141,24 @@
     },
     {
       "label": "Crypto",
-      "state": "Update required",
-      "detail": "Current assessment unavailable; one or more completed-session inputs are not verified fresh.",
+      "state": "Weakening",
+      "detail": "Most tracked markets in this group show weakening short-term conditions.",
       "markets": [
         {
           "key": "BTC",
           "name": "Bitcoin",
           "regime": "Strong Bear",
           "condition": "Weakening",
-          "d5": -5.94,
-          "d20": -25.21
+          "d5": -3.96,
+          "d20": -22.96
         },
         {
           "key": "ETH",
           "name": "Ethereum",
-          "regime": "Strong Bear",
-          "condition": "Weakening",
-          "d5": -1.54,
-          "d20": -13.6
+          "regime": "Bear",
+          "condition": "Breakout / Near High",
+          "d5": 3.08,
+          "d20": -7.97
         }
       ]
     }
@@ -170,14 +170,14 @@
       "text": "Gold: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now."
     },
     {
+      "market": "ETH",
+      "severity": "Context",
+      "text": "Ethereum: trend is strong near highs, but historical follow-through is not automatically stronger than baseline."
+    },
+    {
       "market": "BTC",
       "severity": "Watch",
       "text": "Bitcoin: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now."
-    },
-    {
-      "market": "ETH",
-      "severity": "Watch",
-      "text": "Ethereum: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now."
     },
     {
       "market": "SILVER",
@@ -207,31 +207,31 @@
       }
     },
     {
+      "market": "ETH",
+      "name": "Ethereum",
+      "regime": "Bear",
+      "condition": "Breakout / Near High",
+      "text": "Ethereum: bullish continuation above 1539.9 · trend warning near 1484.16 · structure risk below 1402.73.",
+      "levels": {
+        "support": 1402.73,
+        "resistance": 1539.9,
+        "bullishTrigger": 1539.9,
+        "warningLevel": 1484.16,
+        "bearishTrigger": 1402.73
+      }
+    },
+    {
       "market": "BTC",
       "name": "Bitcoin",
       "regime": "Strong Bear",
       "condition": "Weakening",
-      "text": "Bitcoin: bullish continuation above 48661.1 · trend warning near 49883.04 · structure risk below 40863.93.",
+      "text": "Bitcoin: bullish continuation above 48661.1 · trend warning near 49202.11 · structure risk below 45646.02.",
       "levels": {
-        "support": 40863.93,
+        "support": 45646.02,
         "resistance": 48661.1,
         "bullishTrigger": 48661.1,
-        "warningLevel": 49883.04,
-        "bearishTrigger": 40863.93
-      }
-    },
-    {
-      "market": "ETH",
-      "name": "Ethereum",
-      "regime": "Strong Bear",
-      "condition": "Weakening",
-      "text": "Ethereum: bullish continuation above 1495.27 · trend warning near 1490.72 · structure risk below 1402.73.",
-      "levels": {
-        "support": 1402.73,
-        "resistance": 1495.27,
-        "bullishTrigger": 1495.27,
-        "warningLevel": 1490.72,
-        "bearishTrigger": 1402.73
+        "warningLevel": 49202.11,
+        "bearishTrigger": 45646.02
       }
     },
     {
@@ -672,23 +672,23 @@
     {
       "key": "BTC",
       "name": "Bitcoin",
-      "asOf": "2026-12-17",
-      "price": 44772.54,
+      "asOf": "2026-12-18",
+      "price": 45702.83,
       "regime": "Strong Bear",
       "condition": "Weakening",
       "freshness": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-17",
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-18",
         "expectedCompletedSession": "2026-12-18",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-19T06:18:08.080Z"
+        "assessedAt": "2026-12-19T12:33:15.392Z"
       },
       "returns": {
-        "d1": 1.78,
-        "d5": -5.94,
-        "d20": -25.21,
-        "d60": -45.41,
-        "d120": -35.36
+        "d1": 2.08,
+        "d5": -3.96,
+        "d20": -22.96,
+        "d60": -44.17,
+        "d120": -37.42
       },
       "framing": "Short-term damage, confirmation required",
       "evidence": {
@@ -739,103 +739,103 @@
         }
       },
       "outlook": "Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.",
-      "watchNext": "bullish continuation above 48661.1 · trend warning near 49883.04 · structure risk below 40863.93.",
+      "watchNext": "bullish continuation above 48661.1 · trend warning near 49202.11 · structure risk below 45646.02.",
       "levels": {
-        "support": 40863.93,
+        "support": 45646.02,
         "resistance": 48661.1,
         "bullishTrigger": 48661.1,
-        "warningLevel": 49883.04,
-        "bearishTrigger": 40863.93
+        "warningLevel": 49202.11,
+        "bearishTrigger": 45646.02
       },
       "specificSetupWarning": null,
-      "attentionScore": 3.5
+      "attentionScore": 3
     },
     {
       "key": "ETH",
       "name": "Ethereum",
-      "asOf": "2026-12-17",
-      "price": 1435.24,
-      "regime": "Strong Bear",
-      "condition": "Weakening",
+      "asOf": "2026-12-18",
+      "price": 1514.79,
+      "regime": "Bear",
+      "condition": "Breakout / Near High",
       "freshness": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-17",
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-18",
         "expectedCompletedSession": "2026-12-18",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-19T06:18:08.080Z"
+        "assessedAt": "2026-12-19T12:33:15.392Z"
       },
       "returns": {
-        "d1": 5.62,
-        "d5": -1.54,
-        "d20": -13.6,
-        "d60": -40.42,
-        "d120": -36.25
+        "d1": 5.54,
+        "d5": 3.08,
+        "d20": -7.97,
+        "d60": -37.01,
+        "d120": -34.89
       },
-      "framing": "Short-term damage, confirmation required",
+      "framing": "Historical analogs cautious",
       "evidence": {
-        "sessions5": "Mixed",
-        "sessions10": "Mixed",
-        "sessions20": "Mixed",
+        "sessions5": "Cautious",
+        "sessions10": "Cautious",
+        "sessions20": "Cautious",
         "confidence": [
           "High",
           "High",
           "High"
         ],
         "analogLevels": [
-          "Exact State",
-          "Exact State",
-          "Exact State"
+          "Regime",
+          "Regime",
+          "Regime"
         ],
         "horizons": {
           "5": {
-            "tone": "Mixed",
-            "label": "Mixed / Near Baseline",
+            "tone": "Cautious",
+            "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 320,
-              "recent": 96
+              "overall": 513,
+              "recent": 154
             }
           },
           "10": {
-            "tone": "Mixed",
-            "label": "Mixed / Near Baseline",
+            "tone": "Cautious",
+            "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 320,
-              "recent": 96
+              "overall": 513,
+              "recent": 154
             }
           },
           "20": {
-            "tone": "Mixed",
-            "label": "Mixed / Near Baseline",
+            "tone": "Cautious",
+            "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 320,
-              "recent": 96
+              "overall": 513,
+              "recent": 154
             }
           }
         }
       },
-      "outlook": "Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.",
-      "watchNext": "bullish continuation above 1495.27 · trend warning near 1490.72 · structure risk below 1402.73.",
+      "outlook": "Current analogs have historically underperformed this market's baseline across the tested horizons.",
+      "watchNext": "bullish continuation above 1539.9 · trend warning near 1484.16 · structure risk below 1402.73.",
       "levels": {
         "support": 1402.73,
-        "resistance": 1495.27,
-        "bullishTrigger": 1495.27,
-        "warningLevel": 1490.72,
+        "resistance": 1539.9,
+        "bullishTrigger": 1539.9,
+        "warningLevel": 1484.16,
         "bearishTrigger": 1402.73
       },
       "specificSetupWarning": null,
-      "attentionScore": 3
+      "attentionScore": 4.5
     }
   ],
   "highestAttention": [
     "GOLD",
-    "BTC",
     "ETH",
+    "BTC",
     "SILVER"
   ],
   "hunterContext": {
