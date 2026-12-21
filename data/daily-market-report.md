@@ -1,11 +1,11 @@
 # Market Hunter — Daily Market Report
 
-**As of:** 2026-12-18 to 2026-12-19 (TSX 2026-12-18 · SP500 2026-12-18 · NASDAQ100 2026-12-18 · GOLD 2026-12-18 · SILVER 2026-12-18 · BTC 2026-12-19 · ETH 2026-12-19)
+**As of:** 2026-12-18 to 2026-12-20 (TSX 2026-12-18 · SP500 2026-12-18 · NASDAQ100 2026-12-18 · GOLD 2026-12-18 · SILVER 2026-12-18 · BTC 2026-12-20 · ETH 2026-12-20)
 
 ## Executive read
 
-- Current cross-market assessment is incomplete; some inputs require an update. Precious metals are currently in a weakening short-term phase.
-- Completed-session dates differ by instrument: TSX 2026-12-18 · SP500 2026-12-18 · NASDAQ100 2026-12-18 · GOLD 2026-12-18 · SILVER 2026-12-18 · BTC 2026-12-19 · ETH 2026-12-19.
+- Mixed cross-market environment. Precious metals are currently in a weakening short-term phase.
+- Completed-session dates differ by instrument: TSX 2026-12-18 · SP500 2026-12-18 · NASDAQ100 2026-12-18 · GOLD 2026-12-18 · SILVER 2026-12-18 · BTC 2026-12-20 · ETH 2026-12-20.
 - The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets.
 
 ## Key developments
@@ -20,7 +20,7 @@
 
 - **Equities: Mixed** — Signals are mixed across the tracked markets.
 - **Metals: Weakening** — Most tracked markets in this group show weakening short-term conditions.
-- **Crypto: Update required** — Current assessment unavailable; one or more completed-session inputs are not verified fresh.
+- **Crypto: Mixed** — Signals are mixed across the tracked markets.
 
 ## Key divergences
 
@@ -28,9 +28,9 @@
 
 ## What to watch next
 
-- **Ethereum:** bullish continuation above 1722.61 · trend warning near 1479.6 · structure risk below 1538.6.
+- **Ethereum:** bullish continuation above 1722.61 · trend warning near 1473.45 · structure risk below 1538.6.
 - **Gold:** bullish continuation above 3731.3 · trend warning near 3689.18 · structure risk below 3662.3.
-- **Bitcoin:** bullish continuation above 48661.1 · trend warning near 48556.47 · structure risk below 45646.02.
+- **Bitcoin:** bullish continuation above 48661.1 · trend warning near 47900.01 · structure risk below 45646.02.
 - **Silver:** bullish continuation above 44.6 · trend warning near 43.2 · structure risk below 42.
 - **TSX Composite:** bullish continuation above 35414.6 · trend warning near 34794.89 · structure risk below 34691.2.
 
@@ -78,19 +78,19 @@
 
 ### Bitcoin
 - **State:** Strong Bear / Recovery Attempt
-- **Returns:** 1D +2.9% · 5D +3% · 20D -21.5% · 60D -43.3%
+- **Returns:** 1D -1.4% · 5D +4.9% · 20D -22.1% · 60D -44.8%
 - **Historical read:** 5 sessions: Mixed · 10: Improving, longer-term caution · 20: Improving, longer-term caution
 - **Framing:** Two-sided / evidence mixed
 - **Outlook:** The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.
-- **Watch next:** bullish continuation above 48661.1 · trend warning near 48556.47 · structure risk below 45646.02.
+- **Watch next:** bullish continuation above 48661.1 · trend warning near 47900.01 · structure risk below 45646.02.
 
 ### Ethereum
 - **State:** Bear / Breakout / Near High
-- **Returns:** 1D +3.2% · 5D +13% · 20D -5.5% · 60D -36.1%
+- **Returns:** 1D -1.5% · 5D +11.6% · 20D -7.4% · 60D -37.7%
 - **Historical read:** 5 sessions: Cautious · 10: Cautious · 20: Cautious
 - **Framing:** Historical analogs cautious
 - **Outlook:** Current analogs have historically underperformed this market's baseline across the tested horizons.
-- **Watch next:** bullish continuation above 1722.61 · trend warning near 1479.6 · structure risk below 1538.6.
+- **Watch next:** bullish continuation above 1722.61 · trend warning near 1473.45 · structure risk below 1538.6.
 
 
 ## Hunter context
