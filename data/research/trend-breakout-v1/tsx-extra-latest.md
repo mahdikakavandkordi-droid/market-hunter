@@ -1,5 +1,5 @@
 # Trend Breakout V1 — tsx-extra
-Generated: 2026-12-22T01:44:50.376Z; mode: forward_shadow.
+Generated: 2026-12-22T09:23:26.931Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 37; failed fetch/review symbols 1.
 Open 13; pending 1; closed 90; lifecycle reviews 0.
 Realized equity $1031.73; marked equity $1049.70; mark quality fresh.
@@ -32,7 +32,7 @@ Realized equity $1031.73; marked equity $1049.70; mark quality fresh.
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-19T02:42:54.147Z; stale false.
+SMC ledger as of 2026-12-22T04:18:25.925Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 30; challenger closed 90. No winner is claimed from a small sample.
 
