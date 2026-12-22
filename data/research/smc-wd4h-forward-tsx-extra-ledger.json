@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-ledger-v2",
   "cohort": "tsx-extra",
-  "updatedAt": "2026-12-19T02:42:54.147Z",
+  "updatedAt": "2026-12-22T04:18:25.925Z",
   "forwardStart": "2026-10-01",
   "symbols": [
     "RCI-B.TO",
@@ -6402,6 +6402,83 @@
       "prospectiveCount": 7,
       "pendingCount": 0,
       "discrepancyCount": 8
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|50970732420|1",
+      "observedAt": "2026-12-22T04:18:25.925Z",
+      "tracker": "smc-forward-expanded",
+      "cohort": "tsx-extra",
+      "github": {
+        "runId": "50970732420",
+        "runAttempt": "1",
+        "sha": "7efa239883e35de0f907e21a499903810f8697e8",
+        "workflow": "SMC Expanded Forward Cohorts",
+        "ref": "refs/heads/main"
+      },
+      "fetchFailures": [
+        {
+          "symbol": "ARX.TO",
+          "error": "empty"
+        }
+      ],
+      "dataQuality": [
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 0,
+          "expected": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "present": [
+            0
+          ]
+        },
+        {
+          "symbol": "FM.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-09-30",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        },
+        {
+          "symbol": "GSY.TO",
+          "type": "incomplete_or_missing_exchange_bar",
+          "date": "2026-10-26",
+          "segment": 1,
+          "expected": [
+            4,
+            5,
+            6
+          ],
+          "present": [
+            5,
+            6
+          ]
+        }
+      ],
+      "markQuality": "fresh",
+      "missingMarkSymbols": [],
+      "staleMarkSymbols": [],
+      "newRecords": 0,
+      "lifecycleUpdates": 0,
+      "missingPreviouslyRecorded": 4,
+      "legacyUnprovenancedCount": 2,
+      "reconstructedCount": 32,
+      "prospectiveCount": 7,
+      "pendingCount": 0,
+      "discrepancyCount": 8
     }
   ],
   "discrepancyLog": [
@@ -7155,6 +7232,15 @@
       "quality": "fresh",
       "markedEquity": 1016.8524532272361,
       "totalUnrealizedPnl": -3.799960480135453,
+      "missingSymbols": [],
+      "staleSymbols": []
+    },
+    {
+      "runKey": "smc-forward-expanded|tsx-extra|50970732420|1",
+      "observedAt": "2026-12-22T04:18:25.925Z",
+      "quality": "fresh",
+      "markedEquity": 1025.8610424985243,
+      "totalUnrealizedPnl": 5.208628791152802,
       "missingSymbols": [],
       "staleSymbols": []
     }
@@ -11286,7 +11372,8 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "reconstructed"
+      "entryObservationClass": "reconstructed",
+      "lifecycleRefreshSource": "recorded_immutable_fields"
     }
   ]
 }

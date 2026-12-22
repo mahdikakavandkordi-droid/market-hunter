@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — us-75 — Corrected Evidence v2
 
-Generated: 2026-12-19T02:43:17.252Z; forward start: 2026-10-01; universe: 75.
+Generated: 2026-12-22T04:18:51.584Z; forward start: 2026-10-01; universe: 75.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1003.43; return 0.3%; realized-event max DD -4.0%.
-Marked equity $991.18; return -0.9%; observed marked max DD -3.0%; quality fresh.
+Marked equity $984.90; return -1.5%; observed marked max DD -3.0%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:54.783Z; first complete marked-equity observation 2026-10-04T14:55:54.783Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,15 +23,15 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| AXP | Short | 315.700 | 302.270 | fresh | $10.29 |
-| TGT | Long | 170.655 | 166.840 | fresh | $-2.90 |
-| AVGO | Short | 306.990 | 391.360 | fresh | $-13.30 |
-| LOW | Long | 231.395 | 218.210 | fresh | $-6.34 |
+| AXP | Short | 315.700 | 299.520 | fresh | $12.40 |
+| TGT | Long | 170.655 | 159.190 | fresh | $-8.72 |
+| AVGO | Short | 306.990 | 399.910 | fresh | $-14.65 |
+| LOW | Long | 231.395 | 215.660 | fresh | $-7.56 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 1; prospective 9; reconstructed 59; pending 0.
-This run discrepancies 40; prior not re-observed 11; candle/data diagnostics 150.
+Legacy provenance unknown 1; prospective 9; reconstructed 59; pending 2.
+This run discrepancies 40; prior not re-observed 13; candle/data diagnostics 152.
 
 ### Performance by evidence provenance
 
@@ -101,5 +101,5 @@ This run discrepancies 40; prior not re-observed 11; candle/data diagnostics 150
 - Data diagnostic: {"symbol":"SLB","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
 - Data diagnostic: {"symbol":"EOG","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
 - Data diagnostic: {"symbol":"EOG","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
+- Data diagnostic: {"symbol":"EOG","type":"incomplete_or_missing_exchange_bar","date":"2026-12-21","segment":1,"expected":[4,5,6],"present":[4,5]}
 - Data diagnostic: {"symbol":"OXY","type":"off_session_grid","date":"2026-11-27","t":1795802400000}
-- Data diagnostic: {"symbol":"OXY","type":"incomplete_or_missing_exchange_bar","date":"2026-11-27","segment":0,"expected":[0,1,2,3],"present":[0,1,2]}
