@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-21T19:19:43.269Z; mode: forward_shadow.
+Generated: 2026-12-22T01:44:50.376Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
 Open 32; pending 3; closed 137; lifecycle reviews 27.
-Realized equity $1032.07; marked equity $966.20; mark quality fresh.
+Realized equity $1032.07; marked equity $963.08; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -42,10 +42,10 @@ Realized equity $1032.07; marked equity $966.20; mark quality fresh.
 - MCD: Long open; entry 283.0849914550781; current stop 274.97713361467635; provenance prospective; gap entry_history_unavailable
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
-- APD: Short open; entry 292.239990234375; current stop 293.6091962541853; provenance prospective; gap none
-- NEM: Short open; entry 105; current stop 108.52946363176619; provenance prospective; gap none
-- CRM: Short open; entry 158.84500122070312; current stop 165.87184034075057; provenance prospective; gap none
-- NKE: Short open; entry 33.41999816894531; current stop 34.160715511866975; provenance prospective; gap none
+- APD: Short open; entry 292.239990234375; current stop 293.4313223702567; provenance prospective; gap none
+- NEM: Short open; entry 105; current stop 108.42874908447266; provenance prospective; gap none
+- CRM: Short open; entry 158.84500122070312; current stop 165.57184164864677; provenance prospective; gap none
+- NKE: Short open; entry 33.41999816894531; current stop 34.14893054962158; provenance prospective; gap none
 - META: Long open; entry 710.0850219726562; current stop 672.0113961356027; provenance prospective; gap none
 - AMZN: Long open; entry 268.05999755859375; current stop 258.2154017857143; provenance prospective; gap none
 - TSLA: Long pending_entry; entry pending; current stop pending; provenance pending; gap none

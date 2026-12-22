@@ -1,8 +1,8 @@
 # Trend Breakout V1 — tsx-extra
-Generated: 2026-12-21T19:19:43.269Z; mode: forward_shadow.
+Generated: 2026-12-22T01:44:50.376Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 37; failed fetch/review symbols 1.
 Open 13; pending 1; closed 90; lifecycle reviews 0.
-Realized equity $1031.73; marked equity $1048.27; mark quality fresh.
+Realized equity $1031.73; marked equity $1049.70; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -16,10 +16,10 @@ Realized equity $1031.73; marked equity $1048.27; mark quality fresh.
 ## Positions
 
 - BIP-UN.TO: Long open; entry 53.189998626708984; current stop 58.20571218218122; provenance prospective; gap none
-- STN.TO: Long open; entry 124.27999877929688; current stop 126.90392303466797; provenance prospective; gap none
+- STN.TO: Long open; entry 124.27999877929688; current stop 127.02821241106305; provenance prospective; gap none
 - BEP-UN.TO: Long open; entry 48.18000030517578; current stop 49.4521416255406; provenance prospective; gap none
 - RCI-B.TO: Long open; entry 51.36000061035156; current stop 51.784998757498606; provenance prospective; gap none
-- CVE.TO: Short open; entry 37.220001220703125; current stop 37.925000054495676; provenance prospective; gap none
+- CVE.TO: Short open; entry 37.220001220703125; current stop 37.90464346749442; provenance prospective; gap none
 - T.TO: Short open; entry 14.130000114440918; current stop 14.463213852473668; provenance prospective; gap none
 - AGI.TO: Short open; entry 39.720001220703125; current stop 41.20178658621652; provenance prospective; gap none
 - PAAS.TO: Short open; entry 48.650001525878906; current stop 50.39571407863072; provenance prospective; gap none

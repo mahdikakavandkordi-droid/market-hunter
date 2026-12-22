@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-21T19:19:43.269Z; mode: forward_shadow.
+Generated: 2026-12-22T01:44:50.376Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
-Open 1; pending 3; closed 124; lifecycle reviews 0.
-Realized equity $987.14; marked equity $987.93; mark quality fresh.
+Open 4; pending 1; closed 124; lifecycle reviews 0.
+Realized equity $987.14; marked equity $982.57; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -15,10 +15,11 @@ Realized equity $987.14; marked equity $987.93; mark quality fresh.
 
 ## Positions
 
-- AVAX-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- DOT-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- SHIB-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
 - XLM-USD: Short open; entry 0.11153899878263474; current stop 0.11604642761605126; provenance prospective; gap none
+- AVAX-USD: Short open; entry 5.730000019073486; current stop 5.914571421486991; provenance prospective; gap none
+- DOT-USD: Short open; entry 0.5475999712944031; current stop 0.5683571185384478; provenance prospective; gap none
+- SHIB-USD: Short open; entry 0.0000030900000638212077; current stop 0.000003197142892271846; provenance prospective; gap none
+- TRX-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
