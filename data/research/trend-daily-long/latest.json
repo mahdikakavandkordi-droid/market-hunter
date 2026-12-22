@@ -1,8 +1,8 @@
 {
   "version": "trend-daily-long-v1",
   "activatedAt": "2026-11-10T21:08:12.910Z",
-  "generatedAt": "2026-12-19T02:34:44.664Z",
-  "lastSession": "2026-12-18",
+  "generatedAt": "2026-12-22T03:25:42.644Z",
+  "lastSession": "2026-12-21",
   "config": {
     "version": "trend-daily-long-v1",
     "symbols": [
@@ -42,19 +42,19 @@
   "configHash": "454aca05a8de4b5fbd7d9c49ec1fe8b3248374f0128fb282b5a93d9a82e42156",
   "failures": [],
   "inputs": {
-    "AMZN": "c61086b00153a0d5c9a289d39e5092f75ef3ff7d06c3fac217cace8593df9687",
-    "GOOGL": "72e0f393883eacd5a671ef856e344765bfcc71e2ae18253e9856f63e38b3ca59",
-    "AAPL": "8c271ba00f24d5ccab6cd070921afd471d937f98c0d30f4c66cfe4efec664472",
-    "MSFT": "91b77ae342b231d30da2bfc2f40b2b72b4c7ccb0b77afaba0daf469ef4e33f02",
-    "NVDA": "8a924cc2a9c8cab418037ed43fd8c7879721a6e74571ae52d04aabf308794237",
-    "JPM": "21e62715927b1391ef1bba96cefff073d40fbce7fc85c99fee3e59f827946729",
-    "XOM": "0ff1b5631aec643871c1cd4a26479b8ba7339afde5e047f68456dc7af25a9f97",
-    "META": "ec3b07f23bdef5252353ea31d0bbc640d5945ee8083585e9196d678810fe72de",
-    "JNJ": "085fbbbcfa582db533a66e63203ff3a3961d997432b5949ea3c5e91f9423c0ce",
-    "COST": "7353bbe4b3b5ef93a919a1a40ca0792ec51fea06dada7c72ae3d283b887f62ca",
-    "CAT": "0f87c3bd9f2e62c7bae1bf3e1229a9870c84637e51c1c1ca8b2c5011dc359bc8",
-    "NEE": "b2e9e9ebcbb1e7ec27164ef633b9b15798923abbf7dee8cc69a13c0bcf998e4f",
-    "SPY": "a80c1c4de69a18109f00ba16f70686ae4f4eaa350ece112983f647fcc41517d5"
+    "AMZN": "4680459da033fe3bb8e8e7969baac2c7c6851ee1dda46f922ba7882ddeb0037f",
+    "MSFT": "95d716dba41ec72918335b3bc61a46ae8a8a41bd94d5eab4b1493bb21350ede3",
+    "GOOGL": "453011b0e5a881b4fc658f87a0598acce20e70d98163282ae0b917c37ef8eb10",
+    "AAPL": "05e6b1b607615cbce1c3a0fe8e12bcd8e63c9988f0862ca3b391728169842d26",
+    "META": "6a8bb41f08a05f371c64a71ee358aea2d7a74ba64fad8b7490c18498e01185c5",
+    "NVDA": "f02ed8e92c4e8c7b7e588f220c5e2ea858e94fe352c33c6237c25441084616bd",
+    "XOM": "01d823ad6112082e1eabd96b9424467fbdc2869ab4913fdd83af461743e5ca86",
+    "JPM": "95bdefe844813bcf750b9ee59f86badd174d5b68fe9eb3cbebbc5690b1dadf5c",
+    "JNJ": "b5d7a21d88f9802fbc73e40e588b3dbfd0921a03b2c54ba63c51965161037d06",
+    "COST": "93f36f06e71d4daa2b18c7647bc62faacfbbb7358af748b8d167904552b61fc7",
+    "NEE": "14f10fd664dcc67761a8b220d48224e93a30d5ccbf27782b857ad2399c893b6e",
+    "CAT": "4b17b8f823df36475cd8c7b288fbab516fe8ef990e6e707baecc3178ddec8357",
+    "SPY": "9d3be5d72bed07c997d82f360d6b72e46ce9a217c0555df739afdcfe215b35ac"
   },
   "assumptions": [
     "Paper account, USD, fully funded long stock positions.",
@@ -63,22 +63,37 @@
     "SPY buy-hold and daily-rebalanced 50% SPY/cash include distributions; cash interest zero.",
     "No signals from closes earlier than launch or missed collection sessions."
   ],
-  "sessions": 27,
+  "sessions": 28,
   "reviewPlan": {
     "firstReviewAfterSessions": 60,
     "minimumClosedTradesForComparison": 30
   },
   "benchmarks": {
-    "date": "2026-12-18",
-    "lastClose": 727.3900146484375,
-    "buyHold": 9604.072294299645,
-    "halfCash": 9809.4829964342
+    "date": "2026-12-21",
+    "lastClose": 731.47998046875,
+    "buyHold": 9658.07403563298,
+    "halfCash": 9837.061358359984
   },
   "models": {
     "baseline": {
       "cash": 9137.315801606173,
-      "equity": 9849.77582357883,
-      "pending": [],
+      "equity": 9859.805791840548,
+      "pending": [
+        {
+          "id": "baseline|AMZN|2026-12-21",
+          "symbol": "AMZN",
+          "observedAt": "2026-12-22T03:25:42.644Z",
+          "snapshot": {
+            "date": "2026-12-21",
+            "close": 269.6199951171875,
+            "atr": 6.924995422363281,
+            "breakoutHigh": 267,
+            "dailySma": 249.70724975585938,
+            "relativeStrength": 0.01114475552059302
+          },
+          "status": "pending_entry"
+        }
+      ],
       "open": [
         {
           "id": "baseline|META|2026-12-08",
@@ -100,11 +115,11 @@
           "notional": 662.2809872131347,
           "risk": 53.031406947544646,
           "stop": 609.2495802655901,
-          "currentStop": 635.2593165806361,
-          "bestClose": 712.4600219726562,
-          "barsHeld": 8,
-          "mark": 712.4600219726562,
-          "markDate": "2026-12-18"
+          "currentStop": 644.7192905970983,
+          "bestClose": 722.489990234375,
+          "barsHeld": 9,
+          "mark": 722.489990234375,
+          "markDate": "2026-12-21"
         }
       ],
       "closed": [
@@ -362,13 +377,34 @@
           "equity": 9849.77582357883,
           "cash": 9137.315801606173,
           "observedAt": "2026-12-19T02:34:44.664Z"
+        },
+        {
+          "date": "2026-12-21",
+          "equity": 9859.805791840548,
+          "cash": 9137.315801606173,
+          "observedAt": "2026-12-22T03:25:42.644Z"
         }
       ]
     },
     "relative_strength": {
       "cash": 9137.315801606173,
-      "equity": 9849.77582357883,
-      "pending": [],
+      "equity": 9859.805791840548,
+      "pending": [
+        {
+          "id": "relative_strength|AMZN|2026-12-21",
+          "symbol": "AMZN",
+          "observedAt": "2026-12-22T03:25:42.644Z",
+          "snapshot": {
+            "date": "2026-12-21",
+            "close": 269.6199951171875,
+            "atr": 6.924995422363281,
+            "breakoutHigh": 267,
+            "dailySma": 249.70724975585938,
+            "relativeStrength": 0.01114475552059302
+          },
+          "status": "pending_entry"
+        }
+      ],
       "open": [
         {
           "id": "relative_strength|META|2026-12-08",
@@ -390,11 +426,11 @@
           "notional": 662.2809872131347,
           "risk": 53.031406947544646,
           "stop": 609.2495802655901,
-          "currentStop": 635.2593165806361,
-          "bestClose": 712.4600219726562,
-          "barsHeld": 8,
-          "mark": 712.4600219726562,
-          "markDate": "2026-12-18"
+          "currentStop": 644.7192905970983,
+          "bestClose": 722.489990234375,
+          "barsHeld": 9,
+          "mark": 722.489990234375,
+          "markDate": "2026-12-21"
         }
       ],
       "closed": [
@@ -652,6 +688,12 @@
           "equity": 9849.77582357883,
           "cash": 9137.315801606173,
           "observedAt": "2026-12-19T02:34:44.664Z"
+        },
+        {
+          "date": "2026-12-21",
+          "equity": 9859.805791840548,
+          "cash": 9137.315801606173,
+          "observedAt": "2026-12-22T03:25:42.644Z"
         }
       ]
     }
