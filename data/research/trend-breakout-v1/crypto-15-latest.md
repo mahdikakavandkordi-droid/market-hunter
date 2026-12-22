@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-22T09:23:26.931Z; mode: forward_shadow.
+Generated: 2026-12-22T17:05:11.844Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
-Open 5; pending 4; closed 124; lifecycle reviews 0.
-Realized equity $987.14; marked equity $996.82; mark quality fresh.
+Open 9; pending 0; closed 124; lifecycle reviews 0.
+Realized equity $987.14; marked equity $1001.16; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -17,13 +17,13 @@ Realized equity $987.14; marked equity $996.82; mark quality fresh.
 
 - XLM-USD: Short open; entry 0.11153899878263474; current stop 0.11604642761605126; provenance prospective; gap none
 - AVAX-USD: Short open; entry 5.730000019073486; current stop 5.914571421486991; provenance prospective; gap none
-- DOT-USD: Short open; entry 0.5475999712944031; current stop 0.5683571185384478; provenance prospective; gap none
+- DOT-USD: Short open; entry 0.5475999712944031; current stop 0.5608642782483783; provenance prospective; gap none
 - SHIB-USD: Short open; entry 0.0000030900000638212077; current stop 0.000003197142892271846; provenance prospective; gap none
-- ADA-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- ETH-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
-- LINK-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
 - TRX-USD: Short open; entry 0.27778303623199463; current stop 0.28092644044331144; provenance prospective; gap none
-- XRP-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- ADA-USD: Short open; entry 0.1243399977684021; current stop 0.12937142699956894; provenance prospective; gap none
+- ETH-USD: Short open; entry 1466.06005859375; current stop 1533.3100760323662; provenance prospective; gap none
+- LINK-USD: Short open; entry 7.581999778747559; current stop 7.8721425873892645; provenance prospective; gap none
+- XRP-USD: Short open; entry 0.7433000206947327; current stop 0.7704857417515346; provenance prospective; gap none
 
 ## Common-window comparison
 
