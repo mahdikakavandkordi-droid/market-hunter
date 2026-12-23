@@ -1,20 +1,20 @@
 # SMC W-D-4H Forward — metals-5 — Corrected Evidence v2
 
-Mode: stock; generated 2026-12-22T06:38:30.080Z; start 2026-10-01; universe 5.
+Mode: stock; generated 2026-12-23T05:53:18.541Z; start 2026-10-01; universe 5.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
 | Metric | Raw | +0.05R cost |
 |---|---:|---:|
-| Closed | 6 | 6 |
+| Closed | 8 | 8 |
 | Win rate | 100.0% | 100.0% |
 | PF | n/a | n/a |
-| Avg R | 1.488 | 1.438 |
+| Avg R | 1.263 | 1.213 |
 
 ## Realized vs marked paper account
 
-Realized-only equity $1081.61; return 8.2%; realized-event max DD -0.0%.
-Marked equity $1089.30; return 8.9%; observed marked max DD -1.2%; quality fresh.
+Realized-only equity $1093.21; return 9.3%; realized-event max DD -0.0%.
+Marked equity $1094.08; return 9.4%; observed marked max DD -1.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:48.473Z; first complete marked-equity observation 2026-10-04T14:55:48.473Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,28 +23,26 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---|---|---:|
-| PPLT | Short | 11.929 | 11.975 | 2026-12-21T21:30:00.000Z | fresh | $-0.80 |
-| SLV | Short | 39.840 | 37.895 | 2026-12-21T21:30:00.000Z | fresh | $8.40 |
-| GLD | Short | 331.460 | 331.280 | 2026-12-21T21:30:00.000Z | fresh | $0.09 |
+| GLD | Short | 331.460 | 329.710 | 2026-12-22T21:30:00.000Z | fresh | $0.86 |
 
 ## Evidence integrity
 
 Legacy provenance unknown 0; prospective 0; reconstructed 9; pending 0.
-This run discrepancies 5; prior not re-observed 0; candle/data diagnostics 10.
+This run discrepancies 0; prior not re-observed 0; candle/data diagnostics 10.
 
 ### Performance by evidence provenance
 
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
 | prospective | 0 | n/a | n/a | n/a |
-| reconstructed | 6 | 100.0% | 1.438 | n/a |
+| reconstructed | 8 | 100.0% | 1.213 | n/a |
 | legacy unprovenanced | 0 | n/a | n/a | n/a |
 
 ## Momentum shadow (observational only)
 
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
-| high | 1 | 100.0% | 1.950 | n/a |
+| high | 3 | 100.0% | 1.008 | n/a |
 | medium | 4 | 100.0% | 1.182 | n/a |
 | low | 1 | 100.0% | 1.950 | n/a |
 | unavailable | 0 | n/a | n/a | n/a |
