@@ -1,13 +1,13 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-23T18:04:48.937Z; mode: forward_shadow.
+Generated: 2026-12-23T23:23:58.933Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
-Open 32; pending 2; closed 138; lifecycle reviews 27.
-Realized equity $1030.63; marked equity $972.00; mark quality fresh.
+Open 31; pending 3; closed 139; lifecycle reviews 27.
+Realized equity $1030.63; marked equity $966.90; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
 |---|---:|---:|---:|
-| prospective | 138 | -0.2617765294339093 | 0.6137398181283931 |
+| prospective | 139 | -0.26325034605848135 | 0.6106928201122026 |
 | reconstructed | 0 | n/a | n/a |
 | historical_simulated | 0 | n/a | n/a |
 | pending | 0 | n/a | n/a |
@@ -42,18 +42,18 @@ Realized equity $1030.63; marked equity $972.00; mark quality fresh.
 - MCD: Long open; entry 283.0849914550781; current stop 274.97713361467635; provenance prospective; gap entry_history_unavailable
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
-- NEM: Short open; entry 105; current stop 107.90480259486607; provenance prospective; gap none
-- CRM: Short open; entry 158.84500122070312; current stop 164.00523485456193; provenance prospective; gap none
-- NKE: Short open; entry 33.41999816894531; current stop 34.11250196184431; provenance prospective; gap none
-- META: Long open; entry 710.0850219726562; current stop 686.5326756068638; provenance prospective; gap none
-- AMZN: Long open; entry 268.05999755859375; current stop 259.838132585798; provenance prospective; gap none
+- CRM: Short open; entry 158.84500122070312; current stop 163.09808349609375; provenance prospective; gap none
+- NKE: Short open; entry 33.41999816894531; current stop 34.0192881992885; provenance prospective; gap none
+- META: Long open; entry 710.0850219726562; current stop 691.7934003557477; provenance prospective; gap none
+- AMZN: Long open; entry 268.05999755859375; current stop 261.0575430733817; provenance prospective; gap none
 - TXN: Long open; entry 297.2900085449219; current stop 278.5309055873326; provenance prospective; gap none
-- TSLA: Long open; entry 387.29998779296875; current stop 366.7842014857701; provenance prospective; gap none
+- TSLA: Long open; entry 387.29998779296875; current stop 366.8428235735212; provenance prospective; gap none
+- RTX: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
 SMC ledger as of 2026-12-23T03:41:07.461Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
-SMC closed 62; challenger closed 138. No winner is claimed from a small sample.
+SMC closed 62; challenger closed 139. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical shorts/fractional shares, fixed-R costs excluding borrow/funding/FX/dividends, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.
