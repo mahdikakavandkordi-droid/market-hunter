@@ -1,7 +1,7 @@
 {
   "version": "smc-wd4h-forward-expanded-evidence-v2",
   "cohort": "us-75",
-  "generatedAt": "2026-12-22T04:18:51.584Z",
+  "generatedAt": "2026-12-23T03:41:07.461Z",
   "forwardStart": "2026-10-01",
   "evidenceVersionNote": "Corrected evidence v2. Pre-audit v1 snapshot is preserved in git history at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.",
   "frozenRules": {
@@ -583,7 +583,7 @@
     {
       "symbol": "EOG",
       "type": "incomplete_or_missing_exchange_bar",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "segment": 1,
       "expected": [
         4,
@@ -759,7 +759,7 @@
     {
       "symbol": "TMO",
       "type": "incomplete_or_missing_exchange_bar",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "segment": 1,
       "expected": [
         4,
@@ -1788,364 +1788,374 @@
     "run": {
       "tracker": "smc-forward-expanded",
       "cohort": "us-75",
-      "observedAt": "2026-12-22T04:18:51.584Z",
+      "observedAt": "2026-12-23T03:41:07.461Z",
       "marketDataSource": "Yahoo Finance chart API",
       "github": {
-        "runId": "50970732420",
+        "runId": "51239752630",
         "runAttempt": "1",
-        "sha": "7efa239883e35de0f907e21a499903810f8697e8",
+        "sha": "1bdd5a695bbd167b0d9140479b6ef817e86ddb54",
         "workflow": "SMC Expanded Forward Cohorts",
         "ref": "refs/heads/main"
       },
-      "runKey": "smc-forward-expanded|us-75|50970732420|1"
+      "runKey": "smc-forward-expanded|us-75|51239752630|1"
     },
     "reconciliation": {
-      "newRecords": 2,
-      "lifecycleUpdates": 0,
-      "missingPreviouslyRecorded": 13,
+      "newRecords": 0,
+      "lifecycleUpdates": 11,
+      "missingPreviouslyRecorded": 15,
       "legacyUnprovenancedCount": 1,
       "reconstructedCount": 59,
-      "prospectiveCount": 9,
-      "pendingCount": 2
+      "prospectiveCount": 11,
+      "pendingCount": 0
     },
     "discrepancies": [
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "stop",
+        "recorded": 190.16725649152482,
+        "recomputed": 190.1671851021903
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "target",
+        "recorded": 159.36546870640348,
+        "recomputed": 159.36561148507252
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "risk",
+        "recorded": 10.26726259504045,
+        "recomputed": 10.267191205705927
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "signalSnapshot",
+        "recorded": {
+          "opposingSwing": 189.86000061035156,
+          "atr14": 3.072558811732701,
+          "signalCompletedAt": "2026-10-14T17:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "recomputed": {
+          "opposingSwing": 189.86000061035156,
+          "atr14": 3.071844918387277,
+          "signalCompletedAt": "2026-10-14T17:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        }
+      },
+      {
+        "type": "closed_outcome_revision",
+        "identity": "MS|2026-10-14T13:30:00.000Z|-1",
+        "field": "R",
+        "recorded": -0.5162041004306204,
+        "recomputed": -0.5162076896758647
+      },
       {
         "type": "source_revision_conflict",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "entry",
         "recorded": 698,
-        "recomputed": 692.260009765625
+        "recomputed": 695.114990234375
       },
       {
         "type": "source_revision_conflict",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "target",
         "recorded": 825.9564060756138,
-        "recomputed": 808.7364353724888
+        "recomputed": 817.3013767787388
       },
       {
         "type": "source_revision_conflict",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "risk",
         "recorded": 63.97820303780691,
-        "recomputed": 58.23821280343191
+        "recomputed": 61.09319327218191
       },
       {
         "type": "closed_outcome_revision",
         "identity": "TMO|2026-10-15T17:30:00.000Z|1",
         "field": "R",
         "recorded": -0.07924585379840551,
-        "recomputed": 0.011504180466828624
+        "recomputed": -0.035764991835656165
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "stop",
-        "recorded": 183.63926664079938,
-        "recomputed": 183.63919525146486
+        "recorded": 212.4681040082659,
+        "recomputed": 212.46817539760045
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "target",
-        "recorded": 240.29644840785437,
-        "recomputed": 240.29659118652341
+        "recorded": 239.41529344831196,
+        "recomputed": 239.41515066964286
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "risk",
-        "recorded": 18.885727255684998,
-        "recomputed": 18.88579864501952
+        "recorded": 8.982396480015353,
+        "recomputed": 8.982325090680803
       },
       {
         "type": "source_revision_conflict",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
+        "identity": "NVDA|2026-10-21T13:30:00.000Z|1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 184,
-          "atr14": 3.6073335920061385,
-          "signalCompletedAt": "2026-10-26T17:30:00.000Z",
+          "opposingSwing": 212.85000610351562,
+          "atr14": 3.8190209524972096,
+          "signalCompletedAt": "2026-10-21T17:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 184,
-          "atr14": 3.6080474853515625,
-          "signalCompletedAt": "2026-10-26T17:30:00.000Z",
+          "opposingSwing": 212.85000610351562,
+          "atr14": 3.8183070591517856,
+          "signalCompletedAt": "2026-10-21T17:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       },
       {
-        "type": "closed_outcome_revision",
-        "identity": "PM|2026-10-26T13:30:00.000Z|1",
-        "field": "R",
-        "recorded": 0.018532836929023522,
-        "recomputed": 0.01853276687390327
-      },
-      {
         "type": "source_revision_conflict",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "entry",
-        "recorded": 172.0800018310547,
-        "recomputed": 172.10000610351562
+        "recorded": 166.00999450683594,
+        "recomputed": 166
       },
       {
         "type": "source_revision_conflict",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "target",
-        "recorded": 128.828250340053,
-        "recomputed": 128.8882631574358
+        "recorded": 184.47760881696428,
+        "recomputed": 184.44762529645647
       },
       {
         "type": "source_revision_conflict",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "risk",
-        "recorded": 21.62587574550085,
-        "recomputed": 21.60587147303991
+        "recorded": 9.23380715506417,
+        "recomputed": 9.223812648228233
       },
       {
         "type": "closed_outcome_revision",
-        "identity": "BA|2026-10-27T13:30:00.000Z|-1",
+        "identity": "PG|2026-10-22T13:30:00.000Z|1",
         "field": "R",
-        "recorded": -0.0439287157395154,
-        "recomputed": -0.04304351606190507
+        "recorded": -0.43319076658496686,
+        "recomputed": -0.4325765976968849
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "stop",
-        "recorded": 979.116809953962,
-        "recomputed": 979.1139042445592
+        "recorded": 338.28765563964845,
+        "recomputed": 338.2879414149693
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "target",
-        "recorded": 1160.9713361467634,
-        "recomputed": 1160.977147565569
+        "recorded": 370.7546447753906,
+        "recomputed": 370.75407322474894
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "risk",
-        "recorded": 60.61817539760045,
-        "recomputed": 60.621081107003306
+        "recorded": 10.822329711914051,
+        "recomputed": 10.822043936593218
       },
       {
         "type": "source_revision_conflict",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "AAPL|2026-10-22T17:30:00.000Z|1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 980.3150024414062,
-          "atr14": 11.981924874441964,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
+          "opposingSwing": 338.70001220703125,
+          "atr14": 4.123565673828125,
+          "signalCompletedAt": "2026-10-22T20:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 980.3150024414062,
-          "atr14": 12.010981968470983,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
+          "opposingSwing": 338.70001220703125,
+          "atr14": 4.120707920619419,
+          "signalCompletedAt": "2026-10-22T20:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        }
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "stop",
+        "recorded": 1103.81906476702,
+        "recomputed": 1103.819100516183
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "target",
+        "recorded": 1301.4917532784598,
+        "recomputed": 1301.491681780134
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "risk",
+        "recorded": 65.89089617047989,
+        "recomputed": 65.89086042131703
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
+        "field": "signalSnapshot",
+        "recorded": {
+          "opposingSwing": 1105.469970703125,
+          "atr14": 16.509059361049108,
+          "signalCompletedAt": "2026-10-29T17:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "recomputed": {
+          "opposingSwing": 1105.469970703125,
+          "atr14": 16.508701869419642,
+          "signalCompletedAt": "2026-10-29T17:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       },
       {
         "type": "closed_outcome_revision",
-        "identity": "COST|2026-11-02T14:30:00.000Z|1",
+        "identity": "BLK|2026-10-29T13:30:00.000Z|1",
         "field": "R",
-        "recorded": 0.8892552265604617,
-        "recomputed": 0.8892126024893273
+        "recorded": 0.6929642307725036,
+        "recomputed": 0.692964606741052
       },
       {
         "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
+        "identity": "APD|2026-11-30T14:30:00.000Z|1",
         "field": "stop",
-        "recorded": 90.4623117174421,
-        "recomputed": 90.46224027361188
+        "recorded": 295.8367396763393,
+        "recomputed": 295.8364539010184
       },
       {
         "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
+        "identity": "APD|2026-11-30T14:30:00.000Z|1",
         "field": "target",
-        "recorded": 106.19038205827985,
-        "recomputed": 106.1905249459403
+        "recorded": 364.33656093052457,
+        "recomputed": 364.33713248116635
       },
       {
         "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
+        "identity": "APD|2026-11-30T14:30:00.000Z|1",
         "field": "risk",
-        "recorded": 5.242690113612582,
-        "recomputed": 5.242761557442805
+        "recorded": 22.833273751395097,
+        "recomputed": 22.833559526715987
       },
       {
         "type": "source_revision_conflict",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
+        "identity": "APD|2026-11-30T14:30:00.000Z|1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 90.58000183105469,
-          "atr14": 1.176901136125837,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
+          "opposingSwing": 296.32000732421875,
+          "atr14": 4.832676478794643,
+          "signalCompletedAt": "2026-11-30T18:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 90.58000183105469,
-          "atr14": 1.1776155744280135,
-          "signalCompletedAt": "2026-11-02T18:30:00.000Z",
+          "opposingSwing": 296.32000732421875,
+          "atr14": 4.835534232003348,
+          "signalCompletedAt": "2026-11-30T18:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       },
       {
         "type": "closed_outcome_revision",
-        "identity": "KO|2026-11-02T14:30:00.000Z|1",
+        "identity": "APD|2026-11-30T14:30:00.000Z|1",
         "field": "R",
-        "recorded": 0.44536294378361413,
-        "recomputed": 0.44535687476174574
+        "recorded": -0.8314627186555171,
+        "recomputed": -0.8314523124144335
       },
       {
         "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
+        "identity": "COP|2026-11-30T14:30:00.000Z|1",
         "field": "stop",
-        "recorded": 427.84496002197267,
-        "recomputed": 427.8453885759626
+        "recorded": 131.49492307390486,
+        "recomputed": 131.49499457223075
       },
       {
         "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
+        "identity": "COP|2026-11-30T14:30:00.000Z|1",
         "field": "target",
-        "recorded": 245.97008361816404,
-        "recomputed": 245.96922651018417
+        "recorded": 153.14017399379185,
+        "recomputed": 153.14003099714006
       },
       {
         "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
+        "identity": "COP|2026-11-30T14:30:00.000Z|1",
         "field": "risk",
-        "recorded": 60.62495880126954,
-        "recomputed": 60.62538735525948
+        "recorded": 7.21508363996233,
+        "recomputed": 7.215012141636436
       },
       {
         "type": "source_revision_conflict",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
+        "identity": "COP|2026-11-30T14:30:00.000Z|1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 426.5198974609375,
-          "atr14": 13.250625610351562,
-          "signalCompletedAt": "2026-11-04T18:30:00.000Z",
+          "opposingSwing": 131.75999450683594,
+          "atr14": 2.650714329310826,
+          "signalCompletedAt": "2026-11-30T18:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 426.5198974609375,
-          "atr14": 13.254911150251116,
-          "signalCompletedAt": "2026-11-04T18:30:00.000Z",
+          "opposingSwing": 131.75999450683594,
+          "atr14": 2.649999346051897,
+          "signalCompletedAt": "2026-11-30T18:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       },
       {
         "type": "closed_outcome_revision",
-        "identity": "AMAT|2026-11-04T14:30:00.000Z|-1",
+        "identity": "COP|2026-11-30T14:30:00.000Z|1",
         "field": "R",
-        "recorded": 0.2541032453282967,
-        "recomputed": 0.2541014491012639
+        "recorded": -0.4074800221472692,
+        "recomputed": -0.4074840601362354
       },
       {
         "type": "source_revision_conflict",
-        "identity": "AVGO|2026-11-05T14:30:00.000Z|-1",
-        "field": "entry",
-        "recorded": 297.57000732421875,
-        "recomputed": 297.55999755859375
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AVGO|2026-11-05T14:30:00.000Z|-1",
-        "field": "target",
-        "recorded": 219.16468811035156,
-        "recomputed": 219.13465881347656
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "AVGO|2026-11-05T14:30:00.000Z|-1",
-        "field": "risk",
-        "recorded": 39.202659606933594,
-        "recomputed": 39.212669372558594
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "NVDA|2026-12-04T14:30:00.000Z|-1",
+        "identity": "JPM|2026-12-03T14:30:00.000Z|-1",
         "field": "stop",
-        "recorded": 160.62893774850028,
-        "recomputed": 160.63279473440988
+        "recorded": 327.52096012660434,
+        "recomputed": 327.5207458496094
       },
       {
         "type": "source_revision_conflict",
-        "identity": "NVDA|2026-12-04T14:30:00.000Z|-1",
+        "identity": "JPM|2026-12-03T14:30:00.000Z|-1",
         "field": "target",
-        "recorded": 95.81710619245257,
-        "recomputed": 95.80939222063336
+        "recorded": 308.7080797467913,
+        "recomputed": 308.7085083007812
       },
       {
         "type": "source_revision_conflict",
-        "identity": "NVDA|2026-12-04T14:30:00.000Z|-1",
+        "identity": "JPM|2026-12-03T14:30:00.000Z|-1",
         "field": "risk",
-        "recorded": 21.603943852015902,
-        "recomputed": 21.60780083792551
+        "recorded": 6.270960126604336,
+        "recomputed": 6.270745849609398
       },
       {
         "type": "source_revision_conflict",
-        "identity": "NVDA|2026-12-04T14:30:00.000Z|-1",
+        "identity": "JPM|2026-12-03T14:30:00.000Z|-1",
         "field": "signalSnapshot",
         "recorded": {
-          "opposingSwing": 159.97999572753906,
-          "atr14": 6.489420209612165,
-          "signalCompletedAt": "2026-12-04T18:30:00.000Z",
+          "opposingSwing": 327,
+          "atr14": 5.209601266043527,
+          "signalCompletedAt": "2026-12-03T18:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         },
         "recomputed": {
-          "opposingSwing": 159.97999572753906,
-          "atr14": 6.527990068708148,
-          "signalCompletedAt": "2026-12-04T18:30:00.000Z",
-          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-        }
-      },
-      {
-        "type": "closed_outcome_revision",
-        "identity": "NVDA|2026-12-04T14:30:00.000Z|-1",
-        "field": "R",
-        "recorded": 0.8632680229236992,
-        "recomputed": 0.8631139298428898
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "LLY|2026-12-07T14:30:00.000Z|1",
-        "field": "stop",
-        "recorded": 1371.48330078125,
-        "recomputed": 1371.4839433942523
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "LLY|2026-12-07T14:30:00.000Z|1",
-        "field": "target",
-        "recorded": 1533.3832519531252,
-        "recomputed": 1533.3819667271205
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "LLY|2026-12-07T14:30:00.000Z|1",
-        "field": "risk",
-        "recorded": 53.96665039062509,
-        "recomputed": 53.966007777622735
-      },
-      {
-        "type": "source_revision_conflict",
-        "identity": "LLY|2026-12-07T14:30:00.000Z|1",
-        "field": "signalSnapshot",
-        "recorded": {
-          "opposingSwing": 1374.1766357421875,
-          "atr14": 26.933349609375,
-          "signalCompletedAt": "2026-12-07T18:30:00.000Z",
-          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
-        },
-        "recomputed": {
-          "opposingSwing": 1374.1766357421875,
-          "atr14": 26.926923479352677,
-          "signalCompletedAt": "2026-12-07T18:30:00.000Z",
+          "opposingSwing": 327,
+          "atr14": 5.20745849609375,
+          "signalCompletedAt": "2026-12-03T18:30:00.000Z",
           "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
         }
       }
@@ -2154,19 +2164,19 @@
   },
   "summary": {
     "closed": {
-      "n": 54,
-      "wr": 0.3888888888888889,
-      "pf": 0.8437932107844525,
-      "avgR": -0.07567654966712754,
-      "sumR": -4.086533682024887,
+      "n": 63,
+      "wr": 0.4126984126984127,
+      "pf": 0.8336661831386922,
+      "avgR": -0.07254683435618305,
+      "sumR": -4.570450564439532,
       "maxDD": -6.792148659165281
     },
     "cost05R": {
-      "n": 54,
-      "wr": 0.37037037037037035,
-      "pf": 0.7562528721744103,
-      "avgR": -0.12567654966712744,
-      "sumR": -6.786533682024881,
+      "n": 63,
+      "wr": 0.38095238095238093,
+      "pf": 0.7374570631297002,
+      "avgR": -0.12254683435618292,
+      "sumR": -7.720450564439524,
       "maxDD": -8.992148659165276
     },
     "long": {
@@ -2178,49 +2188,49 @@
       "maxDD": -8.696926071184267
     },
     "short": {
-      "n": 22,
-      "wr": 0.45454545454545453,
-      "pf": 1.526234238125516,
-      "avgR": 0.19851761764709105,
-      "sumR": 4.367387588236003,
+      "n": 31,
+      "wr": 0.4838709677419355,
+      "pf": 1.4038613717872759,
+      "avgR": 0.1252732485748826,
+      "sumR": 3.88347070582136,
       "maxDD": -4.231309267246017
     },
-    "openCount": 15,
-    "pendingCount": 2,
+    "openCount": 8,
+    "pendingCount": 0,
     "performanceByProvenance": {
       "prospective": {
         "raw": {
-          "n": 8,
-          "wr": 0.125,
-          "pf": 0.15641813905619212,
-          "avgR": -0.6227993852455017,
-          "sumR": -4.982395081964014,
-          "maxDD": -5.906237808847218
+          "n": 9,
+          "wr": 0.1111111111111111,
+          "pf": 0.14832753233985582,
+          "avgR": -0.5893948963431003,
+          "sumR": -5.304554067087903,
+          "maxDD": -6.228396793971107
         },
         "cost05R": {
-          "n": 8,
-          "wr": 0.125,
-          "pf": 0.13967543331672347,
-          "avgR": -0.6727993852455016,
-          "sumR": -5.382395081964013,
-          "maxDD": -6.256237808847216
+          "n": 9,
+          "wr": 0.1111111111111111,
+          "pf": 0.1318331949707676,
+          "avgR": -0.6393948963431002,
+          "sumR": -5.754554067087902,
+          "maxDD": -6.628396793971105
         }
       },
       "reconstructed": {
         "raw": {
-          "n": 45,
-          "wr": 0.4444444444444444,
-          "pf": 1.0984616907148956,
-          "avgR": 0.04213025333198065,
-          "sumR": 1.8958613999391294,
+          "n": 53,
+          "wr": 0.4716981132075472,
+          "pf": 1.0856382000912783,
+          "avgR": 0.03271893401223349,
+          "sumR": 1.734103502648375,
           "maxDD": -5.2682194101404685
         },
         "cost05R": {
-          "n": 45,
-          "wr": 0.4222222222222222,
-          "pf": 0.9827554647345226,
-          "avgR": -0.007869746668019342,
-          "sumR": -0.3541386000608704,
+          "n": 53,
+          "wr": 0.4339622641509434,
+          "pf": 0.9578472438103618,
+          "avgR": -0.017281065987766502,
+          "sumR": -0.9158964973516247,
           "maxDD": -5.870195039068632
         }
       },
@@ -2246,55 +2256,55 @@
     "momentumShadow": {
       "high": {
         "raw": {
-          "n": 23,
-          "wr": 0.5217391304347826,
-          "pf": 1.570349619171004,
-          "avgR": 0.18384720457407205,
-          "sumR": 4.228485705203657,
+          "n": 27,
+          "wr": 0.5185185185185185,
+          "pf": 1.4772703921650403,
+          "avgR": 0.14095818673435526,
+          "sumR": 3.8058710418275923,
           "maxDD": -4.207270326748779
         },
         "afterCost": {
-          "n": 23,
-          "wr": 0.5217391304347826,
-          "pf": 1.3865575394073153,
-          "avgR": 0.133847204574072,
-          "sumR": 3.0784857052036565,
+          "n": 27,
+          "wr": 0.48148148148148145,
+          "pf": 1.283207568289491,
+          "avgR": 0.09095818673435524,
+          "sumR": 2.4558710418275913,
           "maxDD": -4.557270326748779
         }
       },
       "medium": {
         "raw": {
-          "n": 19,
-          "wr": 0.3157894736842105,
-          "pf": 0.7071192081612206,
-          "avgR": -0.17450653641930164,
-          "sumR": -3.315624191966731,
+          "n": 22,
+          "wr": 0.3181818181818182,
+          "pf": 0.6721907484846216,
+          "avgR": -0.17995031361455666,
+          "sumR": -3.9589068995202465,
           "maxDD": -4.5943697307984595
         },
         "afterCost": {
-          "n": 19,
-          "wr": 0.2631578947368421,
-          "pf": 0.6445963729877605,
-          "avgR": -0.2245065364193016,
-          "sumR": -4.26562419196673,
+          "n": 22,
+          "wr": 0.2727272727272727,
+          "pf": 0.6065657468069987,
+          "avgR": -0.22995031361455665,
+          "sumR": -5.058906899520246,
           "maxDD": -5.165624191966731
         }
       },
       "low": {
         "raw": {
-          "n": 12,
-          "wr": 0.25,
-          "pf": 0.3268142774417043,
-          "avgR": -0.41661626627181764,
-          "sumR": -4.999395195261812,
+          "n": 14,
+          "wr": 0.35714285714285715,
+          "pf": 0.40517994776260025,
+          "avgR": -0.315529621910491,
+          "sumR": -4.417414706746874,
           "maxDD": -6.070572579011834
         },
         "afterCost": {
-          "n": 12,
-          "wr": 0.25,
-          "pf": 0.28909860862548187,
-          "avgR": -0.4666162662718176,
-          "sumR": -5.5993951952618115,
+          "n": 14,
+          "wr": 0.35714285714285715,
+          "pf": 0.350291038870552,
+          "avgR": -0.36552962191049104,
+          "sumR": -5.1174147067468745,
           "maxDD": -6.520572579011834
         }
       },
@@ -2338,7 +2348,7 @@
     "enteredCount": 21,
     "closedCount": 17,
     "openCount": 4,
-    "skippedCount": 48,
+    "skippedCount": 50,
     "entered": [
       {
         "symbol": "DIS",
@@ -4240,7 +4250,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -4349,7 +4359,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -4573,7 +4583,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -4682,7 +4692,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -4793,7 +4803,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -4902,7 +4912,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -5011,7 +5021,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -5120,7 +5130,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -7868,7 +7878,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -9046,9 +9056,9 @@
         "stop": 121.13862233843122,
         "target": 86.7327498299735,
         "risk": 11.468624169485906,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.002615726076079074,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 82.5,
@@ -9128,6 +9138,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 109.63999938964844,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9139,9 +9161,9 @@
         "stop": 606.0603672572545,
         "target": 385.5742728097098,
         "risk": 73.49536481584823,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.5252028571142484,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 57.8,
@@ -9221,6 +9243,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 571.1649780273438,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9232,9 +9266,9 @@
         "stop": 679.7778943743025,
         "target": 557.2341892787388,
         "risk": 40.84790169852124,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.24040420476663676,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 48.6,
@@ -9314,6 +9348,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 629.1099853515625,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9325,9 +9371,9 @@
         "stop": 54.870214326041086,
         "target": 44.54957226344517,
         "risk": 3.440214020865305,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.13516605355585717,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 72.8,
@@ -9407,6 +9453,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 50.96500015258789,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9418,9 +9476,9 @@
         "stop": 64.17323166983468,
         "target": 32.66353116716658,
         "risk": 10.503233500889365,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.2309291492847635,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 63.2,
@@ -9500,6 +9558,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 56.09550094604492,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9511,9 +9581,9 @@
         "stop": 147.75418014526366,
         "target": 123.99665985107424,
         "risk": 7.919173431396473,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.3415762837483009,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 47.7,
@@ -9593,6 +9663,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 137.1300048828125,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9604,9 +9686,9 @@
         "stop": 177.7711071559361,
         "target": 133.06777103969029,
         "risk": 14.901112038748607,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.23823745788411246,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 87.9,
@@ -9686,6 +9768,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 166.4199981689453,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9697,9 +9791,9 @@
         "stop": 50.52039320809501,
         "target": 39.08921083722795,
         "risk": 3.810394123622352,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.11284929884549616,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 62.8,
@@ -9779,6 +9873,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 46.279998779296875,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -9891,9 +9997,9 @@
         "symbol": "GS",
         "signalT": "2026-12-10T18:30:00.000Z",
         "dir": -1,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.3221589851238887,
+        "exitT": "2026-12-22T21:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 84,
@@ -9978,6 +10084,18 @@
         "target": 642.5439130510604,
         "risk": 72.72804347446981,
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 811.4299926757812,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T18:30:00.000Z",
+          "exitBarEndT": "2026-12-22T21:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -10071,6 +10189,192 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "reason": "max_positions"
+      },
+      {
+        "symbol": "GE",
+        "signalT": "2026-12-21T18:30:00.000Z",
+        "dir": 1,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 76.9,
+          "bucket": "high",
+          "asOfDate": "2026-12-18",
+          "direction": "long",
+          "ret20": 0.06447565618342699,
+          "ret60": 0.06147977902669943,
+          "rsi14": 54.038817388202546,
+          "ma20": 331.3365020751953,
+          "ma50": 321.0726013183594,
+          "ma20Slope5": 0.0043452186408938775,
+          "volumeRatio20": 1.778407996107976,
+          "benchmarkSymbol": "^GSPC",
+          "benchmarkRet20": 0.01748926585964994,
+          "benchmarkRet60": -0.05228362070921533,
+          "rs20": 0.04698639032377705,
+          "rs60": 0.11376339973591476,
+          "components": {
+            "return20": {
+              "score": 82.2,
+              "weight": 20
+            },
+            "return60": {
+              "score": 65.4,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 60.1,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 60.9,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 82.3,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 79.4,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 87.9,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 320.0799865722656,
+          "atr14": 6.8074951171875,
+          "signalCompletedAt": "2026-12-21T21:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "GE|2026-12-21T18:30:00.000Z|1",
+        "firstObservedAt": "2026-12-22T04:18:51.584Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "us-75",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "50970732420",
+            "runAttempt": "1",
+            "sha": "7efa239883e35de0f907e21a499903810f8697e8",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "prospective",
+        "entryT": "2026-12-22T14:30:00.000Z",
+        "entry": 344.7300109863281,
+        "stop": 319.39923706054685,
+        "target": 395.39155883789067,
+        "risk": 25.330773925781273,
+        "lifecycleRefreshSource": "recorded_signal_snapshot",
+        "reason": "max_positions"
+      },
+      {
+        "symbol": "UPS",
+        "signalT": "2026-12-21T18:30:00.000Z",
+        "dir": 1,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 64.3,
+          "bucket": "medium",
+          "asOfDate": "2026-12-18",
+          "direction": "long",
+          "ret20": 0.00724040794710068,
+          "ret60": 0.19391632680429582,
+          "rsi14": 41.28265962659801,
+          "ma20": 112.01550064086913,
+          "ma50": 107.87759994506835,
+          "ma20Slope5": -0.005398516288757427,
+          "volumeRatio20": 2.0875903163376877,
+          "benchmarkSymbol": "^GSPC",
+          "benchmarkRet20": 0.01748926585964994,
+          "benchmarkRet60": -0.05228362070921533,
+          "rs20": -0.010248857912549258,
+          "rs60": 0.24619994751351115,
+          "components": {
+            "return20": {
+              "score": 53.6,
+              "weight": 20
+            },
+            "return60": {
+              "score": 98.5,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 28.2,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 0,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 36.5,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 100,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 43.6,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 100,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 106.33999633789062,
+          "atr14": 1.6817872183663505,
+          "signalCompletedAt": "2026-12-21T21:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "UPS|2026-12-21T18:30:00.000Z|1",
+        "firstObservedAt": "2026-12-22T04:18:51.584Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "us-75",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "50970732420",
+            "runAttempt": "1",
+            "sha": "7efa239883e35de0f907e21a499903810f8697e8",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "prospective",
+        "entryT": "2026-12-22T14:30:00.000Z",
+        "entry": 112.97000122070312,
+        "stop": 106.17181761605399,
+        "target": 126.5663684300014,
+        "risk": 6.7981836046491395,
+        "lifecycleRefreshSource": "recorded_signal_snapshot",
         "reason": "max_positions"
       }
     ],
@@ -10408,14 +10712,14 @@
         "equity": 1003.4255946010726
       }
     ],
-    "markedCurrentEquity": 984.8961438871465,
-    "markedReturnPct": -0.015103856112853475,
+    "markedCurrentEquity": 987.5529260406729,
+    "markedReturnPct": -0.012447073959327093,
     "markedObservation": {
-      "runKey": "smc-forward-expanded|us-75|50970732420|1",
-      "observedAt": "2026-12-22T04:18:51.584Z",
+      "runKey": "smc-forward-expanded|us-75|51239752630|1",
+      "observedAt": "2026-12-23T03:41:07.461Z",
       "quality": "fresh",
-      "markedEquity": 984.8961438871465,
-      "totalUnrealizedPnl": -18.529450713926003,
+      "markedEquity": 987.5529260406729,
+      "totalUnrealizedPnl": -15.872668560399575,
       "missingSymbols": [],
       "staleSymbols": [],
       "invalidMarkSymbols": [],
@@ -10513,7 +10817,7 @@
           "lifecycleRefreshSource": "recorded_immutable_fields",
           "lifecycleDataGap": {
             "phase": "holding_period",
-            "beforeBarIndex": 86,
+            "beforeBarIndex": 84,
             "type": "missing_exchange_trading_date",
             "dates": [
               "2026-11-27"
@@ -10530,12 +10834,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 299.5199890136719,
-          "markT": "2026-12-21T21:30:00.000Z",
+          "markPrice": 300.3399963378906,
+          "markT": "2026-12-22T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": 12.401891726967442,
-          "markedPositionValue": 254.38407696887825
+          "unrealizedPnl": 11.773360980827654,
+          "markedPositionValue": 253.75554622273845
         },
         {
           "symbol": "TGT",
@@ -10630,7 +10934,7 @@
           "lifecycleRefreshSource": "recorded_immutable_fields",
           "lifecycleDataGap": {
             "phase": "holding_period",
-            "beforeBarIndex": 86,
+            "beforeBarIndex": 84,
             "type": "missing_exchange_trading_date",
             "dates": [
               "2026-11-27"
@@ -10647,12 +10951,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 159.19000244140625,
-          "markT": "2026-12-21T21:30:00.000Z",
+          "markPrice": 160.60000610351562,
+          "markT": "2026-12-22T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": -8.716405433296464,
-          "markedPositionValue": 121.02617055541425
+          "unrealizedPnl": -7.6444326895494505,
+          "markedPositionValue": 122.09814329916126
         },
         {
           "symbol": "AVGO",
@@ -10747,7 +11051,7 @@
           "lifecycleRefreshSource": "recorded_immutable_fields",
           "lifecycleDataGap": {
             "phase": "holding_period",
-            "beforeBarIndex": 86,
+            "beforeBarIndex": 84,
             "type": "missing_exchange_trading_date",
             "dates": [
               "2026-11-27"
@@ -10764,12 +11068,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 399.9100036621094,
-          "markT": "2026-12-21T21:30:00.000Z",
+          "markPrice": 388.8299865722656,
+          "markT": "2026-12-22T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": -14.651534598469889,
-          "markedPositionValue": 33.75433941489279
+          "unrealizedPnl": -12.90444860746605,
+          "markedPositionValue": 35.501425405896626
         },
         {
           "symbol": "LOW",
@@ -10864,7 +11168,7 @@
           "lifecycleRefreshSource": "recorded_immutable_fields",
           "lifecycleDataGap": {
             "phase": "holding_period",
-            "beforeBarIndex": 86,
+            "beforeBarIndex": 84,
             "type": "missing_exchange_trading_date",
             "dates": [
               "2026-11-27"
@@ -10881,12 +11185,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 215.66000366210938,
-          "markT": "2026-12-21T21:30:00.000Z",
+          "markPrice": 216.6300048828125,
+          "markT": "2026-12-22T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": -7.563402409127095,
-          "markedPositionValue": 103.6621117241833
+          "unrealizedPnl": -7.097148244211729,
+          "markedPositionValue": 104.12836588909867
         }
       ]
     },
@@ -11421,6 +11725,15 @@
         "totalUnrealizedPnl": -18.529450713926003,
         "missingSymbols": [],
         "staleSymbols": []
+      },
+      {
+        "runKey": "smc-forward-expanded|us-75|51239752630|1",
+        "observedAt": "2026-12-23T03:41:07.461Z",
+        "quality": "fresh",
+        "markedEquity": 987.5529260406729,
+        "totalUnrealizedPnl": -15.872668560399575,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T14:55:54.783Z",
@@ -11439,7 +11752,7 @@
     "enteredCount": 21,
     "closedCount": 17,
     "openCount": 4,
-    "skippedCount": 48,
+    "skippedCount": 50,
     "entered": [
       {
         "symbol": "DIS",
@@ -13373,7 +13686,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -13484,7 +13797,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -13712,7 +14025,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -13823,7 +14136,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -13936,7 +14249,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -13953,12 +14266,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 299.5199890136719,
-        "markT": "2026-12-21T21:30:00.000Z",
+        "markPrice": 300.3399963378906,
+        "markT": "2026-12-22T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": 12.401891726967442,
-        "markedPositionValue": 254.38407696887825
+        "unrealizedPnl": 11.773360980827654,
+        "markedPositionValue": 253.75554622273845
       },
       {
         "symbol": "TGT",
@@ -14053,7 +14366,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -14070,12 +14383,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 159.19000244140625,
-        "markT": "2026-12-21T21:30:00.000Z",
+        "markPrice": 160.60000610351562,
+        "markT": "2026-12-22T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": -8.716405433296464,
-        "markedPositionValue": 121.02617055541425
+        "unrealizedPnl": -7.6444326895494505,
+        "markedPositionValue": 122.09814329916126
       },
       {
         "symbol": "AVGO",
@@ -14170,7 +14483,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -14187,12 +14500,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 399.9100036621094,
-        "markT": "2026-12-21T21:30:00.000Z",
+        "markPrice": 388.8299865722656,
+        "markT": "2026-12-22T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": -14.651534598469889,
-        "markedPositionValue": 33.75433941489279
+        "unrealizedPnl": -12.90444860746605,
+        "markedPositionValue": 35.501425405896626
       },
       {
         "symbol": "LOW",
@@ -14287,7 +14600,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -14304,12 +14617,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 215.66000366210938,
-        "markT": "2026-12-21T21:30:00.000Z",
+        "markPrice": 216.6300048828125,
+        "markT": "2026-12-22T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": -7.563402409127095,
-        "markedPositionValue": 103.6621117241833
+        "unrealizedPnl": -7.097148244211729,
+        "markedPositionValue": 104.12836588909867
       }
     ],
     "skipped": [
@@ -17043,7 +17356,7 @@
         "lifecycleRefreshSource": "recorded_immutable_fields",
         "lifecycleDataGap": {
           "phase": "holding_period",
-          "beforeBarIndex": 86,
+          "beforeBarIndex": 84,
           "type": "missing_exchange_trading_date",
           "dates": [
             "2026-11-27"
@@ -18221,9 +18534,9 @@
         "stop": 121.13862233843122,
         "target": 86.7327498299735,
         "risk": 11.468624169485906,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.002615726076079074,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 82.5,
@@ -18303,6 +18616,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 109.63999938964844,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18314,9 +18639,9 @@
         "stop": 606.0603672572545,
         "target": 385.5742728097098,
         "risk": 73.49536481584823,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.5252028571142484,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 57.8,
@@ -18396,6 +18721,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 571.1649780273438,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18407,9 +18744,9 @@
         "stop": 679.7778943743025,
         "target": 557.2341892787388,
         "risk": 40.84790169852124,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.24040420476663676,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 48.6,
@@ -18489,6 +18826,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 629.1099853515625,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18500,9 +18849,9 @@
         "stop": 54.870214326041086,
         "target": 44.54957226344517,
         "risk": 3.440214020865305,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.13516605355585717,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 72.8,
@@ -18582,6 +18931,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 50.96500015258789,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18593,9 +18954,9 @@
         "stop": 64.17323166983468,
         "target": 32.66353116716658,
         "risk": 10.503233500889365,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.2309291492847635,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 63.2,
@@ -18675,6 +19036,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 56.09550094604492,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18686,9 +19059,9 @@
         "stop": 147.75418014526366,
         "target": 123.99665985107424,
         "risk": 7.919173431396473,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.3415762837483009,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 47.7,
@@ -18768,6 +19141,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 137.1300048828125,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18779,9 +19164,9 @@
         "stop": 177.7711071559361,
         "target": 133.06777103969029,
         "risk": 14.901112038748607,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.23823745788411246,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 87.9,
@@ -18861,6 +19246,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 166.4199981689453,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -18872,9 +19269,9 @@
         "stop": 50.52039320809501,
         "target": 39.08921083722795,
         "risk": 3.810394123622352,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": 0.11284929884549616,
+        "exitT": "2026-12-22T18:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 62.8,
@@ -18954,6 +19351,18 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 46.279998779296875,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T14:30:00.000Z",
+          "exitBarEndT": "2026-12-22T18:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -19066,9 +19475,9 @@
         "symbol": "GS",
         "signalT": "2026-12-10T18:30:00.000Z",
         "dir": -1,
-        "status": "open",
-        "R": null,
-        "exitT": null,
+        "status": "closed",
+        "R": -0.3221589851238887,
+        "exitT": "2026-12-22T21:30:00.000Z",
         "momentumShadow": {
           "available": true,
           "score": 84,
@@ -19153,6 +19562,18 @@
         "target": 642.5439130510604,
         "risk": 72.72804347446981,
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "exitReason": "max_hold_close",
+        "exitPriceAssumed": 811.4299926757812,
+        "exitTimeConvention": "bar_end",
+        "executionAudit": {
+          "stopTargetCollision": false,
+          "collisionPolicy": null,
+          "gapThroughStop": false,
+          "gapThroughTarget": false,
+          "gapFillAssumption": null,
+          "exitBarStartT": "2026-12-22T18:30:00.000Z",
+          "exitBarEndT": "2026-12-22T21:30:00.000Z"
+        },
         "reason": "max_positions"
       },
       {
@@ -19246,6 +19667,192 @@
         },
         "entryObservationClass": "reconstructed",
         "lifecycleRefreshSource": "recorded_immutable_fields",
+        "reason": "max_positions"
+      },
+      {
+        "symbol": "GE",
+        "signalT": "2026-12-21T18:30:00.000Z",
+        "dir": 1,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 76.9,
+          "bucket": "high",
+          "asOfDate": "2026-12-18",
+          "direction": "long",
+          "ret20": 0.06447565618342699,
+          "ret60": 0.06147977902669943,
+          "rsi14": 54.038817388202546,
+          "ma20": 331.3365020751953,
+          "ma50": 321.0726013183594,
+          "ma20Slope5": 0.0043452186408938775,
+          "volumeRatio20": 1.778407996107976,
+          "benchmarkSymbol": "^GSPC",
+          "benchmarkRet20": 0.01748926585964994,
+          "benchmarkRet60": -0.05228362070921533,
+          "rs20": 0.04698639032377705,
+          "rs60": 0.11376339973591476,
+          "components": {
+            "return20": {
+              "score": 82.2,
+              "weight": 20
+            },
+            "return60": {
+              "score": 65.4,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 60.1,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 60.9,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 82.3,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 79.4,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 87.9,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 320.0799865722656,
+          "atr14": 6.8074951171875,
+          "signalCompletedAt": "2026-12-21T21:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "GE|2026-12-21T18:30:00.000Z|1",
+        "firstObservedAt": "2026-12-22T04:18:51.584Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "us-75",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "50970732420",
+            "runAttempt": "1",
+            "sha": "7efa239883e35de0f907e21a499903810f8697e8",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "prospective",
+        "entryT": "2026-12-22T14:30:00.000Z",
+        "entry": 344.7300109863281,
+        "stop": 319.39923706054685,
+        "target": 395.39155883789067,
+        "risk": 25.330773925781273,
+        "lifecycleRefreshSource": "recorded_signal_snapshot",
+        "reason": "max_positions"
+      },
+      {
+        "symbol": "UPS",
+        "signalT": "2026-12-21T18:30:00.000Z",
+        "dir": 1,
+        "status": "open",
+        "R": null,
+        "exitT": null,
+        "momentumShadow": {
+          "available": true,
+          "score": 64.3,
+          "bucket": "medium",
+          "asOfDate": "2026-12-18",
+          "direction": "long",
+          "ret20": 0.00724040794710068,
+          "ret60": 0.19391632680429582,
+          "rsi14": 41.28265962659801,
+          "ma20": 112.01550064086913,
+          "ma50": 107.87759994506835,
+          "ma20Slope5": -0.005398516288757427,
+          "volumeRatio20": 2.0875903163376877,
+          "benchmarkSymbol": "^GSPC",
+          "benchmarkRet20": 0.01748926585964994,
+          "benchmarkRet60": -0.05228362070921533,
+          "rs20": -0.010248857912549258,
+          "rs60": 0.24619994751351115,
+          "components": {
+            "return20": {
+              "score": 53.6,
+              "weight": 20
+            },
+            "return60": {
+              "score": 98.5,
+              "weight": 20
+            },
+            "rsi14": {
+              "score": 28.2,
+              "weight": 15
+            },
+            "price_vs_ma20": {
+              "score": 0,
+              "weight": 7
+            },
+            "ma20_vs_ma50": {
+              "score": 100,
+              "weight": 7
+            },
+            "ma20_slope5": {
+              "score": 36.5,
+              "weight": 6
+            },
+            "volume_ratio20": {
+              "score": 100,
+              "weight": 10
+            },
+            "relative_strength20": {
+              "score": 43.6,
+              "weight": 8
+            },
+            "relative_strength60": {
+              "score": 100,
+              "weight": 7
+            }
+          }
+        },
+        "signalSnapshot": {
+          "opposingSwing": 106.33999633789062,
+          "atr14": 1.6817872183663505,
+          "signalCompletedAt": "2026-12-21T21:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "decisionId": "UPS|2026-12-21T18:30:00.000Z|1",
+        "firstObservedAt": "2026-12-22T04:18:51.584Z",
+        "firstObservedProvenance": {
+          "tracker": "smc-forward-expanded",
+          "cohort": "us-75",
+          "marketDataSource": "Yahoo Finance chart API",
+          "github": {
+            "runId": "50970732420",
+            "runAttempt": "1",
+            "sha": "7efa239883e35de0f907e21a499903810f8697e8",
+            "workflow": "SMC Expanded Forward Cohorts",
+            "ref": "refs/heads/main"
+          }
+        },
+        "entryObservationClass": "prospective",
+        "entryT": "2026-12-22T14:30:00.000Z",
+        "entry": 112.97000122070312,
+        "stop": 106.17181761605399,
+        "target": 126.5663684300014,
+        "risk": 6.7981836046491395,
+        "lifecycleRefreshSource": "recorded_signal_snapshot",
         "reason": "max_positions"
       }
     ]
@@ -23603,7 +24210,7 @@
       "lifecycleRefreshSource": "recorded_immutable_fields",
       "lifecycleDataGap": {
         "phase": "holding_period",
-        "beforeBarIndex": 86,
+        "beforeBarIndex": 84,
         "type": "missing_exchange_trading_date",
         "dates": [
           "2026-11-27"
@@ -23703,7 +24310,7 @@
       "lifecycleRefreshSource": "recorded_immutable_fields",
       "lifecycleDataGap": {
         "phase": "holding_period",
-        "beforeBarIndex": 86,
+        "beforeBarIndex": 84,
         "type": "missing_exchange_trading_date",
         "dates": [
           "2026-11-27"
@@ -23908,7 +24515,7 @@
       "lifecycleRefreshSource": "recorded_immutable_fields",
       "lifecycleDataGap": {
         "phase": "holding_period",
-        "beforeBarIndex": 86,
+        "beforeBarIndex": 84,
         "type": "missing_exchange_trading_date",
         "dates": [
           "2026-11-27"
@@ -24008,7 +24615,7 @@
       "lifecycleRefreshSource": "recorded_immutable_fields",
       "lifecycleDataGap": {
         "phase": "holding_period",
-        "beforeBarIndex": 86,
+        "beforeBarIndex": 84,
         "type": "missing_exchange_trading_date",
         "dates": [
           "2026-11-27"
@@ -24108,7 +24715,7 @@
       "lifecycleRefreshSource": "recorded_immutable_fields",
       "lifecycleDataGap": {
         "phase": "holding_period",
-        "beforeBarIndex": 86,
+        "beforeBarIndex": 84,
         "type": "missing_exchange_trading_date",
         "dates": [
           "2026-11-27"
@@ -25274,9 +25881,9 @@
       "stop": 121.13862233843122,
       "target": 86.7327498299735,
       "risk": 11.468624169485906,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": 0.002615726076079074,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 82.5,
@@ -25355,7 +25962,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 109.63999938964844,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "CAT",
@@ -25366,9 +25985,9 @@
       "stop": 606.0603672572545,
       "target": 385.5742728097098,
       "risk": 73.49536481584823,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -0.5252028571142484,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 57.8,
@@ -25447,7 +26066,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 571.1649780273438,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "DE",
@@ -25458,9 +26089,9 @@
       "stop": 679.7778943743025,
       "target": 557.2341892787388,
       "risk": 40.84790169852124,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": 0.24040420476663676,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 48.6,
@@ -25539,7 +26170,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 629.1099853515625,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "FCX",
@@ -25550,9 +26193,9 @@
       "stop": 54.870214326041086,
       "target": 44.54957226344517,
       "risk": 3.440214020865305,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": 0.13516605355585717,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 72.8,
@@ -25631,7 +26274,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 50.96500015258789,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "INTC",
@@ -25642,9 +26297,9 @@
       "stop": 64.17323166983468,
       "target": 32.66353116716658,
       "risk": 10.503233500889365,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -0.2309291492847635,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 63.2,
@@ -25723,7 +26378,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 56.09550094604492,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "MRK",
@@ -25734,9 +26401,9 @@
       "stop": 147.75418014526366,
       "target": 123.99665985107424,
       "risk": 7.919173431396473,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": 0.3415762837483009,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 47.7,
@@ -25815,7 +26482,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 137.1300048828125,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "MS",
@@ -25826,9 +26505,9 @@
       "stop": 177.7711071559361,
       "target": 133.06777103969029,
       "risk": 14.901112038748607,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -0.23823745788411246,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 87.9,
@@ -25907,7 +26586,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 166.4199981689453,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "SLB",
@@ -25918,9 +26609,9 @@
       "stop": 50.52039320809501,
       "target": 39.08921083722795,
       "risk": 3.810394123622352,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": 0.11284929884549616,
+      "exitT": "2026-12-22T18:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 62.8,
@@ -25999,7 +26690,19 @@
         }
       },
       "entryObservationClass": "reconstructed",
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 46.279998779296875,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T14:30:00.000Z",
+        "exitBarEndT": "2026-12-22T18:30:00.000Z"
+      }
     },
     {
       "symbol": "ABBV",
@@ -26110,9 +26813,9 @@
       "symbol": "GS",
       "signalT": "2026-12-10T18:30:00.000Z",
       "dir": -1,
-      "status": "open",
-      "R": null,
-      "exitT": null,
+      "status": "closed",
+      "R": -0.3221589851238887,
+      "exitT": "2026-12-22T21:30:00.000Z",
       "momentumShadow": {
         "available": true,
         "score": 84,
@@ -26196,7 +26899,19 @@
       "stop": 860.7280434744698,
       "target": 642.5439130510604,
       "risk": 72.72804347446981,
-      "lifecycleRefreshSource": "recorded_immutable_fields"
+      "lifecycleRefreshSource": "recorded_immutable_fields",
+      "exitReason": "max_hold_close",
+      "exitPriceAssumed": 811.4299926757812,
+      "exitTimeConvention": "bar_end",
+      "executionAudit": {
+        "stopTargetCollision": false,
+        "collisionPolicy": null,
+        "gapThroughStop": false,
+        "gapThroughTarget": false,
+        "gapFillAssumption": null,
+        "exitBarStartT": "2026-12-22T18:30:00.000Z",
+        "exitBarEndT": "2026-12-22T21:30:00.000Z"
+      }
     },
     {
       "symbol": "VZ",
@@ -26294,7 +27009,7 @@
       "symbol": "GE",
       "signalT": "2026-12-21T18:30:00.000Z",
       "dir": 1,
-      "status": "pending_entry",
+      "status": "open",
       "R": null,
       "exitT": null,
       "momentumShadow": {
@@ -26374,13 +27089,19 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "pending"
+      "entryObservationClass": "prospective",
+      "entryT": "2026-12-22T14:30:00.000Z",
+      "entry": 344.7300109863281,
+      "stop": 319.39923706054685,
+      "target": 395.39155883789067,
+      "risk": 25.330773925781273,
+      "lifecycleRefreshSource": "recorded_signal_snapshot"
     },
     {
       "symbol": "UPS",
       "signalT": "2026-12-21T18:30:00.000Z",
       "dir": 1,
-      "status": "pending_entry",
+      "status": "open",
       "R": null,
       "exitT": null,
       "momentumShadow": {
@@ -26460,7 +27181,13 @@
           "ref": "refs/heads/main"
         }
       },
-      "entryObservationClass": "pending"
+      "entryObservationClass": "prospective",
+      "entryT": "2026-12-22T14:30:00.000Z",
+      "entry": 112.97000122070312,
+      "stop": 106.17181761605399,
+      "target": 126.5663684300014,
+      "risk": 6.7981836046491395,
+      "lifecycleRefreshSource": "recorded_signal_snapshot"
     }
   ]
 }
