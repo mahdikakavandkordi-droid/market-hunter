@@ -1,7 +1,7 @@
 {
   "version": "market-pulse-report-v0.3-2026-09-26",
   "sourceVersion": "market-pulse-v0.1-2026-09-26",
-  "generatedAt": "2026-12-24T06:01:52.201Z",
+  "generatedAt": "2026-12-24T07:28:28.046Z",
   "status": "research",
   "analogPolicy": {
     "exactMinimum": {
@@ -30,7 +30,7 @@
   },
   "note": "Scenario framing is empirical and descriptive. It is not a price target or buy/sell signal. Historical analog confidence automatically falls back to broader families when exact-state samples are sparse, while weak exact-state evidence is retained as a secondary caution.",
   "crossMarketRead": {
-    "headline": "Current cross-market assessment is incomplete; some inputs require an update.",
+    "headline": "Mixed cross-market environment.",
     "groups": [
       {
         "label": "Equities",
@@ -44,13 +44,13 @@
       },
       {
         "label": "Crypto",
-        "state": "Update required",
-        "detail": "Current assessment unavailable; one or more completed-session inputs are not verified fresh."
+        "state": "Mixed",
+        "detail": "Signals are mixed across the tracked markets."
       }
     ]
   },
   "freshness": {
-    "attemptedAt": "2026-12-24T06:01:51.435Z",
+    "attemptedAt": "2026-12-24T07:28:27.559Z",
     "mode": "targeted",
     "targetKeys": [
       "BTC",
@@ -1608,48 +1608,48 @@
       "name": "Bitcoin",
       "symbol": "BTC-USD",
       "group": "Crypto",
-      "asOf": "2026-12-22",
-      "price": 47983.52,
+      "asOf": "2026-12-23",
+      "price": 46998.79,
       "freshness": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-22",
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-23",
         "expectedCompletedSession": "2026-12-23",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-24T06:01:51.435Z"
+        "assessedAt": "2026-12-24T07:28:27.559Z"
       },
       "regime": "Bear",
-      "condition": "Breakout / Near High",
-      "whatHappened": "Bitcoin: 1D +6.7%, 5D +7.2%, 20D -18.5%, 60D -40.8%.",
-      "whereWeAre": "Bear / Breakout / Near High · Daily Mixed · Weekly Down · Lower highs + lower lows.",
+      "condition": "Recovery Attempt",
+      "whatHappened": "Bitcoin: 1D -2%, 5D +2.8%, 20D -10.9%, 60D -41.8%.",
+      "whereWeAre": "Bear / Recovery Attempt · Daily Mixed · Weekly Down · Structure improving.",
       "historicalAnalog": {
         "5": {
-          "label": "Mixed / Near Baseline",
-          "analogLevel": "Regime",
-          "analogKey": "Bear",
-          "confidence": "High",
+          "label": "Historically Weaker",
+          "analogLevel": "Exact State",
+          "analogKey": "Bear | Recovery Attempt",
+          "confidence": "Moderate",
           "sample": {
-            "overall": 648,
-            "recent": 195
+            "overall": 188,
+            "recent": 57
           },
           "stateOverall": {
-            "n": 648,
-            "mean": -0.02,
-            "median": 0.09,
-            "positiveRate": 50.6,
-            "avgMAE": -3.31,
-            "avgMFE": 3.19,
-            "hitPlus5": 27.8,
-            "hitMinus5": 27.3
+            "n": 188,
+            "mean": 0.3,
+            "median": 0.05,
+            "positiveRate": 50,
+            "avgMAE": -3.37,
+            "avgMFE": 3.32,
+            "hitPlus5": 31.4,
+            "hitMinus5": 25.5
           },
           "stateRecent": {
-            "n": 195,
-            "mean": -0.34,
-            "median": 0.17,
-            "positiveRate": 50.8,
-            "avgMAE": -3.13,
-            "avgMFE": 2.6,
-            "hitPlus5": 20.5,
-            "hitMinus5": 23.6
+            "n": 57,
+            "mean": -0.56,
+            "median": -0.29,
+            "positiveRate": 49.1,
+            "avgMAE": -3.31,
+            "avgMFE": 2.48,
+            "hitPlus5": 29.8,
+            "hitMinus5": 24.6
           },
           "baselineOverall": {
             "n": 3411,
@@ -1673,57 +1673,48 @@
           },
           "lift": {
             "overall": {
-              "meanLift": -0.74,
-              "positiveRateLift": -1.9,
-              "maeDelta": -0.43,
-              "mfeDelta": -0.53
+              "meanLift": -0.42,
+              "positiveRateLift": -2.5,
+              "maeDelta": -0.49,
+              "mfeDelta": -0.4
             },
             "recent": {
-              "meanLift": -0.45,
-              "positiveRateLift": 1,
-              "maeDelta": -0.72,
-              "mfeDelta": 0.07
+              "meanLift": -0.67,
+              "positiveRateLift": -0.7,
+              "maeDelta": -0.9,
+              "mfeDelta": -0.05
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 65,
-              "recent": 20
-            },
-            "recentMeanGap": 1.73,
-            "recentPositiveRateGap": 4.2,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         },
         "10": {
           "label": "Mixed / Near Baseline",
-          "analogLevel": "Regime",
-          "analogKey": "Bear",
-          "confidence": "High",
+          "analogLevel": "Exact State",
+          "analogKey": "Bear | Recovery Attempt",
+          "confidence": "Moderate",
           "sample": {
-            "overall": 648,
-            "recent": 195
+            "overall": 188,
+            "recent": 57
           },
           "stateOverall": {
-            "n": 648,
-            "mean": 0.39,
-            "median": -0.08,
-            "positiveRate": 49.5,
-            "avgMAE": -5.6,
-            "avgMFE": 5.8,
-            "hitPlus5": 43.1,
-            "hitMinus5": 41.4
+            "n": 188,
+            "mean": 0.12,
+            "median": -0.03,
+            "positiveRate": 50,
+            "avgMAE": -5.97,
+            "avgMFE": 5.93,
+            "hitPlus5": 45.7,
+            "hitMinus5": 39.9
           },
           "stateRecent": {
-            "n": 195,
-            "mean": -0.48,
-            "median": -0.08,
-            "positiveRate": 49.7,
-            "avgMAE": -5.66,
-            "avgMFE": 4.59,
-            "hitPlus5": 37.9,
-            "hitMinus5": 38.5
+            "n": 57,
+            "mean": -0.17,
+            "median": 0.83,
+            "positiveRate": 57.9,
+            "avgMAE": -5.81,
+            "avgMFE": 4.53,
+            "hitPlus5": 43.9,
+            "hitMinus5": 35.1
           },
           "baselineOverall": {
             "n": 3411,
@@ -1747,57 +1738,48 @@
           },
           "lift": {
             "overall": {
-              "meanLift": -1.07,
-              "positiveRateLift": -3.9,
-              "maeDelta": -0.66,
-              "mfeDelta": -0.78
+              "meanLift": -1.34,
+              "positiveRateLift": -3.4,
+              "maeDelta": -1.03,
+              "mfeDelta": -0.65
             },
             "recent": {
-              "meanLift": -0.71,
-              "positiveRateLift": 0.1,
-              "maeDelta": -1.49,
-              "mfeDelta": 0.24
+              "meanLift": -0.4,
+              "positiveRateLift": 8.3,
+              "maeDelta": -1.64,
+              "mfeDelta": 0.18
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 65,
-              "recent": 20
-            },
-            "recentMeanGap": 3.15,
-            "recentPositiveRateGap": 5.3,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         },
         "20": {
-          "label": "Historically Weaker",
-          "analogLevel": "Regime",
-          "analogKey": "Bear",
-          "confidence": "High",
+          "label": "Long-term Weaker · Recent Better",
+          "analogLevel": "Exact State",
+          "analogKey": "Bear | Recovery Attempt",
+          "confidence": "Moderate",
           "sample": {
-            "overall": 648,
-            "recent": 195
+            "overall": 188,
+            "recent": 57
           },
           "stateOverall": {
-            "n": 648,
-            "mean": 1.66,
-            "median": 0.32,
-            "positiveRate": 50.6,
-            "avgMAE": -8.22,
-            "avgMFE": 9.44,
-            "hitPlus5": 57.9,
-            "hitMinus5": 55.4
+            "n": 188,
+            "mean": 0.96,
+            "median": 0.34,
+            "positiveRate": 50.5,
+            "avgMAE": -8.52,
+            "avgMFE": 9.68,
+            "hitPlus5": 62.8,
+            "hitMinus5": 56.4
           },
           "stateRecent": {
-            "n": 195,
-            "mean": -1.03,
-            "median": -0.54,
-            "positiveRate": 47.2,
-            "avgMAE": -8.7,
-            "avgMFE": 6.99,
-            "hitPlus5": 51.8,
-            "hitMinus5": 51.3
+            "n": 57,
+            "mean": 0.67,
+            "median": 0.96,
+            "positiveRate": 56.1,
+            "avgMAE": -7.09,
+            "avgMFE": 7.74,
+            "hitPlus5": 70.2,
+            "hitMinus5": 49.1
           },
           "baselineOverall": {
             "n": 3411,
@@ -1821,37 +1803,28 @@
           },
           "lift": {
             "overall": {
-              "meanLift": -1.3,
-              "positiveRateLift": -2.1,
-              "maeDelta": -0.46,
-              "mfeDelta": -1.76
+              "meanLift": -2,
+              "positiveRateLift": -2.2,
+              "maeDelta": -0.76,
+              "mfeDelta": -1.52
             },
             "recent": {
-              "meanLift": -1.41,
-              "positiveRateLift": -0.7,
-              "maeDelta": -2,
-              "mfeDelta": -0.02
+              "meanLift": 0.29,
+              "positiveRateLift": 8.2,
+              "maeDelta": -0.39,
+              "mfeDelta": 0.73
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 65,
-              "recent": 20
-            },
-            "recentMeanGap": 3.17,
-            "recentPositiveRateGap": 12.8,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         }
       },
-      "outlook": "Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast.",
-      "watchNext": "bullish continuation above 48661.1 · trend warning near 46623.92 · structure risk below 45646.02.",
+      "outlook": "The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.",
+      "watchNext": "bullish continuation above 47420.43 · trend warning near 46335.81 · structure risk below 45646.02.",
       "levels": {
         "support": 45646.02,
-        "resistance": 48661.1,
-        "bullishTrigger": 48661.1,
-        "warningLevel": 46623.92,
+        "resistance": 47420.43,
+        "bullishTrigger": 47420.43,
+        "warningLevel": 46335.81,
         "bearishTrigger": 45646.02
       },
       "current": {
@@ -1860,77 +1833,71 @@
         "name": "Bitcoin",
         "group": "Crypto",
         "version": "market-pulse-v0.1-2026-09-26",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "currency": "USD",
         "exchange": "CCC",
-        "price": 47983.52,
+        "price": 46998.79,
         "returns": {
-          "d1": 6.67,
-          "d5": 7.17,
-          "d20": -18.49,
-          "d60": -40.82,
-          "d120": -39.23
+          "d1": -2.05,
+          "d5": 2.84,
+          "d20": -10.92,
+          "d60": -41.83,
+          "d120": -40.18
         },
         "trend": {
           "daily": "Mixed",
           "weekly": "Down",
-          "ma20": 46623.92,
-          "ma50": 58357.62,
-          "ma200": 68651.19,
-          "dist20": 2.92,
-          "dist50": -17.78,
-          "dist200": -30.11
+          "ma20": 46335.81,
+          "ma50": 57750.7,
+          "ma200": 68581.84,
+          "dist20": 1.43,
+          "dist50": -18.62,
+          "dist200": -31.47
         },
         "momentum": {
-          "rsi14": 43.4,
-          "momentumShift": 13.12,
-          "atr14Pct": 5.3
+          "rsi14": 41.3,
+          "momentumShift": 6.79,
+          "atr14Pct": 5.1
         },
         "structure": {
-          "swingTrend": "Lower highs + lower lows",
+          "swingTrend": "Structure improving",
           "higherHigh": false,
-          "higherLow": false,
-          "highBroken": true,
+          "higherLow": true,
+          "highBroken": false,
           "lowBroken": false,
           "localHigh": 47420.43,
-          "localLow": 42477.93
+          "localLow": 44472.09
         },
         "range": {
-          "pullback20": -9.05,
-          "pullback60": -40.96,
-          "pullback252": -44.59,
-          "rebound20": 11.54,
-          "rebound60": 11.54
+          "pullback20": -6.79,
+          "pullback60": -42.17,
+          "pullback252": -45.73,
+          "rebound20": 9.25,
+          "rebound60": 9.25
         },
         "levels": {
           "support": 45646.02,
-          "resistance": 48661.1,
-          "bullishTrigger": 48661.1,
-          "warningLevel": 46623.92,
+          "resistance": 47420.43,
+          "bullishTrigger": 47420.43,
+          "warningLevel": 46335.81,
           "bearishTrigger": 45646.02
         },
         "descriptiveState": {
           "state": "Recovery Attempt",
           "tone": "Improving",
           "regime": "Bear",
-          "condition": "Breakout / Near High",
+          "condition": "Recovery Attempt",
           "reasons": [
-            "20D -18.5%",
-            "Recent swing high broken"
+            "20D -10.9%",
+            "Swing structure improving"
           ]
         },
         "freshness": {
-          "status": "stale",
-          "latestCompletedSession": "2026-12-22",
+          "status": "fresh",
+          "latestCompletedSession": "2026-12-23",
           "expectedCompletedSession": "2026-12-23",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-24T06:01:51.435Z"
-        },
-        "sourceRefresh": {
-          "method": "yahoo-completed-crypto-window-v1",
-          "status": "failed",
-          "reason": "recent_crypto_window: completed sessions still missing or unordered",
-          "checkedAt": "2026-12-24T06:01:51.435Z"
+          "assessedAt": "2026-12-24T07:28:27.559Z"
         }
       }
     },
@@ -1939,48 +1906,48 @@
       "name": "Ethereum",
       "symbol": "ETH-USD",
       "group": "Crypto",
-      "asOf": "2026-12-22",
-      "price": 1545.01,
+      "asOf": "2026-12-23",
+      "price": 1524.11,
       "freshness": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-22",
+        "status": "fresh",
+        "latestCompletedSession": "2026-12-23",
         "expectedCompletedSession": "2026-12-23",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-24T06:01:51.435Z"
+        "assessedAt": "2026-12-24T07:28:27.559Z"
       },
       "regime": "Bear",
-      "condition": "Recovery Attempt",
-      "whatHappened": "Ethereum: 1D +4%, 5D +7.7%, 20D -6.1%, 60D -35.2%.",
-      "whereWeAre": "Bear / Recovery Attempt · Daily Mixed · Weekly Down · Structure improving.",
+      "condition": "Range / Mixed",
+      "whatHappened": "Ethereum: 1D -1.4%, 5D +0.6%, 20D -5.4%, 60D -35.3%.",
+      "whereWeAre": "Bear / Range / Mixed · Daily Mixed · Weekly Down · Structure improving.",
       "historicalAnalog": {
         "5": {
-          "label": "Historically Weaker",
-          "analogLevel": "Exact State",
-          "analogKey": "Bear | Recovery Attempt",
-          "confidence": "Moderate",
+          "label": "Mixed / Near Baseline",
+          "analogLevel": "State Family",
+          "analogKey": "Bearish | Weak / Range",
+          "confidence": "High",
           "sample": {
-            "overall": 130,
-            "recent": 39
+            "overall": 585,
+            "recent": 177
           },
           "stateOverall": {
-            "n": 130,
-            "mean": -0.72,
-            "median": -0.75,
-            "positiveRate": 43.1,
-            "avgMAE": -4.01,
-            "avgMFE": 3.12,
-            "hitPlus5": 27.7,
-            "hitMinus5": 33.1
+            "n": 585,
+            "mean": -0.22,
+            "median": null,
+            "positiveRate": 51.5,
+            "avgMAE": -4.38,
+            "avgMFE": 4.17,
+            "hitPlus5": 37.4,
+            "hitMinus5": 34.4
           },
           "stateRecent": {
-            "n": 39,
-            "mean": -1.66,
-            "median": -0.79,
-            "positiveRate": 41,
-            "avgMAE": -4.59,
-            "avgMFE": 3.1,
-            "hitPlus5": 33.3,
-            "hitMinus5": 35.9
+            "n": 177,
+            "mean": -1.14,
+            "median": null,
+            "positiveRate": 49.1,
+            "avgMAE": -4.63,
+            "avgMFE": 3.39,
+            "hitPlus5": 37.8,
+            "hitMinus5": 37.9
           },
           "baselineOverall": {
             "n": 3091,
@@ -2004,48 +1971,57 @@
           },
           "lift": {
             "overall": {
-              "meanLift": -1.33,
-              "positiveRateLift": -8.2,
-              "maeDelta": -0.31,
-              "mfeDelta": -1.31
+              "meanLift": -0.83,
+              "positiveRateLift": 0.2,
+              "maeDelta": -0.68,
+              "mfeDelta": -0.26
             },
             "recent": {
-              "meanLift": -1.48,
-              "positiveRateLift": -5,
-              "maeDelta": -1.07,
-              "mfeDelta": -0.3
+              "meanLift": -0.96,
+              "positiveRateLift": 3.1,
+              "maeDelta": -1.11,
+              "mfeDelta": -0.01
             }
           },
-          "specificSetup": null
+          "specificSetup": {
+            "sample": {
+              "overall": 32,
+              "recent": 10
+            },
+            "recentMeanGap": 1.92,
+            "recentPositiveRateGap": 20.9,
+            "warning": false,
+            "note": null
+          }
         },
         "10": {
-          "label": "Historically Weaker",
-          "analogLevel": "Exact State",
-          "analogKey": "Bear | Recovery Attempt",
-          "confidence": "Moderate",
+          "label": "Mixed / Near Baseline",
+          "analogLevel": "State Family",
+          "analogKey": "Bearish | Weak / Range",
+          "confidence": "High",
           "sample": {
-            "overall": 130,
-            "recent": 39
+            "overall": 585,
+            "recent": 177
           },
           "stateOverall": {
-            "n": 130,
-            "mean": -1.96,
-            "median": -1.48,
-            "positiveRate": 44.6,
-            "avgMAE": -7.96,
-            "avgMFE": 5.43,
-            "hitPlus5": 43.1,
-            "hitMinus5": 56.9
+            "n": 585,
+            "mean": 0,
+            "median": null,
+            "positiveRate": 52.1,
+            "avgMAE": -7.14,
+            "avgMFE": 7.24,
+            "hitPlus5": 52,
+            "hitMinus5": 46.9
           },
           "stateRecent": {
-            "n": 39,
-            "mean": -6.14,
-            "median": -5.73,
-            "positiveRate": 35.9,
-            "avgMAE": -9.91,
-            "avgMFE": 3.95,
-            "hitPlus5": 43.6,
-            "hitMinus5": 66.7
+            "n": 177,
+            "mean": -1.9,
+            "median": null,
+            "positiveRate": 48.6,
+            "avgMAE": -7.58,
+            "avgMFE": 5.56,
+            "hitPlus5": 52,
+            "hitMinus5": 54.2
           },
           "baselineOverall": {
             "n": 3091,
@@ -2069,48 +2045,57 @@
           },
           "lift": {
             "overall": {
-              "meanLift": -3.25,
-              "positiveRateLift": -7.2,
-              "maeDelta": -1.68,
-              "mfeDelta": -2.4
+              "meanLift": -1.29,
+              "positiveRateLift": 0.3,
+              "maeDelta": -0.86,
+              "mfeDelta": -0.59
             },
             "recent": {
-              "meanLift": -5.75,
-              "positiveRateLift": -8.5,
-              "maeDelta": -3.84,
-              "mfeDelta": -1.93
+              "meanLift": -1.51,
+              "positiveRateLift": 4.2,
+              "maeDelta": -1.51,
+              "mfeDelta": -0.32
             }
           },
-          "specificSetup": null
+          "specificSetup": {
+            "sample": {
+              "overall": 32,
+              "recent": 10
+            },
+            "recentMeanGap": -0.43,
+            "recentPositiveRateGap": 1.4,
+            "warning": false,
+            "note": null
+          }
         },
         "20": {
-          "label": "Historically Weaker",
-          "analogLevel": "Exact State",
-          "analogKey": "Bear | Recovery Attempt",
-          "confidence": "Moderate",
+          "label": "Mixed / Near Baseline",
+          "analogLevel": "State Family",
+          "analogKey": "Bearish | Weak / Range",
+          "confidence": "High",
           "sample": {
-            "overall": 130,
-            "recent": 39
+            "overall": 585,
+            "recent": 177
           },
           "stateOverall": {
-            "n": 130,
-            "mean": -2,
-            "median": -2.09,
-            "positiveRate": 36.9,
-            "avgMAE": -12.36,
-            "avgMFE": 9.98,
-            "hitPlus5": 53.1,
-            "hitMinus5": 74.6
+            "n": 585,
+            "mean": 1.99,
+            "median": null,
+            "positiveRate": 52.3,
+            "avgMAE": -10.73,
+            "avgMFE": 12.96,
+            "hitPlus5": 66.5,
+            "hitMinus5": 59
           },
           "stateRecent": {
-            "n": 39,
-            "mean": -9.39,
-            "median": -6.77,
-            "positiveRate": 20.5,
-            "avgMAE": -15.09,
-            "avgMFE": 5.29,
-            "hitPlus5": 46.2,
-            "hitMinus5": 79.5
+            "n": 177,
+            "mean": -0.93,
+            "median": null,
+            "positiveRate": 48,
+            "avgMAE": -10.36,
+            "avgMFE": 9.16,
+            "hitPlus5": 61.6,
+            "hitMinus5": 61.6
           },
           "baselineOverall": {
             "n": 3091,
@@ -2134,29 +2119,38 @@
           },
           "lift": {
             "overall": {
-              "meanLift": -4.79,
-              "positiveRateLift": -12.6,
-              "maeDelta": -2.52,
-              "mfeDelta": -3.38
+              "meanLift": -0.8,
+              "positiveRateLift": 2.8,
+              "maeDelta": -0.89,
+              "mfeDelta": -0.4
             },
             "recent": {
-              "meanLift": -8.7,
-              "positiveRateLift": -22,
-              "maeDelta": -5.2,
-              "mfeDelta": -4.21
+              "meanLift": -0.24,
+              "positiveRateLift": 5.5,
+              "maeDelta": -0.47,
+              "mfeDelta": -0.34
             }
           },
-          "specificSetup": null
+          "specificSetup": {
+            "sample": {
+              "overall": 32,
+              "recent": 10
+            },
+            "recentMeanGap": -5.97,
+            "recentPositiveRateGap": 2,
+            "warning": false,
+            "note": null
+          }
         }
       },
-      "outlook": "The market is attempting to recover from a weaker regime. Historical follow-through should be treated as conditional on reclaiming resistance and improving structure.",
-      "watchNext": "bullish continuation above 1588.08 · trend warning near 1459.65 · structure risk below 1538.6.",
+      "outlook": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.",
+      "watchNext": "bullish continuation above 1539.9 · trend warning near 1455.31 · structure risk below 1402.73.",
       "levels": {
-        "support": 1538.6,
-        "resistance": 1588.08,
-        "bullishTrigger": 1588.08,
-        "warningLevel": 1459.65,
-        "bearishTrigger": 1538.6
+        "support": 1402.73,
+        "resistance": 1539.9,
+        "bullishTrigger": 1539.9,
+        "warningLevel": 1455.31,
+        "bearishTrigger": 1402.73
       },
       "current": {
         "key": "ETH",
@@ -2164,31 +2158,31 @@
         "name": "Ethereum",
         "group": "Crypto",
         "version": "market-pulse-v0.1-2026-09-26",
-        "asOf": "2026-12-22",
+        "asOf": "2026-12-23",
         "currency": "USD",
         "exchange": "CCC",
-        "price": 1545.01,
+        "price": 1524.11,
         "returns": {
-          "d1": 3.99,
-          "d5": 7.65,
-          "d20": -6.08,
-          "d60": -35.19,
-          "d120": -37.75
+          "d1": -1.35,
+          "d5": 0.62,
+          "d20": -5.39,
+          "d60": -35.31,
+          "d120": -37.62
         },
         "trend": {
           "daily": "Mixed",
           "weekly": "Down",
-          "ma20": 1459.65,
-          "ma50": 1707.86,
-          "ma200": 2036.6,
-          "dist20": 5.85,
-          "dist50": -9.54,
-          "dist200": -24.14
+          "ma20": 1455.31,
+          "ma50": 1692.89,
+          "ma200": 2036.38,
+          "dist20": 4.73,
+          "dist50": -9.97,
+          "dist200": -25.16
         },
         "momentum": {
-          "rsi14": 49.5,
-          "momentumShift": 9.19,
-          "atr14Pct": 5.8
+          "rsi14": 47.9,
+          "momentumShift": -2.47,
+          "atr14Pct": 5.6
         },
         "structure": {
           "swingTrend": "Structure improving",
@@ -2200,41 +2194,35 @@
           "localLow": 1303.34
         },
         "range": {
-          "pullback20": -4.09,
-          "pullback60": -36.22,
-          "pullback252": -44.35,
-          "rebound20": 16.35,
-          "rebound60": 16.35
+          "pullback20": -2.51,
+          "pullback60": -37.08,
+          "pullback252": -45.11,
+          "rebound20": 14.78,
+          "rebound60": 14.78
         },
         "levels": {
-          "support": 1538.6,
-          "resistance": 1588.08,
-          "bullishTrigger": 1588.08,
-          "warningLevel": 1459.65,
-          "bearishTrigger": 1538.6
+          "support": 1402.73,
+          "resistance": 1539.9,
+          "bullishTrigger": 1539.9,
+          "warningLevel": 1455.31,
+          "bearishTrigger": 1402.73
         },
         "descriptiveState": {
           "state": "Recovery Attempt",
           "tone": "Improving",
           "regime": "Bear",
-          "condition": "Recovery Attempt",
+          "condition": "Range / Mixed",
           "reasons": [
-            "20D -6.1%",
+            "20D -5.4%",
             "Swing structure improving"
           ]
         },
         "freshness": {
-          "status": "stale",
-          "latestCompletedSession": "2026-12-22",
+          "status": "fresh",
+          "latestCompletedSession": "2026-12-23",
           "expectedCompletedSession": "2026-12-23",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-24T06:01:51.435Z"
-        },
-        "sourceRefresh": {
-          "method": "yahoo-completed-crypto-window-v1",
-          "status": "failed",
-          "reason": "recent_crypto_window: completed sessions still missing or unordered",
-          "checkedAt": "2026-12-24T06:01:51.435Z"
+          "assessedAt": "2026-12-24T07:28:27.559Z"
         }
       }
     }
