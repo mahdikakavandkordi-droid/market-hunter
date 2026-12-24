@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-23T03:28:19.249Z
+Generated: 2026-12-24T03:33:24.779Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -9,10 +9,10 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 
 | Metric | Raw | +0.03R cost | +0.05R cost |
 |---|---:|---:|---:|
-| Closed trades | 26 | 26 | 26 |
-| Win rate | 46.2% | 46.2% | 42.3% |
-| PF | 0.742 | 0.683 | 0.647 |
-| Avg R | -0.110 | -0.140 | -0.160 |
+| Closed trades | 27 | 27 | 27 |
+| Win rate | 48.1% | 48.1% | 44.4% |
+| PF | 0.766 | 0.704 | 0.666 |
+| Avg R | -0.096 | -0.126 | -0.146 |
 
 ## $1,000 paper account — realized vs marked
 
@@ -33,7 +33,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 3; reconstructed entries: 23; pending signals: 0.
+Prospective entries: 3; reconstructed entries: 23; pending signals: 1.
 This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnostics: 0.
 
 ### Performance by evidence provenance
@@ -41,14 +41,14 @@ This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnos
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
 | prospective | 3 | 33.3% | -0.321 | 0.451 |
-| reconstructed | 21 | 47.6% | -0.196 | 0.544 |
+| reconstructed | 22 | 50.0% | -0.177 | 0.569 |
 | legacy unprovenanced | 2 | 50.0% | 0.450 | 1.857 |
 
 ## Momentum shadow (observational only)
 
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
-| high | 8 | 25.0% | -0.251 | 0.568 |
+| high | 9 | 33.3% | -0.199 | 0.615 |
 | medium | 11 | 54.5% | -0.137 | 0.624 |
 | low | 7 | 57.1% | -0.093 | 0.793 |
 | unavailable | 0 | n/a | n/a | n/a |
