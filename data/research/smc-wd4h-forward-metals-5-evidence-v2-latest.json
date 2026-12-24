@@ -2,7 +2,7 @@
   "version": "smc-wd4h-forward-alternatives-evidence-v2",
   "cohort": "metals-5",
   "mode": "stock",
-  "generatedAt": "2026-12-23T05:53:18.541Z",
+  "generatedAt": "2026-12-24T05:57:33.017Z",
   "forwardStart": "2026-10-01",
   "evidenceVersionNote": "Corrected evidence v2. Pre-audit v1 snapshot is preserved in git history at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.",
   "frozenRules": {
@@ -160,27 +160,73 @@
     "run": {
       "tracker": "smc-forward-alternatives",
       "cohort": "metals-5",
-      "observedAt": "2026-12-23T05:53:18.541Z",
+      "observedAt": "2026-12-24T05:57:33.017Z",
       "marketDataSource": "Yahoo Finance chart API",
       "github": {
-        "runId": "51260277837",
+        "runId": "51522050590",
         "runAttempt": "1",
-        "sha": "1bdd5a695bbd167b0d9140479b6ef817e86ddb54",
+        "sha": "acc8e41ddf84c54d4a719982c6855b4ffb3909b0",
         "workflow": "SMC Crypto and Metals Forward",
         "ref": "refs/heads/main"
       },
-      "runKey": "smc-forward-alternatives|metals-5|51260277837|1"
+      "runKey": "smc-forward-alternatives|metals-5|51522050590|1"
     },
     "reconciliation": {
       "newRecords": 0,
-      "lifecycleUpdates": 2,
+      "lifecycleUpdates": 0,
       "missingPreviouslyRecorded": 0,
       "legacyUnprovenancedCount": 0,
       "reconstructedCount": 9,
       "prospectiveCount": 0,
       "pendingCount": 0
     },
-    "discrepancies": [],
+    "discrepancies": [
+      {
+        "type": "source_revision_conflict",
+        "identity": "CPER|2026-11-05T14:30:00.000Z|-1",
+        "field": "stop",
+        "recorded": 40.406092807224816,
+        "recomputed": 40.40587853022984
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "CPER|2026-11-05T14:30:00.000Z|-1",
+        "field": "target",
+        "recorded": 32.197808892386306,
+        "recomputed": 32.198237446376254
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "CPER|2026-11-05T14:30:00.000Z|-1",
+        "field": "risk",
+        "recorded": 2.7360946382795035,
+        "recomputed": 2.7358803612845293
+      },
+      {
+        "type": "source_revision_conflict",
+        "identity": "CPER|2026-11-05T14:30:00.000Z|-1",
+        "field": "signalSnapshot",
+        "recorded": {
+          "opposingSwing": 40.36000061035156,
+          "atr14": 0.46092196873256136,
+          "signalCompletedAt": "2026-11-05T18:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        },
+        "recomputed": {
+          "opposingSwing": 40.36000061035156,
+          "atr14": 0.4587791987827846,
+          "signalCompletedAt": "2026-11-05T18:30:00.000Z",
+          "candleConvention": "last hourly source start + 1h (conservative for final/shortened session bars)"
+        }
+      },
+      {
+        "type": "closed_outcome_revision",
+        "identity": "CPER|2026-11-05T14:30:00.000Z|-1",
+        "field": "R",
+        "recorded": 0.5792924931388072,
+        "recomputed": 0.5793378639292838
+      }
+    ],
     "legacyProvenanceUnknown": 0
   },
   "summary": {
@@ -1668,14 +1714,14 @@
         "equity": 1093.2137101511435
       }
     ],
-    "markedCurrentEquity": 1094.0764414291375,
-    "markedReturnPct": 0.09407644142913751,
+    "markedCurrentEquity": 1093.2975099073242,
+    "markedReturnPct": 0.0932975099073241,
     "markedObservation": {
-      "runKey": "smc-forward-alternatives|metals-5|51260277837|1",
-      "observedAt": "2026-12-23T05:53:18.541Z",
+      "runKey": "smc-forward-alternatives|metals-5|51522050590|1",
+      "observedAt": "2026-12-24T05:57:33.017Z",
       "quality": "fresh",
-      "markedEquity": 1094.0764414291375,
-      "totalUnrealizedPnl": 0.8627312779940087,
+      "markedEquity": 1093.2975099073242,
+      "totalUnrealizedPnl": 0.08379975618070991,
       "missingSymbols": [],
       "staleSymbols": [],
       "invalidMarkSymbols": [],
@@ -1783,12 +1829,12 @@
           "portfolioStatus": "open",
           "effectiveExitMs": null,
           "legacyExitTimingAdjusted": false,
-          "markPrice": 329.7099914550781,
-          "markT": "2026-12-22T21:30:00.000Z",
+          "markPrice": 331.2900085449219,
+          "markT": "2026-12-23T21:30:00.000Z",
           "markStatus": "fresh",
           "markSource": "completed_4h_close",
-          "unrealizedPnl": 0.8627312779940087,
-          "markedPositionValue": 164.2689610105213
+          "unrealizedPnl": 0.08379975618070991,
+          "markedPositionValue": 163.490029488708
         }
       ]
     },
@@ -2528,6 +2574,15 @@
         "quality": "fresh",
         "markedEquity": 1094.0764414291375,
         "totalUnrealizedPnl": 0.8627312779940087,
+        "missingSymbols": [],
+        "staleSymbols": []
+      },
+      {
+        "runKey": "smc-forward-alternatives|metals-5|51522050590|1",
+        "observedAt": "2026-12-24T05:57:33.017Z",
+        "quality": "fresh",
+        "markedEquity": 1093.2975099073242,
+        "totalUnrealizedPnl": 0.08379975618070991,
         "missingSymbols": [],
         "staleSymbols": []
       }
@@ -3698,12 +3753,12 @@
         "portfolioStatus": "open",
         "effectiveExitMs": null,
         "legacyExitTimingAdjusted": false,
-        "markPrice": 329.7099914550781,
-        "markT": "2026-12-22T21:30:00.000Z",
+        "markPrice": 331.2900085449219,
+        "markT": "2026-12-23T21:30:00.000Z",
         "markStatus": "fresh",
         "markSource": "completed_4h_close",
-        "unrealizedPnl": 0.8627312779940087,
-        "markedPositionValue": 164.2689610105213
+        "unrealizedPnl": 0.08379975618070991,
+        "markedPositionValue": 163.490029488708
       }
     ],
     "skipped": []
