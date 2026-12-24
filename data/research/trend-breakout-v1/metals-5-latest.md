@@ -1,8 +1,8 @@
 # Trend Breakout V1 — metals-5
-Generated: 2026-12-24T11:50:16.977Z; mode: forward_shadow.
+Generated: 2026-12-24T19:06:23.607Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 5; failed fetch/review symbols 0.
 Open 4; pending 0; closed 12; lifecycle reviews 3.
-Realized equity $1052.79; marked equity $1088.45; mark quality fresh.
+Realized equity $1052.79; marked equity $1082.12; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -18,7 +18,7 @@ Realized equity $1052.79; marked equity $1088.45; mark quality fresh.
 - SLV: Short open; entry 42.88199996948242; current stop 40.26510429382324; provenance prospective; gap last_observed_bar_unavailable
 - PALL: Short open; entry 16.940000534057617; current stop 16.46525682721819; provenance prospective; gap last_observed_bar_unavailable
 - PPLT: Short open; entry 12.399999618530273; current stop 12.309457233973912; provenance prospective; gap last_observed_bar_unavailable
-- GLD: Short open; entry 335.739990234375; current stop 339.26615033830916; provenance prospective; gap none
+- GLD: Short open; entry 335.739990234375; current stop 338.7593732561384; provenance prospective; gap none
 
 ## Common-window comparison
 

@@ -1,13 +1,13 @@
 # Trend Breakout V1 — tsx-core
-Generated: 2026-12-24T11:50:16.977Z; mode: forward_shadow.
+Generated: 2026-12-24T19:06:23.607Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 33; failed fetch/review symbols 0.
-Open 8; pending 2; closed 87; lifecycle reviews 0.
-Realized equity $931.48; marked equity $937.66; mark quality fresh.
+Open 8; pending 1; closed 89; lifecycle reviews 0.
+Realized equity $931.48; marked equity $939.32; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
 |---|---:|---:|---:|
-| prospective | 87 | -0.4080880183611047 | 0.35943049205779987 |
+| prospective | 89 | -0.39853634091560763 | 0.3724051456468401 |
 | reconstructed | 0 | n/a | n/a |
 | historical_simulated | 0 | n/a | n/a |
 | pending | 0 | n/a | n/a |
@@ -15,21 +15,20 @@ Realized equity $931.48; marked equity $937.66; mark quality fresh.
 
 ## Positions
 
-- SLF.TO: Short open; entry 101.31999969482422; current stop 98.31857190813336; provenance prospective; gap none
-- SHOP.TO: Long open; entry 211; current stop 233.4317834036691; provenance prospective; gap none
-- BMO.TO: Short open; entry 216.47999572753906; current stop 214.3153577532087; provenance prospective; gap none
-- ABX.TO: Short open; entry 48.83000183105469; current stop 51.13714354378836; provenance prospective; gap none
-- K.TO: Short open; entry 26.5; current stop 27.40428502219064; provenance prospective; gap none
-- AEM.TO: Short open; entry 240.25; current stop 251.82178388323103; provenance prospective; gap none
+- SHOP.TO: Long open; entry 211; current stop 235.43036542619978; provenance prospective; gap none
+- BMO.TO: Short open; entry 216.47999572753906; current stop 214.0432139805385; provenance prospective; gap none
+- K.TO: Short open; entry 26.5; current stop 27.338927813938685; provenance prospective; gap none
+- AEM.TO: Short open; entry 240.25; current stop 251.63535635811942; provenance prospective; gap none
 - BCE.TO: Short open; entry 29.559999465942383; current stop 30.253570284162247; provenance prospective; gap none
-- TRP.TO: Long open; entry 97.43000030517578; current stop 95.05321339198521; provenance prospective; gap none
-- ATD.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- CP.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- TRP.TO: Long open; entry 97.43000030517578; current stop 95.6046393258231; provenance prospective; gap none
+- ATD.TO: Long open; entry 87.87999725341797; current stop 85.49571446010044; provenance prospective; gap none
+- CP.TO: Long open; entry 133.19000244140625; current stop 130.55714525495256; provenance prospective; gap none
+- POW.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
 SMC ledger as of 2026-12-24T03:33:24.779Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
-SMC closed 25; challenger closed 87. No winner is claimed from a small sample.
+SMC closed 25; challenger closed 89. No winner is claimed from a small sample.
 
 Limitations: current-universe selection, short intraday history, hypothetical shorts/fractional shares, fixed-R costs excluding borrow/funding/FX/dividends, completed-bar marks and approximate exchange closes. Archived raw snapshots accompany workflow artifacts.

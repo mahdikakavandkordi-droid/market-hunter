@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-24T11:50:16.977Z; mode: forward_shadow.
+Generated: 2026-12-24T19:06:23.607Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
-Open 31; pending 3; closed 139; lifecycle reviews 27.
-Realized equity $1030.63; marked equity $966.90; mark quality fresh.
+Open 32; pending 9; closed 139; lifecycle reviews 27.
+Realized equity $1030.63; marked equity $972.46; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -42,13 +42,20 @@ Realized equity $1030.63; marked equity $966.90; mark quality fresh.
 - MCD: Long open; entry 283.0849914550781; current stop 274.97713361467635; provenance prospective; gap entry_history_unavailable
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
-- CRM: Short open; entry 158.84500122070312; current stop 163.09808349609375; provenance prospective; gap none
-- NKE: Short open; entry 33.41999816894531; current stop 34.0192881992885; provenance prospective; gap none
-- META: Long open; entry 710.0850219726562; current stop 691.7934003557477; provenance prospective; gap none
-- AMZN: Long open; entry 268.05999755859375; current stop 261.0575430733817; provenance prospective; gap none
+- CRM: Short open; entry 158.84500122070312; current stop 162.62408229282923; provenance prospective; gap none
+- NKE: Short open; entry 33.41999816894531; current stop 33.869502203805105; provenance prospective; gap none
+- META: Long open; entry 710.0850219726562; current stop 697.1982160295759; provenance prospective; gap none
+- AMZN: Long open; entry 268.05999755859375; current stop 262.9903880528041; provenance prospective; gap none
 - TXN: Long open; entry 297.2900085449219; current stop 278.5309055873326; provenance prospective; gap none
-- TSLA: Long open; entry 387.29998779296875; current stop 366.8428235735212; provenance prospective; gap none
-- RTX: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- TSLA: Long open; entry 387.29998779296875; current stop 369.0221056256976; provenance prospective; gap none
+- ABT: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- BLK: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- HON: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- MA: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- MSFT: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- RTX: Long open; entry 209.97999572753906; current stop 203.9487086704799; provenance prospective; gap none
+- UPS: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- V: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
