@@ -27,7 +27,7 @@
 
 ## What to watch next
 
-- **Gold:** bullish continuation above 3731.3 · trend warning near 3702.17 · structure risk below 3632.7.
+- **Gold:** bullish continuation above 3731.3 · trend warning near 3701.76 · structure risk below 3632.7.
 - **TSX Composite:** bullish continuation above 35414.6 · trend warning near 34942.85 · structure risk below 35189.8.
 - **Bitcoin:** bullish continuation above 47420.43 · trend warning near 46335.81 · structure risk below 45646.02.
 - **Silver:** bullish continuation above 43.32 · trend warning near 43.3 · structure risk below 42.
@@ -61,15 +61,15 @@
 
 ### Gold
 - **State:** Strong Bear / Weakening
-- **Returns:** 1D +1.2% · 5D -1.9% · 20D +3.6% · 60D -12.5%
+- **Returns:** 1D +1% · 5D -2.1% · 20D +3.4% · 60D -12.7%
 - **Historical read:** 5 sessions: Mixed · 10: Cautious · 20: Cautious
 - **Framing:** Historical analogs cautious
 - **Outlook:** Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.
-- **Watch next:** bullish continuation above 3731.3 · trend warning near 3702.17 · structure risk below 3632.7.
+- **Watch next:** bullish continuation above 3731.3 · trend warning near 3701.76 · structure risk below 3632.7.
 
 ### Silver
 - **State:** Strong Bear / Weakening
-- **Returns:** 1D +2.8% · 5D -1.6% · 20D +6.5% · 60D -29.1%
+- **Returns:** 1D +2.7% · 5D -1.8% · 20D +6.3% · 60D -29.2%
 - **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Mixed
 - **Framing:** Historical analogs supportive
 - **Outlook:** Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.
