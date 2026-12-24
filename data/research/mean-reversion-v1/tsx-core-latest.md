@@ -1,5 +1,5 @@
 # Mean Reversion V1 — tsx-core
-Generated: 2026-12-24T03:44:11.691Z; mode: forward_shadow.
+Generated: 2026-12-24T10:58:27.757Z; mode: forward_shadow.
 Forward start: 2026-10-04T20:24:23.948534+00:00; universe 33; failed fetch/review symbols 0.
 Open 4; pending 0; closed 16; lifecycle reviews 0.
 Realized equity $966.29; marked equity $974.08; mark quality fresh.
