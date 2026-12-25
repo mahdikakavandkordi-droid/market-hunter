@@ -2,13 +2,17 @@
   "version": "mean-reversion-v1",
   "mode": "forward_shadow",
   "configHash": "68c9442d7e2bc0577138504134f80566091370ae137932f2d39f58edae0503cf",
-  "generatedAt": "2026-12-25T03:25:59.184Z",
+  "generatedAt": "2026-12-25T11:08:29.685Z",
   "forwardStart": "2026-10-04T20:24:23.948534+00:00",
   "cohort": "metals-5",
   "universe": 5,
   "failures": [
     {
-      "symbol": "SLV",
+      "symbol": "CPER",
+      "error": "invalid_source_quotes_require_review"
+    },
+    {
+      "symbol": "GLD",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -16,11 +20,7 @@
       "error": "invalid_source_quotes_require_review"
     },
     {
-      "symbol": "CPER",
-      "error": "invalid_source_quotes_require_review"
-    },
-    {
-      "symbol": "GLD",
+      "symbol": "SLV",
       "error": "invalid_source_quotes_require_review"
     },
     {
@@ -217,8 +217,8 @@
     "markedCurrentEquity": 1000,
     "markedReturnPct": 0,
     "markedObservation": {
-      "runKey": "mean-reversion-v1|51716593365|1",
-      "observedAt": "2026-12-25T03:25:59.184Z",
+      "runKey": "mean-reversion-v1|51775323783|1",
+      "observedAt": "2026-12-25T11:08:29.685Z",
       "quality": "fresh",
       "markedEquity": 1000,
       "totalUnrealizedPnl": 0,
@@ -3359,6 +3359,15 @@
         "totalUnrealizedPnl": 0,
         "missingSymbols": [],
         "staleSymbols": []
+      },
+      {
+        "runKey": "mean-reversion-v1|51775323783|1",
+        "observedAt": "2026-12-25T11:08:29.685Z",
+        "quality": "fresh",
+        "markedEquity": 1000,
+        "totalUnrealizedPnl": 0,
+        "missingSymbols": [],
+        "staleSymbols": []
       }
     ],
     "markedSeriesCoverageStartAt": "2026-10-04T20:32:03.844Z",
@@ -3383,7 +3392,7 @@
     "skipped": []
   },
   "comparison": {
-    "trendLedgerAsOf": "2026-12-24T23:41:26.887Z",
+    "trendLedgerAsOf": "2026-12-25T06:45:43.506Z",
     "trendStale": false,
     "trend": {
       "raw": {
@@ -3625,8 +3634,8 @@
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|51716593365|1",
-          "observedAt": "2026-12-25T03:25:59.184Z",
+          "runKey": "mean-reversion-v1|51775323783|1",
+          "observedAt": "2026-12-25T11:08:29.685Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
@@ -3789,6 +3798,9 @@
               "holdingBars": 11,
               "entryObservedAt": "2026-12-17T21:26:34.633Z",
               "lastEvaluatedEndT": "2026-12-24T18:30:00.000Z",
+              "lifecycleDataGap": {
+                "type": "last_observed_bar_unavailable"
+              },
               "accountEquityBefore": 1052.7920655863486,
               "notional": 263.19801639658715,
               "allocationPct": 0.25,
@@ -3810,8 +3822,8 @@
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|51716593365|1",
-            "observedAt": "2026-12-25T03:25:59.184Z",
+            "runKey": "mean-reversion-v1|51775323783|1",
+            "observedAt": "2026-12-25T11:08:29.685Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
@@ -3823,7 +3835,7 @@
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-25T03:25:59.184Z",
+        "markedSeriesCoverageStartAt": "2026-12-25T11:08:29.685Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
@@ -4631,6 +4643,9 @@
             "holdingBars": 11,
             "entryObservedAt": "2026-12-17T21:26:34.633Z",
             "lastEvaluatedEndT": "2026-12-24T18:30:00.000Z",
+            "lifecycleDataGap": {
+              "type": "last_observed_bar_unavailable"
+            },
             "accountEquityBefore": 1052.7920655863486,
             "notional": 263.19801639658715,
             "allocationPct": 0.25,
@@ -4796,6 +4811,9 @@
             "holdingBars": 11,
             "entryObservedAt": "2026-12-17T21:26:34.633Z",
             "lastEvaluatedEndT": "2026-12-24T18:30:00.000Z",
+            "lifecycleDataGap": {
+              "type": "last_observed_bar_unavailable"
+            },
             "accountEquityBefore": 1052.7920655863486,
             "notional": 263.19801639658715,
             "allocationPct": 0.25,
@@ -4909,7 +4927,7 @@
       }
     },
     "commonStart": "2026-10-04T20:24:23.948534+00:00",
-    "smcLedgerAsOf": "2026-12-24T05:57:33.017Z",
+    "smcLedgerAsOf": "2026-12-25T05:52:34.996Z",
     "smcStale": false,
     "description": "New entries in the common forward window only; existing SMC and Trend positions before launch are excluded. Baseline source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules and holding horizons. Comparisons include newly entered positions only, even if the baseline signal predates launch; they are parallel observational evidence, not matched-price replay.",
     "smc": {
@@ -5120,8 +5138,8 @@
         "markedCurrentEquity": null,
         "markedReturnPct": null,
         "markedObservation": {
-          "runKey": "mean-reversion-v1|51716593365|1",
-          "observedAt": "2026-12-25T03:25:59.184Z",
+          "runKey": "mean-reversion-v1|51775323783|1",
+          "observedAt": "2026-12-25T11:08:29.685Z",
           "quality": "incomplete_missing_marks",
           "markedEquity": null,
           "totalUnrealizedPnl": null,
@@ -5244,8 +5262,8 @@
         },
         "markedEquitySeries": [
           {
-            "runKey": "mean-reversion-v1|51716593365|1",
-            "observedAt": "2026-12-25T03:25:59.184Z",
+            "runKey": "mean-reversion-v1|51775323783|1",
+            "observedAt": "2026-12-25T11:08:29.685Z",
             "quality": "incomplete_missing_marks",
             "markedEquity": null,
             "totalUnrealizedPnl": null,
@@ -5255,7 +5273,7 @@
             "staleSymbols": []
           }
         ],
-        "markedSeriesCoverageStartAt": "2026-12-25T03:25:59.184Z",
+        "markedSeriesCoverageStartAt": "2026-12-25T11:08:29.685Z",
         "firstCompleteMarkedEquityAt": null,
         "markedObservedMaxDrawdownPct": null,
         "costAccounting": {
