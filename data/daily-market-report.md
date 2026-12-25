@@ -32,7 +32,7 @@
 - **Gold:** bullish continuation above 3731.3 · trend warning near 3701.38 · structure risk below 3632.7.
 - **TSX Composite:** bullish continuation above 35502.8 · trend warning near 34994.52 · structure risk below 35397.4.
 - **Bitcoin:** bullish continuation above 51023.45 · trend warning near 46527.28 · structure risk below 45646.02.
-- **Silver:** bullish continuation above 43.32 · trend warning near 43.31 · structure risk below 42.
+- **Silver:** bullish continuation above 43.32 · trend warning near 43.29 · structure risk below 42.
 
 ## Market detail
 
@@ -70,11 +70,11 @@
 
 ### Silver
 - **State:** Strong Bear / Weakening
-- **Returns:** 1D +3.1% · 5D -1.3% · 20D +6.7% · 60D -28.9%
+- **Returns:** 1D +2.3% · 5D -2.1% · 20D +5.9% · 60D -29.4%
 - **Historical read:** 5 sessions: Supportive · 10: Supportive · 20: Mixed
 - **Framing:** Historical analogs supportive
 - **Outlook:** Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.
-- **Watch next:** bullish continuation above 43.32 · trend warning near 43.31 · structure risk below 42.
+- **Watch next:** bullish continuation above 43.32 · trend warning near 43.29 · structure risk below 42.
 
 ### Bitcoin
 - **State:** Bear / Breakout / Near High
