@@ -1,8 +1,8 @@
 # Trend Breakout V1 — us-75
-Generated: 2026-12-24T23:41:26.887Z; mode: forward_shadow.
+Generated: 2026-12-25T06:45:43.506Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
-Open 32; pending 9; closed 139; lifecycle reviews 27.
-Realized equity $1030.63; marked equity $972.46; mark quality fresh.
+Open 32; pending 9; closed 139; lifecycle reviews 41.
+Realized equity $1030.63; marked equity n/a; mark quality incomplete_missing_marks.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -42,24 +42,24 @@ Realized equity $1030.63; marked equity $972.46; mark quality fresh.
 - MCD: Long open; entry 283.0849914550781; current stop 274.97713361467635; provenance prospective; gap entry_history_unavailable
 - PG: Long open; entry 171.77000427246094; current stop 167.74793570382255; provenance prospective; gap entry_history_unavailable
 - VZ: Long open; entry 47.18000030517578; current stop 45.84557070050921; provenance prospective; gap entry_history_unavailable
-- CRM: Short open; entry 158.84500122070312; current stop 162.62408229282923; provenance prospective; gap none
-- NKE: Short open; entry 33.41999816894531; current stop 33.869502203805105; provenance prospective; gap none
-- META: Long open; entry 710.0850219726562; current stop 697.1982160295759; provenance prospective; gap none
-- AMZN: Long open; entry 268.05999755859375; current stop 262.9903880528041; provenance prospective; gap none
-- TXN: Long open; entry 297.2900085449219; current stop 278.5309055873326; provenance prospective; gap none
-- TSLA: Long open; entry 387.29998779296875; current stop 369.0221056256976; provenance prospective; gap none
-- ABT: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- BLK: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- HON: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- MA: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- MSFT: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- RTX: Long open; entry 209.97999572753906; current stop 203.9487086704799; provenance prospective; gap none
-- UPS: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- V: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- CRM: Short open; entry 158.84500122070312; current stop 162.62408229282923; provenance prospective; gap last_observed_bar_unavailable
+- NKE: Short open; entry 33.41999816894531; current stop 33.869502203805105; provenance prospective; gap last_observed_bar_unavailable
+- META: Long open; entry 710.0850219726562; current stop 697.1982160295759; provenance prospective; gap last_observed_bar_unavailable
+- AMZN: Long open; entry 268.05999755859375; current stop 262.9903880528041; provenance prospective; gap last_observed_bar_unavailable
+- TXN: Long open; entry 297.2900085449219; current stop 278.5309055873326; provenance prospective; gap last_observed_bar_unavailable
+- TSLA: Long open; entry 387.29998779296875; current stop 369.0221056256976; provenance prospective; gap last_observed_bar_unavailable
+- ABT: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
+- BLK: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
+- HON: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
+- MA: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
+- MSFT: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
+- RTX: Long open; entry 209.97999572753906; current stop 203.9487086704799; provenance prospective; gap entry_history_unavailable
+- UPS: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
+- V: Long pending_entry; entry pending; current stop pending; provenance pending; gap signal_history_unavailable
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-24T03:44:06.455Z; stale false.
+SMC ledger as of 2026-12-25T03:25:09.764Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 62; challenger closed 139. No winner is claimed from a small sample.
 
