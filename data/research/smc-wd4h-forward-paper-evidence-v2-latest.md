@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-25T03:16:42.719Z
+Generated: 2026-12-26T03:13:25.077Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -34,7 +34,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 Legacy trades without first-observation provenance: 2.
 Prospective entries: 4; reconstructed entries: 23; pending signals: 1.
-This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnostics: 0.
+This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnostics: 33.
 
 ### Performance by evidence provenance
 
@@ -63,4 +63,36 @@ This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnos
 ## Fetch/data gaps
 
 - No fetch failures this run.
-- No candle/data diagnostics this run.
+- Data diagnostic: {"symbol":"RY.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"TD.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"BMO.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"BNS.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"CM.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"AEM.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"WPM.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"ABX.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"LUN.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"CNQ.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"SU.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"TRP.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"CNR.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"CP.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"SHOP.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"NTR.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"MFC.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"BCE.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"NA.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"SLF.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"POW.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"ENB.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"IMO.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"TOU.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"FNV.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"K.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"FTS.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"EMA.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"WCN.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"CSU.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"ATD.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"MRU.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
+- Data diagnostic: {"symbol":"L.TO","type":"historical_session_tail_absent","date":"2026-12-24","note":"could be shortened session or missing tail; no second 4H bar emitted"}
