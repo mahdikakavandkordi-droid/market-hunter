@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-27T10:38:29.559Z; mode: forward_shadow.
+Generated: 2026-12-27T17:28:52.969Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
-Open 0; pending 1; closed 133; lifecycle reviews 0.
-Realized equity $953.33; marked equity $953.33; mark quality fresh.
+Open 1; pending 0; closed 133; lifecycle reviews 0.
+Realized equity $953.33; marked equity $954.84; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -15,7 +15,7 @@ Realized equity $953.33; marked equity $953.33; mark quality fresh.
 
 ## Positions
 
-- DOGE-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
+- DOGE-USD: Short open; entry 0.04893000051379204; current stop 0.05047857282417161; provenance prospective; gap none
 
 ## Common-window comparison
 
