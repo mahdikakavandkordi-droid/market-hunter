@@ -1,7 +1,7 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-27T02:44:27.114Z; mode: forward_shadow.
+Generated: 2026-12-27T10:38:29.559Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
-Open 0; pending 0; closed 133; lifecycle reviews 0.
+Open 0; pending 1; closed 133; lifecycle reviews 0.
 Realized equity $953.33; marked equity $953.33; mark quality fresh.
 ## Evidence provenance
 
@@ -15,10 +15,11 @@ Realized equity $953.33; marked equity $953.33; mark quality fresh.
 
 ## Positions
 
+- DOGE-USD: Short pending_entry; entry pending; current stop pending; provenance pending; gap none
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-26T05:45:02.150Z; stale true.
+SMC ledger as of 2026-12-27T05:36:13.334Z; stale false.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 79; challenger closed 133. No winner is claimed from a small sample.
 
