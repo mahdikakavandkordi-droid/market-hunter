@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-28T20:16:06.071Z; mode: forward_shadow.
+Generated: 2026-12-29T03:08:56.603Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
 Open 13; pending 0; closed 134; lifecycle reviews 0.
-Realized equity $953.33; marked equity $964.31; mark quality fresh.
+Realized equity $953.33; marked equity $952.61; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
