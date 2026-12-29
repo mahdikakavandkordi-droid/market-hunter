@@ -1,8 +1,8 @@
 # Trend Breakout V1 — tsx-extra
-Generated: 2026-12-29T11:29:37.811Z; mode: forward_shadow.
+Generated: 2026-12-29T19:00:31.550Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 37; failed fetch/review symbols 1.
-Open 8; pending 4; closed 96; lifecycle reviews 0.
-Realized equity $1025.63; marked equity $1047.67; mark quality stale_marks.
+Open 8; pending 4; closed 96; lifecycle reviews 10.
+Realized equity $1025.63; marked equity $1047.43; mark quality stale_marks.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -16,17 +16,17 @@ Realized equity $1025.63; marked equity $1047.67; mark quality stale_marks.
 ## Positions
 
 - BIP-UN.TO: Long open; entry 53.189998626708984; current stop 58.20571218218122; provenance prospective; gap none
-- STN.TO: Long open; entry 124.27999877929688; current stop 127.61428560529437; provenance prospective; gap none
+- STN.TO: Long open; entry 124.27999877929688; current stop 127.61428560529437; provenance prospective; gap holding_path_gap
 - BEP-UN.TO: Long open; entry 48.18000030517578; current stop 49.76785523550851; provenance prospective; gap none
-- RCI-B.TO: Long open; entry 51.36000061035156; current stop 53.6457143511091; provenance prospective; gap none
-- AGI.TO: Short open; entry 39.720001220703125; current stop 41.02071489606585; provenance prospective; gap none
-- PAAS.TO: Short open; entry 48.650001525878906; current stop 50.147143500191824; provenance prospective; gap none
-- IFC.TO: Long open; entry 284.70001220703125; current stop 276.6614423479353; provenance prospective; gap none
-- TECK-B.TO: Short open; entry 70.18000030517578; current stop 72.66642216273716; provenance prospective; gap none
-- BN.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- GWO.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- KEY.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
-- PPL.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- RCI-B.TO: Long open; entry 51.36000061035156; current stop 53.6457143511091; provenance prospective; gap holding_path_gap
+- AGI.TO: Short open; entry 39.720001220703125; current stop 41.02071489606585; provenance prospective; gap holding_path_gap
+- PAAS.TO: Short open; entry 48.650001525878906; current stop 50.147143500191824; provenance prospective; gap holding_path_gap
+- IFC.TO: Long open; entry 284.70001220703125; current stop 276.6614423479353; provenance prospective; gap holding_path_gap
+- TECK-B.TO: Short open; entry 70.18000030517578; current stop 72.66642216273716; provenance prospective; gap holding_path_gap
+- BN.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap entry_gap
+- GWO.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap entry_gap
+- KEY.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap entry_gap
+- PPL.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap entry_gap
 
 ## Common-window comparison
 

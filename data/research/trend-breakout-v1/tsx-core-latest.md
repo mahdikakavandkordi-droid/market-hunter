@@ -1,8 +1,8 @@
 # Trend Breakout V1 — tsx-core
-Generated: 2026-12-29T11:29:37.811Z; mode: forward_shadow.
+Generated: 2026-12-29T19:00:31.550Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 33; failed fetch/review symbols 0.
-Open 8; pending 1; closed 89; lifecycle reviews 0.
-Realized equity $931.48; marked equity $939.32; mark quality fresh.
+Open 8; pending 1; closed 89; lifecycle reviews 9.
+Realized equity $931.48; marked equity $942.43; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -15,15 +15,15 @@ Realized equity $931.48; marked equity $939.32; mark quality fresh.
 
 ## Positions
 
-- SHOP.TO: Long open; entry 211; current stop 235.43036542619978; provenance prospective; gap none
-- BMO.TO: Short open; entry 216.47999572753906; current stop 214.0432139805385; provenance prospective; gap none
-- K.TO: Short open; entry 26.5; current stop 27.338927813938685; provenance prospective; gap none
-- AEM.TO: Short open; entry 240.25; current stop 251.63535635811942; provenance prospective; gap none
-- BCE.TO: Short open; entry 29.559999465942383; current stop 30.253570284162247; provenance prospective; gap none
-- TRP.TO: Long open; entry 97.43000030517578; current stop 95.6046393258231; provenance prospective; gap none
-- ATD.TO: Long open; entry 87.87999725341797; current stop 85.49571446010044; provenance prospective; gap none
-- CP.TO: Long open; entry 133.19000244140625; current stop 130.55714525495256; provenance prospective; gap none
-- POW.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap none
+- SHOP.TO: Long open; entry 211; current stop 235.43036542619978; provenance prospective; gap holding_path_gap
+- BMO.TO: Short open; entry 216.47999572753906; current stop 214.0432139805385; provenance prospective; gap holding_path_gap
+- K.TO: Short open; entry 26.5; current stop 27.338927813938685; provenance prospective; gap holding_path_gap
+- AEM.TO: Short open; entry 240.25; current stop 251.63535635811942; provenance prospective; gap holding_path_gap
+- BCE.TO: Short open; entry 29.559999465942383; current stop 30.253570284162247; provenance prospective; gap holding_path_gap
+- TRP.TO: Long open; entry 97.43000030517578; current stop 95.6046393258231; provenance prospective; gap holding_path_gap
+- ATD.TO: Long open; entry 87.87999725341797; current stop 85.49571446010044; provenance prospective; gap holding_path_gap
+- CP.TO: Long open; entry 133.19000244140625; current stop 130.55714525495256; provenance prospective; gap holding_path_gap
+- POW.TO: Long pending_entry; entry pending; current stop pending; provenance pending; gap entry_gap
 
 ## Common-window comparison
 

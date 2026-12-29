@@ -1,8 +1,8 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-29T11:29:37.811Z; mode: forward_shadow.
+Generated: 2026-12-29T19:00:31.550Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
 Open 10; pending 0; closed 137; lifecycle reviews 0.
-Realized equity $945.47; marked equity $954.19; mark quality fresh.
+Realized equity $945.47; marked equity $960.38; mark quality fresh.
 ## Evidence provenance
 
 | Group | Closed | Avg R after cost | PF after cost |
@@ -15,7 +15,7 @@ Realized equity $945.47; marked equity $954.19; mark quality fresh.
 
 ## Positions
 
-- DOGE-USD: Short open; entry 0.04893000051379204; current stop 0.049100715933101516; provenance prospective; gap none
+- DOGE-USD: Short open; entry 0.04893000051379204; current stop 0.048679285549691746; provenance prospective; gap none
 - ADA-USD: Short open; entry 0.12310999631881714; current stop 0.12721999628203257; provenance prospective; gap none
 - AVAX-USD: Short open; entry 5.546000003814697; current stop 5.719428403036935; provenance prospective; gap none
 - BNB-USD: Short open; entry 454.5299987792969; current stop 465.6371547154018; provenance prospective; gap none
@@ -24,11 +24,11 @@ Realized equity $945.47; marked equity $954.19; mark quality fresh.
 - LTC-USD: Short open; entry 40.49399948120117; current stop 41.21092632838658; provenance prospective; gap none
 - SHIB-USD: Short open; entry 0.0000030500000320898835; current stop 0.0000031457142475639036; provenance prospective; gap none
 - XLM-USD: Short open; entry 0.10968399792909622; current stop 0.11272014038903373; provenance prospective; gap none
-- XRP-USD: Short open; entry 0.7648000121116638; current stop 0.7862000124795097; provenance prospective; gap none
+- XRP-USD: Short open; entry 0.7648000121116638; current stop 0.785914306129728; provenance prospective; gap none
 
 ## Common-window comparison
 
-SMC ledger as of 2026-12-29T06:59:03.848Z; stale false.
+SMC ledger as of 2026-12-29T06:59:03.848Z; stale true.
 New entries in the common forward window only; existing SMC positions before launch are excluded. SMC source prices are independently observed, not a shared historical price replay. Costs: same 0.05R assumption, different disclosed gap-fill rules.
 SMC closed 83; challenger closed 137. No winner is claimed from a small sample.
 
