@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-29T04:47:28.417Z
+Generated: 2026-12-30T03:36:23.645Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -9,16 +9,16 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 
 | Metric | Raw | +0.03R cost | +0.05R cost |
 |---|---:|---:|---:|
-| Closed trades | 28 | 28 | 28 |
-| Win rate | 46.4% | 46.4% | 42.9% |
-| PF | 0.761 | 0.698 | 0.659 |
-| Avg R | -0.095 | -0.125 | -0.145 |
+| Closed trades | 29 | 29 | 29 |
+| Win rate | 48.3% | 48.3% | 44.8% |
+| PF | 0.940 | 0.868 | 0.822 |
+| Avg R | -0.023 | -0.053 | -0.073 |
 
 ## $1,000 paper account — realized vs marked
 
-Realized-only equity: $972.26; realized return: -2.8%.
-Marked equity: $974.53; marked return: -2.5%; mark quality: fresh.
-Unrealized P/L: $2.27.
+Realized-only equity: $983.77; realized return: -1.6%.
+Marked equity: $987.68; marked return: -1.2%; mark quality: fresh.
+Unrealized P/L: $3.91.
 Realized-event max drawdown: -5.0%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,12 +28,12 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| POW.TO | Long | 96.160 | 97.060 | 2026-12-24T18:30:00.000Z | fresh | $2.27 |
+| POW.TO | Long | 96.160 | 97.690 | 2026-12-29T21:30:00.000Z | fresh | $3.91 |
 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 4; reconstructed entries: 23; pending signals: 1.
+Prospective entries: 4; reconstructed entries: 24; pending signals: 1.
 This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnostics: 33.
 
 ### Performance by evidence provenance
@@ -41,7 +41,7 @@ This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnos
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
 | prospective | 3 | 33.3% | -0.321 | 0.451 |
-| reconstructed | 23 | 47.8% | -0.174 | 0.561 |
+| reconstructed | 24 | 50.0% | -0.086 | 0.775 |
 | legacy unprovenanced | 2 | 50.0% | 0.450 | 1.857 |
 
 ## Momentum shadow (observational only)
@@ -49,7 +49,7 @@ This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnos
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
 | high | 9 | 33.3% | -0.199 | 0.615 |
-| medium | 12 | 50.0% | -0.136 | 0.606 |
+| medium | 13 | 53.8% | 0.025 | 1.078 |
 | low | 7 | 57.1% | -0.093 | 0.793 |
 | unavailable | 0 | n/a | n/a | n/a |
 
