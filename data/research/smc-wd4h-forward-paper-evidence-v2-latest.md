@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-30T03:36:23.645Z
+Generated: 2026-12-31T03:46:57.276Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -17,8 +17,8 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $983.77; realized return: -1.6%.
-Marked equity: $987.68; marked return: -1.2%; mark quality: fresh.
-Unrealized P/L: $3.91.
+Marked equity: $986.45; marked return: -1.4%; mark quality: fresh.
+Unrealized P/L: $2.69.
 Realized-event max drawdown: -5.0%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,13 +28,13 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| POW.TO | Long | 96.160 | 97.690 | 2026-12-29T21:30:00.000Z | fresh | $3.91 |
+| POW.TO | Long | 96.160 | 97.210 | 2026-12-30T21:30:00.000Z | fresh | $2.69 |
 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 4; reconstructed entries: 24; pending signals: 1.
-This run discrepancies: 5; prior records not re-observed: 4; candle/data diagnostics: 33.
+Prospective entries: 4; reconstructed entries: 24; pending signals: 2.
+This run discrepancies: 19; prior records not re-observed: 7; candle/data diagnostics: 33.
 
 ### Performance by evidence provenance
 
