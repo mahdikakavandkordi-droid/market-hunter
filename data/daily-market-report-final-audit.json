@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:19:30.125Z",
+  "generatedAt": "2026-12-31T07:58:48.736Z",
   "status": "PASS",
   "decision": "Daily Market Report v0.2 is defensible for research use: deterministic summary from frozen Market Pulse evidence, explicit mixed timestamps, 7-market coverage, cross-market divergences, scenario watch levels, horizon evidence metadata, Hunter context, JSON + Markdown outputs, and Home rendering.",
   "checks": [
@@ -40,31 +40,17 @@
       "pass": true,
       "detail": [
         {
-          "market": "BTC",
-          "name": "Bitcoin",
-          "regime": "Bear",
-          "condition": "Weakening",
-          "text": "Bitcoin: bullish continuation above 48661.1 · trend warning near 47069.3 · structure risk below 45646.02.",
-          "levels": {
-            "support": 45646.02,
-            "resistance": 48661.1,
-            "bullishTrigger": 48661.1,
-            "warningLevel": 47069.3,
-            "bearishTrigger": 45646.02
-          }
-        },
-        {
           "market": "ETH",
           "name": "Ethereum",
           "regime": "Bear",
-          "condition": "Weakening",
-          "text": "Ethereum: bullish continuation above 1539.9 · trend warning near 1498.34 · structure risk below 1447.15.",
+          "condition": "Breakout / Near High",
+          "text": "Ethereum: bullish continuation above 1623.67 · trend warning near 1505.66 · structure risk below 1538.6.",
           "levels": {
-            "support": 1447.15,
-            "resistance": 1539.9,
-            "bullishTrigger": 1539.9,
-            "warningLevel": 1498.34,
-            "bearishTrigger": 1447.15
+            "support": 1538.6,
+            "resistance": 1623.67,
+            "bullishTrigger": 1623.67,
+            "warningLevel": 1505.66,
+            "bearishTrigger": 1538.6
           }
         },
         {
@@ -79,6 +65,20 @@
             "bullishTrigger": 3677.6,
             "warningLevel": 3694.47,
             "bearishTrigger": 3502.9
+          }
+        },
+        {
+          "market": "BTC",
+          "name": "Bitcoin",
+          "regime": "Bear",
+          "condition": "Breakout / Near High",
+          "text": "Bitcoin: bullish continuation above 50651.16 · trend warning near 47222.38 · structure risk below 45646.02.",
+          "levels": {
+            "support": 45646.02,
+            "resistance": 50651.16,
+            "bullishTrigger": 50651.16,
+            "warningLevel": 47222.38,
+            "bearishTrigger": 45646.02
           }
         },
         {
@@ -125,13 +125,13 @@
             "NASDAQ100": "2026-12-30",
             "GOLD": "2026-12-29",
             "SILVER": "2026-12-29",
-            "BTC": "2026-12-29",
-            "ETH": "2026-12-29"
+            "BTC": "2026-12-30",
+            "ETH": "2026-12-30"
           }
         },
         "summary": [
-          "Current cross-market assessment is incomplete; some inputs require an update. Precious metals are currently in a weakening short-term phase.",
-          "Completed-session dates differ by instrument: TSX 2026-12-30 · SP500 2026-12-30 · NASDAQ100 2026-12-30 · GOLD 2026-12-29 · SILVER 2026-12-29 · BTC 2026-12-29 · ETH 2026-12-29.",
+          "Mixed cross-market environment. Precious metals are currently in a weakening short-term phase.",
+          "Completed-session dates differ by instrument: TSX 2026-12-30 · SP500 2026-12-30 · NASDAQ100 2026-12-30 · GOLD 2026-12-29 · SILVER 2026-12-29 · BTC 2026-12-30 · ETH 2026-12-30.",
           "The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets."
         ]
       }
@@ -140,9 +140,9 @@
       "name": "highest_attention_present",
       "pass": true,
       "detail": [
-        "BTC",
         "ETH",
         "GOLD",
+        "BTC",
         "SP500"
       ]
     },
@@ -229,16 +229,16 @@
       "name": "pulse_report_not_older_than_source",
       "pass": true,
       "detail": {
-        "pulseGeneratedAt": "2026-12-31T06:19:30.032Z",
-        "sourceGeneratedAt": "2026-12-31T06:19:29.961Z"
+        "pulseGeneratedAt": "2026-12-31T07:58:48.664Z",
+        "sourceGeneratedAt": "2026-12-31T07:58:48.607Z"
       }
     },
     {
       "name": "daily_report_not_older_than_inputs",
       "pass": true,
       "detail": {
-        "dailyGeneratedAt": "2026-12-31T06:19:30.081Z",
-        "pulseGeneratedAt": "2026-12-31T06:19:30.032Z",
+        "dailyGeneratedAt": "2026-12-31T07:58:48.701Z",
+        "pulseGeneratedAt": "2026-12-31T07:58:48.664Z",
         "hunterGeneratedAt": "2026-12-31T01:49:10.928Z"
       }
     },
@@ -797,7 +797,7 @@
       "pass": true,
       "detail": {
         "regime": "Bear",
-        "condition": "Weakening"
+        "condition": "Breakout / Near High"
       }
     },
     {
@@ -808,12 +808,12 @@
     {
       "name": "BTC_outlook_present",
       "pass": true,
-      "detail": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels."
+      "detail": "Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast."
     },
     {
       "name": "BTC_watch_next_present",
       "pass": true,
-      "detail": "bullish continuation above 48661.1 · trend warning near 47069.3 · structure risk below 45646.02."
+      "detail": "bullish continuation above 50651.16 · trend warning near 47222.38 · structure risk below 45646.02."
     },
     {
       "name": "BTC_evidence_5_10_20",
@@ -828,39 +828,39 @@
           "High"
         ],
         "analogLevels": [
-          "Exact State",
-          "Exact State",
-          "Exact State"
+          "Regime",
+          "Regime",
+          "Regime"
         ],
         "horizons": {
           "5": {
             "tone": "Mixed",
             "label": "Mixed / Near Baseline",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 298,
-              "recent": 90
+              "overall": 649,
+              "recent": 195
             }
           },
           "10": {
             "tone": "Cautious",
             "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 298,
-              "recent": 90
+              "overall": 649,
+              "recent": 195
             }
           },
           "20": {
             "tone": "Cautious",
             "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 298,
-              "recent": 90
+              "overall": 649,
+              "recent": 195
             }
           }
         }
@@ -874,30 +874,30 @@
           "tone": "Mixed",
           "label": "Mixed / Near Baseline",
           "confidence": "High",
-          "analogLevel": "Exact State",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 298,
-            "recent": 90
+            "overall": 649,
+            "recent": 195
           }
         },
         "10": {
           "tone": "Cautious",
           "label": "Historically Weaker",
           "confidence": "High",
-          "analogLevel": "Exact State",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 298,
-            "recent": 90
+            "overall": 649,
+            "recent": 195
           }
         },
         "20": {
           "tone": "Cautious",
           "label": "Historically Weaker",
           "confidence": "High",
-          "analogLevel": "Exact State",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 298,
-            "recent": 90
+            "overall": 649,
+            "recent": 195
           }
         }
       }
@@ -907,7 +907,7 @@
       "pass": true,
       "detail": {
         "regime": "Bear",
-        "condition": "Weakening"
+        "condition": "Breakout / Near High"
       }
     },
     {
@@ -918,12 +918,12 @@
     {
       "name": "ETH_outlook_present",
       "pass": true,
-      "detail": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels."
+      "detail": "Current analogs have historically underperformed this market's baseline across the tested horizons."
     },
     {
       "name": "ETH_watch_next_present",
       "pass": true,
-      "detail": "bullish continuation above 1539.9 · trend warning near 1498.34 · structure risk below 1447.15."
+      "detail": "bullish continuation above 1623.67 · trend warning near 1505.66 · structure risk below 1538.6."
     },
     {
       "name": "ETH_evidence_5_10_20",
@@ -931,46 +931,46 @@
       "detail": {
         "sessions5": "Cautious",
         "sessions10": "Cautious",
-        "sessions20": "Mixed",
+        "sessions20": "Cautious",
         "confidence": [
           "High",
           "High",
           "High"
         ],
         "analogLevels": [
-          "Exact State",
-          "Exact State",
-          "Exact State"
+          "Regime",
+          "Regime",
+          "Regime"
         ],
         "horizons": {
           "5": {
             "tone": "Cautious",
             "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 208,
-              "recent": 63
+              "overall": 516,
+              "recent": 155
             }
           },
           "10": {
             "tone": "Cautious",
             "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 208,
-              "recent": 63
+              "overall": 516,
+              "recent": 155
             }
           },
           "20": {
-            "tone": "Mixed",
-            "label": "Mixed / Near Baseline",
+            "tone": "Cautious",
+            "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Exact State",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 208,
-              "recent": 63
+              "overall": 516,
+              "recent": 155
             }
           }
         }
@@ -984,30 +984,30 @@
           "tone": "Cautious",
           "label": "Historically Weaker",
           "confidence": "High",
-          "analogLevel": "Exact State",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 208,
-            "recent": 63
+            "overall": 516,
+            "recent": 155
           }
         },
         "10": {
           "tone": "Cautious",
           "label": "Historically Weaker",
           "confidence": "High",
-          "analogLevel": "Exact State",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 208,
-            "recent": 63
+            "overall": 516,
+            "recent": 155
           }
         },
         "20": {
-          "tone": "Mixed",
-          "label": "Mixed / Near Baseline",
+          "tone": "Cautious",
+          "label": "Historically Weaker",
           "confidence": "High",
-          "analogLevel": "Exact State",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 208,
-            "recent": 63
+            "overall": 516,
+            "recent": 155
           }
         }
       }
