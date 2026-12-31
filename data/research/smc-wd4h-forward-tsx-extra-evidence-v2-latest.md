@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-30T03:46:03.002Z; forward start: 2026-10-01; universe: 37.
+Generated: 2026-12-31T03:54:34.724Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1038.07; return 3.8%; realized-event max DD -3.0%.
-Marked equity $1045.19; return 4.5%; observed marked max DD -3.2%; quality fresh.
+Marked equity $1041.32; return 4.1%; observed marked max DD -3.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:45.085Z; first complete marked-equity observation 2026-10-04T14:55:45.085Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,13 +23,13 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| STN.TO | Long | 130.500 | 131.920 | fresh | $2.79 |
-| BAM.TO | Long | 74.270 | 75.500 | fresh | $4.32 |
+| STN.TO | Long | 130.500 | 131.670 | fresh | $2.30 |
+| BAM.TO | Long | 74.270 | 74.540 | fresh | $0.95 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 2; prospective 7; reconstructed 35; pending 3.
-This run discrepancies 8; prior not re-observed 8; candle/data diagnostics 35.
+Legacy provenance unknown 2; prospective 7; reconstructed 35; pending 5.
+This run discrepancies 18; prior not re-observed 9; candle/data diagnostics 35.
 
 ### Performance by evidence provenance
 
