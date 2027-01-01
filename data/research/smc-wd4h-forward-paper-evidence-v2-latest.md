@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward Paper — Corrected Evidence v2
 
-Generated: 2026-12-31T03:46:57.276Z
+Generated: 2027-01-01T03:53:54.963Z
 
 Frozen strategy rules are unchanged. This v2 changes evidence integrity, candle completion/timing, and account valuation only.
 The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
@@ -17,8 +17,8 @@ The pre-audit v1 snapshot remains preserved at research commit 1523e4adde5f3be5f
 ## $1,000 paper account — realized vs marked
 
 Realized-only equity: $983.77; realized return: -1.6%.
-Marked equity: $986.45; marked return: -1.4%; mark quality: fresh.
-Unrealized P/L: $2.69.
+Marked equity: $982.69; marked return: -1.7%; mark quality: fresh.
+Unrealized P/L: $-1.08.
 Realized-event max drawdown: -5.0%; observed marked max drawdown: -5.1%.
 Marked-equity observation coverage starts: 2026-10-04T14:55:43.524Z; first complete marked-equity observation: 2026-10-04T14:55:43.524Z; this is not historical intraday drawdown coverage.
 Missing/invalid marks: none; stale marks: none.
@@ -28,13 +28,15 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---|---:|
-| POW.TO | Long | 96.160 | 97.210 | 2026-12-30T21:30:00.000Z | fresh | $2.69 |
+| POW.TO | Long | 96.160 | 95.000 | 2026-12-31T21:30:00.000Z | fresh | $-2.97 |
+| AEM.TO | Short | 241.930 | 239.860 | 2026-12-31T21:30:00.000Z | fresh | $2.10 |
+| CM.TO | Short | 148.340 | 148.470 | 2026-12-31T21:30:00.000Z | fresh | $-0.22 |
 
 ## Evidence integrity
 
 Legacy trades without first-observation provenance: 2.
-Prospective entries: 4; reconstructed entries: 24; pending signals: 2.
-This run discrepancies: 19; prior records not re-observed: 7; candle/data diagnostics: 33.
+Prospective entries: 5; reconstructed entries: 25; pending signals: 1.
+This run discrepancies: 9; prior records not re-observed: 10; candle/data diagnostics: 33.
 
 ### Performance by evidence provenance
 
