@@ -1,7 +1,7 @@
 {
   "version": "market-pulse-report-v0.3-2026-09-26",
   "sourceVersion": "market-pulse-v0.1-2026-09-26",
-  "generatedAt": "2026-12-31T23:44:56.899Z",
+  "generatedAt": "2027-01-01T01:58:50.883Z",
   "status": "research",
   "analogPolicy": {
     "exactMinimum": {
@@ -30,12 +30,12 @@
   },
   "note": "Scenario framing is empirical and descriptive. It is not a price target or buy/sell signal. Historical analog confidence automatically falls back to broader families when exact-state samples are sparse, while weak exact-state evidence is retained as a secondary caution.",
   "crossMarketRead": {
-    "headline": "Mixed cross-market environment. Precious metals are currently in a weakening short-term phase.",
+    "headline": "Current cross-market assessment is incomplete; some inputs require an update. Precious metals are currently in a weakening short-term phase.",
     "groups": [
       {
         "label": "Equities",
-        "state": "Mixed",
-        "detail": "Signals are mixed across the tracked markets."
+        "state": "Weakening",
+        "detail": "Most tracked markets in this group show weakening short-term conditions."
       },
       {
         "label": "Metals",
@@ -44,15 +44,20 @@
       },
       {
         "label": "Crypto",
-        "state": "Mixed",
-        "detail": "Signals are mixed across the tracked markets."
+        "state": "Update required",
+        "detail": "Current assessment unavailable; one or more completed-session inputs are not verified fresh."
       }
     ]
   },
   "freshness": {
-    "attemptedAt": "2026-12-31T23:44:56.612Z",
-    "mode": "targeted",
+    "attemptedAt": "2027-01-01T01:58:12.984Z",
+    "mode": "full",
     "targetKeys": [
+      "TSX",
+      "SP500",
+      "NASDAQ100",
+      "GOLD",
+      "SILVER",
       "BTC",
       "ETH"
     ],
@@ -64,18 +69,18 @@
       "name": "TSX Composite",
       "symbol": "^GSPTSE",
       "group": "Equity Index",
-      "asOf": "2026-12-30",
-      "price": 35318.87,
+      "asOf": "2026-12-31",
+      "price": 35173.12,
       "freshness": {
         "status": "fresh",
-        "latestCompletedSession": "2026-12-30",
-        "expectedCompletedSession": "2026-12-30",
+        "latestCompletedSession": "2026-12-31",
+        "expectedCompletedSession": "2026-12-31",
         "partialBarExcluded": false,
-        "assessedAt": "2026-12-31T01:48:39.911Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
       "regime": "Mixed",
       "condition": "Positive Momentum",
-      "whatHappened": "TSX Composite: 1D -0.6%, 5D +1%, 20D +1.1%, 60D -0.5%.",
+      "whatHappened": "TSX Composite: 1D -0.4%, 5D +0.6%, 20D +0.5%, 60D -1%.",
       "whereWeAre": "Mixed / Positive Momentum · Daily Mixed · Weekly Mixed · Structure improving.",
       "historicalAnalog": {
         "5": {
@@ -183,7 +188,7 @@
           },
           "baselineOverall": {
             "n": 2269,
-            "mean": 0.4,
+            "mean": 0.39,
             "median": 0.63,
             "positiveRate": 62.6,
             "avgMAE": -1.35,
@@ -193,9 +198,9 @@
           },
           "baselineRecent": {
             "n": 681,
-            "mean": 0.72,
-            "median": 0.97,
-            "positiveRate": 68.1,
+            "mean": 0.71,
+            "median": 0.95,
+            "positiveRate": 68,
             "avgMAE": -1.12,
             "avgMFE": 1.76,
             "hitPlus5": 2.3,
@@ -203,14 +208,14 @@
           },
           "lift": {
             "overall": {
-              "meanLift": 0.46,
+              "meanLift": 0.47,
               "positiveRateLift": 10.2,
               "maeDelta": 0.31,
               "mfeDelta": 0.33
             },
             "recent": {
-              "meanLift": 0.05,
-              "positiveRateLift": 5.8,
+              "meanLift": 0.06,
+              "positiveRateLift": 5.9,
               "maeDelta": -0.15,
               "mfeDelta": 0.3
             }
@@ -258,7 +263,7 @@
           "baselineOverall": {
             "n": 2269,
             "mean": 0.79,
-            "median": 1.27,
+            "median": 1.26,
             "positiveRate": 65.7,
             "avgMAE": -2.19,
             "avgMFE": 2.59,
@@ -269,8 +274,8 @@
             "n": 681,
             "mean": 1.41,
             "median": 1.84,
-            "positiveRate": 70.9,
-            "avgMAE": -1.75,
+            "positiveRate": 71.1,
+            "avgMAE": -1.76,
             "avgMFE": 2.83,
             "hitPlus5": 13.1,
             "hitMinus5": 9.3
@@ -284,8 +289,8 @@
             },
             "recent": {
               "meanLift": -0.24,
-              "positiveRateLift": -4.2,
-              "maeDelta": -0.33,
+              "positiveRateLift": -4.4,
+              "maeDelta": -0.32,
               "mfeDelta": 0.26
             }
           },
@@ -302,13 +307,13 @@
         }
       },
       "outlook": "Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast.",
-      "watchNext": "bullish continuation above 35502.8 · trend warning near 35047.59 · structure risk below 35243.3.",
+      "watchNext": "bullish continuation above 35502.8 · trend warning near 35056.66 · structure risk below 34960.3.",
       "levels": {
-        "support": 35243.3,
+        "support": 34960.3,
         "resistance": 35502.8,
         "bullishTrigger": 35502.8,
-        "warningLevel": 35047.59,
-        "bearishTrigger": 35243.3
+        "warningLevel": 35056.66,
+        "bearishTrigger": 34960.3
       },
       "current": {
         "key": "TSX",
@@ -316,30 +321,30 @@
         "name": "TSX Composite",
         "group": "Equity Index",
         "version": "market-pulse-v0.1-2026-09-26",
-        "asOf": "2026-12-30",
+        "asOf": "2026-12-31",
         "currency": "CAD",
         "exchange": "TSI",
-        "price": 35318.87,
+        "price": 35173.12,
         "returns": {
-          "d1": -0.6,
-          "d5": 1.04,
-          "d20": 1.05,
-          "d60": -0.52,
-          "d120": 1.1
+          "d1": -0.41,
+          "d5": 0.63,
+          "d20": 0.52,
+          "d60": -0.97,
+          "d120": -0.08
         },
         "trend": {
           "daily": "Mixed",
           "weekly": "Mixed",
-          "ma20": 35047.59,
-          "ma50": 35300.26,
-          "ma200": 34982.45,
-          "dist20": 0.77,
-          "dist50": 0.05,
-          "dist200": 0.96
+          "ma20": 35056.66,
+          "ma50": 35281.57,
+          "ma200": 34993.93,
+          "dist20": 0.33,
+          "dist50": -0.31,
+          "dist200": 0.51
         },
         "momentum": {
-          "rsi14": 54.1,
-          "momentumShift": -0.6,
+          "rsi14": 51.6,
+          "momentumShift": -1.5,
           "atr14Pct": 1.1
         },
         "structure": {
@@ -352,18 +357,18 @@
           "localLow": 33899.4
         },
         "range": {
-          "pullback20": -1.01,
-          "pullback60": -3.09,
-          "pullback252": -4.43,
-          "rebound20": 3.21,
-          "rebound60": 6.41
+          "pullback20": -1.42,
+          "pullback60": -3.49,
+          "pullback252": -4.83,
+          "rebound20": 2.78,
+          "rebound60": 5.98
         },
         "levels": {
-          "support": 35243.3,
+          "support": 34960.3,
           "resistance": 35502.8,
           "bullishTrigger": 35502.8,
-          "warningLevel": 35047.59,
-          "bearishTrigger": 35243.3
+          "warningLevel": 35056.66,
+          "bearishTrigger": 34960.3
         },
         "descriptiveState": {
           "state": "Trend Weakening",
@@ -371,16 +376,16 @@
           "regime": "Mixed",
           "condition": "Positive Momentum",
           "reasons": [
-            "20D +1.1%",
+            "20D +0.5%",
             "Swing structure improving"
           ]
         },
         "freshness": {
           "status": "fresh",
-          "latestCompletedSession": "2026-12-30",
-          "expectedCompletedSession": "2026-12-30",
+          "latestCompletedSession": "2026-12-31",
+          "expectedCompletedSession": "2026-12-31",
           "partialBarExcluded": false,
-          "assessedAt": "2026-12-31T01:48:39.911Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     },
@@ -389,51 +394,51 @@
       "name": "S&P 500",
       "symbol": "^GSPC",
       "group": "Equity Index",
-      "asOf": "2026-12-30",
-      "price": 7331.44,
+      "asOf": "2026-12-31",
+      "price": 7265.61,
       "freshness": {
         "status": "fresh",
-        "latestCompletedSession": "2026-12-30",
-        "expectedCompletedSession": "2026-12-30",
+        "latestCompletedSession": "2026-12-31",
+        "expectedCompletedSession": "2026-12-31",
         "partialBarExcluded": false,
-        "assessedAt": "2026-12-31T01:48:39.911Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
-      "regime": "Mixed",
-      "condition": "Range / Mixed",
-      "whatHappened": "S&P 500: 1D -0.8%, 5D +0.2%, 20D -1%, 60D -5.7%.",
-      "whereWeAre": "Mixed / Range / Mixed · Daily Mixed · Weekly Mixed · Structure improving.",
+      "regime": "Bear",
+      "condition": "Weakening",
+      "whatHappened": "S&P 500: 1D -0.9%, 5D -1.5%, 20D -1.8%, 60D -7.1%.",
+      "whereWeAre": "Bear / Weakening · Daily Mixed · Weekly Down · Structure improving.",
       "historicalAnalog": {
         "5": {
-          "label": "Mixed / Near Baseline",
-          "analogLevel": "State Family",
-          "analogKey": "Mixed | Weak / Range",
-          "confidence": "High",
+          "label": "Historically Favorable",
+          "analogLevel": "Exact State",
+          "analogKey": "Bear | Weakening",
+          "confidence": "Moderate",
           "sample": {
-            "overall": 329,
-            "recent": 99
+            "overall": 105,
+            "recent": 32
           },
           "stateOverall": {
-            "n": 329,
-            "mean": 0.41,
-            "median": null,
-            "positiveRate": 58.6,
-            "avgMAE": -1.09,
-            "avgMFE": 1.6,
-            "hitPlus5": 4.6,
-            "hitMinus5": 4.2
+            "n": 105,
+            "mean": 0.54,
+            "median": 1.21,
+            "positiveRate": 61,
+            "avgMAE": -2.2,
+            "avgMFE": 2.6,
+            "hitPlus5": 17.1,
+            "hitMinus5": 15.2
           },
           "stateRecent": {
-            "n": 99,
-            "mean": 0.59,
-            "median": null,
-            "positiveRate": 57.6,
-            "avgMAE": -0.95,
-            "avgMFE": 1.62,
-            "hitPlus5": 3,
-            "hitMinus5": 1
+            "n": 32,
+            "mean": 0.45,
+            "median": 1.22,
+            "positiveRate": 59.4,
+            "avgMAE": -2.38,
+            "avgMFE": 2.31,
+            "hitPlus5": 15.6,
+            "hitMinus5": 21.9
           },
           "baselineOverall": {
-            "n": 2272,
+            "n": 2273,
             "mean": 0.26,
             "median": 0.47,
             "positiveRate": 60.1,
@@ -444,9 +449,9 @@
           },
           "baselineRecent": {
             "n": 682,
-            "mean": 0.28,
-            "median": 0.36,
-            "positiveRate": 57.9,
+            "mean": 0.27,
+            "median": 0.35,
+            "positiveRate": 57.8,
             "avgMAE": -0.85,
             "avgMFE": 1.08,
             "hitPlus5": 1.5,
@@ -454,63 +459,54 @@
           },
           "lift": {
             "overall": {
-              "meanLift": 0.15,
-              "positiveRateLift": -1.5,
-              "maeDelta": -0.12,
-              "mfeDelta": 0.39
+              "meanLift": 0.28,
+              "positiveRateLift": 0.9,
+              "maeDelta": -1.23,
+              "mfeDelta": 1.39
             },
             "recent": {
-              "meanLift": 0.31,
-              "positiveRateLift": -0.3,
-              "maeDelta": -0.1,
-              "mfeDelta": 0.54
+              "meanLift": 0.18,
+              "positiveRateLift": 1.6,
+              "maeDelta": -1.53,
+              "mfeDelta": 1.23
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 30,
-              "recent": 9
-            },
-            "recentMeanGap": -1.73,
-            "recentPositiveRateGap": -24.3,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         },
         "10": {
-          "label": "Historically Weaker",
-          "analogLevel": "State Family",
-          "analogKey": "Mixed | Weak / Range",
-          "confidence": "High",
+          "label": "Historically Favorable",
+          "analogLevel": "Exact State",
+          "analogKey": "Bear | Weakening",
+          "confidence": "Moderate",
           "sample": {
-            "overall": 329,
-            "recent": 99
+            "overall": 105,
+            "recent": 32
           },
           "stateOverall": {
-            "n": 329,
-            "mean": 0.45,
-            "median": null,
-            "positiveRate": 59,
-            "avgMAE": -2.02,
-            "avgMFE": 2.39,
-            "hitPlus5": 10.7,
-            "hitMinus5": 13.7
+            "n": 105,
+            "mean": 1.47,
+            "median": 2.02,
+            "positiveRate": 69.5,
+            "avgMAE": -3.18,
+            "avgMFE": 4.08,
+            "hitPlus5": 38.1,
+            "hitMinus5": 23.8
           },
           "stateRecent": {
-            "n": 99,
-            "mean": 0.31,
-            "median": null,
-            "positiveRate": 55.6,
-            "avgMAE": -1.88,
-            "avgMFE": 2.2,
-            "hitPlus5": 12.1,
-            "hitMinus5": 15.1
+            "n": 32,
+            "mean": 2.23,
+            "median": 1.85,
+            "positiveRate": 78.1,
+            "avgMAE": -2.87,
+            "avgMFE": 3.75,
+            "hitPlus5": 31.3,
+            "hitMinus5": 25
           },
           "baselineOverall": {
-            "n": 2272,
-            "mean": 0.51,
+            "n": 2273,
+            "mean": 0.5,
             "median": 0.88,
-            "positiveRate": 63.8,
+            "positiveRate": 63.7,
             "avgMAE": -1.69,
             "avgMFE": 2,
             "hitPlus5": 7.3,
@@ -518,70 +514,61 @@
           },
           "baselineRecent": {
             "n": 682,
-            "mean": 0.51,
+            "mean": 0.5,
             "median": 0.61,
-            "positiveRate": 60.3,
-            "avgMAE": -1.52,
-            "avgMFE": 1.76,
+            "positiveRate": 60.1,
+            "avgMAE": -1.53,
+            "avgMFE": 1.75,
             "hitPlus5": 6.2,
-            "hitMinus5": 5.7
+            "hitMinus5": 5.9
           },
           "lift": {
             "overall": {
-              "meanLift": -0.06,
-              "positiveRateLift": -4.8,
-              "maeDelta": -0.33,
-              "mfeDelta": 0.39
+              "meanLift": 0.97,
+              "positiveRateLift": 5.8,
+              "maeDelta": -1.49,
+              "mfeDelta": 2.08
             },
             "recent": {
-              "meanLift": -0.2,
-              "positiveRateLift": -4.7,
-              "maeDelta": -0.36,
-              "mfeDelta": 0.44
+              "meanLift": 1.73,
+              "positiveRateLift": 18,
+              "maeDelta": -1.34,
+              "mfeDelta": 2
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 30,
-              "recent": 9
-            },
-            "recentMeanGap": -0.89,
-            "recentPositiveRateGap": -11.2,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         },
         "20": {
-          "label": "Historically Weaker",
-          "analogLevel": "State Family",
-          "analogKey": "Mixed | Weak / Range",
-          "confidence": "High",
+          "label": "Mixed / Near Baseline",
+          "analogLevel": "Exact State",
+          "analogKey": "Bear | Weakening",
+          "confidence": "Moderate",
           "sample": {
-            "overall": 329,
-            "recent": 99
+            "overall": 105,
+            "recent": 32
           },
           "stateOverall": {
-            "n": 329,
-            "mean": 0.79,
-            "median": null,
-            "positiveRate": 63.5,
-            "avgMAE": -3.12,
-            "avgMFE": 3.46,
-            "hitPlus5": 27,
-            "hitMinus5": 24.6
+            "n": 105,
+            "mean": 2.62,
+            "median": 2.46,
+            "positiveRate": 60,
+            "avgMAE": -4.73,
+            "avgMFE": 6.41,
+            "hitPlus5": 53.3,
+            "hitMinus5": 40
           },
           "stateRecent": {
-            "n": 99,
-            "mean": 0.54,
-            "median": null,
-            "positiveRate": 61.6,
-            "avgMAE": -3,
-            "avgMFE": 2.89,
-            "hitPlus5": 19.2,
-            "hitMinus5": 33.3
+            "n": 32,
+            "mean": 4.21,
+            "median": 5.87,
+            "positiveRate": 68.8,
+            "avgMAE": -4.55,
+            "avgMFE": 6.34,
+            "hitPlus5": 53.1,
+            "hitMinus5": 37.5
           },
           "baselineOverall": {
-            "n": 2272,
+            "n": 2273,
             "mean": 1.01,
             "median": 1.66,
             "positiveRate": 66.9,
@@ -595,45 +582,36 @@
             "mean": 1.05,
             "median": 1.32,
             "positiveRate": 66.4,
-            "avgMAE": -2.42,
+            "avgMAE": -2.43,
             "avgMFE": 2.74,
             "hitPlus5": 13.3,
-            "hitMinus5": 15.7
+            "hitMinus5": 15.8
           },
           "lift": {
             "overall": {
-              "meanLift": -0.22,
-              "positiveRateLift": -3.4,
-              "maeDelta": -0.44,
-              "mfeDelta": 0.28
+              "meanLift": 1.61,
+              "positiveRateLift": -6.9,
+              "maeDelta": -2.05,
+              "mfeDelta": 3.23
             },
             "recent": {
-              "meanLift": -0.51,
-              "positiveRateLift": -4.8,
-              "maeDelta": -0.58,
-              "mfeDelta": 0.15
+              "meanLift": 3.16,
+              "positiveRateLift": 2.4,
+              "maeDelta": -2.12,
+              "mfeDelta": 3.6
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 30,
-              "recent": 9
-            },
-            "recentMeanGap": -0.2,
-            "recentPositiveRateGap": 5.1,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         }
       },
-      "outlook": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.",
-      "watchNext": "bullish continuation above 7415.64 · trend warning near 7246.26 · structure risk below 7313.92.",
+      "outlook": "Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call.",
+      "watchNext": "bullish continuation above 7287.51 · trend warning near 7239.48 · structure risk below 6970.11.",
       "levels": {
-        "support": 7313.92,
-        "resistance": 7415.64,
-        "bullishTrigger": 7415.64,
-        "warningLevel": 7246.26,
-        "bearishTrigger": 7313.92
+        "support": 6970.11,
+        "resistance": 7287.51,
+        "bullishTrigger": 7287.51,
+        "warningLevel": 7239.48,
+        "bearishTrigger": 6970.11
       },
       "current": {
         "key": "SP500",
@@ -641,31 +619,31 @@
         "name": "S&P 500",
         "group": "Equity Index",
         "version": "market-pulse-v0.1-2026-09-26",
-        "asOf": "2026-12-30",
+        "asOf": "2026-12-31",
         "currency": "USD",
         "exchange": "SNP",
-        "price": 7331.44,
+        "price": 7265.61,
         "returns": {
-          "d1": -0.84,
-          "d5": 0.18,
-          "d20": -0.98,
-          "d60": -5.69,
-          "d120": -3.22
+          "d1": -0.9,
+          "d5": -1.53,
+          "d20": -1.83,
+          "d60": -7.08,
+          "d120": -3.32
         },
         "trend": {
           "daily": "Mixed",
-          "weekly": "Mixed",
-          "ma20": 7246.26,
-          "ma50": 7386.68,
-          "ma200": 7402.03,
-          "dist20": 1.18,
-          "dist50": -0.75,
-          "dist200": -0.95
+          "weekly": "Down",
+          "ma20": 7239.48,
+          "ma50": 7377.74,
+          "ma200": 7404.78,
+          "dist20": 0.36,
+          "dist50": -1.52,
+          "dist200": -1.88
         },
         "momentum": {
-          "rsi14": 51.5,
-          "momentumShift": -5.98,
-          "atr14Pct": 1.5
+          "rsi14": 48,
+          "momentumShift": -7.33,
+          "atr14Pct": 1.4
         },
         "structure": {
           "swingTrend": "Structure improving",
@@ -677,35 +655,35 @@
           "localLow": 6885.91
         },
         "range": {
-          "pullback20": -1.34,
-          "pullback60": -6.23,
-          "pullback252": -6.23,
-          "rebound20": 6.35,
-          "rebound60": 6.35
+          "pullback20": -2.22,
+          "pullback60": -6.99,
+          "pullback252": -7.08,
+          "rebound20": 5.4,
+          "rebound60": 5.4
         },
         "levels": {
-          "support": 7313.92,
-          "resistance": 7415.64,
-          "bullishTrigger": 7415.64,
-          "warningLevel": 7246.26,
-          "bearishTrigger": 7313.92
+          "support": 6970.11,
+          "resistance": 7287.51,
+          "bullishTrigger": 7287.51,
+          "warningLevel": 7239.48,
+          "bearishTrigger": 6970.11
         },
         "descriptiveState": {
           "state": "Recovery Attempt",
           "tone": "Improving",
-          "regime": "Mixed",
-          "condition": "Range / Mixed",
+          "regime": "Bear",
+          "condition": "Weakening",
           "reasons": [
-            "20D -1%",
+            "20D -1.8%",
             "Swing structure improving"
           ]
         },
         "freshness": {
           "status": "fresh",
-          "latestCompletedSession": "2026-12-30",
-          "expectedCompletedSession": "2026-12-30",
+          "latestCompletedSession": "2026-12-31",
+          "expectedCompletedSession": "2026-12-31",
           "partialBarExcluded": false,
-          "assessedAt": "2026-12-31T01:48:39.911Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     },
@@ -714,54 +692,54 @@
       "name": "Nasdaq-100",
       "symbol": "^NDX",
       "group": "Equity Index",
-      "asOf": "2026-12-30",
-      "price": 27555.18,
+      "asOf": "2026-12-31",
+      "price": 27264.36,
       "freshness": {
         "status": "fresh",
-        "latestCompletedSession": "2026-12-30",
-        "expectedCompletedSession": "2026-12-30",
+        "latestCompletedSession": "2026-12-31",
+        "expectedCompletedSession": "2026-12-31",
         "partialBarExcluded": false,
-        "assessedAt": "2026-12-31T01:48:39.911Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
       "regime": "Mixed",
-      "condition": "Positive Momentum",
-      "whatHappened": "Nasdaq-100: 1D -0.7%, 5D +0.1%, 20D +0.1%, 60D -11.3%.",
-      "whereWeAre": "Mixed / Positive Momentum · Daily Mixed · Weekly Mixed · Structure improving.",
+      "condition": "Weakening",
+      "whatHappened": "Nasdaq-100: 1D -1.1%, 5D -2.2%, 20D -0.4%, 60D -12.7%.",
+      "whereWeAre": "Mixed / Weakening · Daily Mixed · Weekly Mixed · Structure improving.",
       "historicalAnalog": {
         "5": {
-          "label": "Historically Favorable",
-          "analogLevel": "State Family",
-          "analogKey": "Mixed | Advance",
-          "confidence": "Moderate",
+          "label": "Mixed / Near Baseline",
+          "analogLevel": "Exact State",
+          "analogKey": "Mixed | Weakening",
+          "confidence": "High",
           "sample": {
-            "overall": 150,
-            "recent": 46
+            "overall": 317,
+            "recent": 96
           },
           "stateOverall": {
-            "n": 150,
-            "mean": 0.81,
-            "median": null,
-            "positiveRate": 66.7,
-            "avgMAE": -0.9,
-            "avgMFE": 1.82,
-            "hitPlus5": 7.3,
-            "hitMinus5": 3.3
+            "n": 317,
+            "mean": 0.39,
+            "median": 0.45,
+            "positiveRate": 56.8,
+            "avgMAE": -1.49,
+            "avgMFE": 1.95,
+            "hitPlus5": 11,
+            "hitMinus5": 7.6
           },
           "stateRecent": {
-            "n": 46,
-            "mean": 1.33,
-            "median": null,
-            "positiveRate": 67.4,
-            "avgMAE": -0.41,
-            "avgMFE": 2.09,
-            "hitPlus5": 13,
-            "hitMinus5": 0
+            "n": 96,
+            "mean": 0.47,
+            "median": 0.47,
+            "positiveRate": 53.1,
+            "avgMAE": -1.3,
+            "avgMFE": 1.84,
+            "hitPlus5": 9.4,
+            "hitMinus5": 5.2
           },
           "baselineOverall": {
-            "n": 2272,
+            "n": 2273,
             "mean": 0.37,
             "median": 0.61,
-            "positiveRate": 59.1,
+            "positiveRate": 59,
             "avgMAE": -1.29,
             "avgMFE": 1.65,
             "hitPlus5": 6.7,
@@ -769,70 +747,61 @@
           },
           "baselineRecent": {
             "n": 682,
-            "mean": 0.34,
-            "median": 0.5,
-            "positiveRate": 56.3,
+            "mean": 0.33,
+            "median": 0.46,
+            "positiveRate": 56.2,
             "avgMAE": -1.24,
-            "avgMFE": 1.54,
+            "avgMFE": 1.53,
             "hitPlus5": 6.3,
             "hitMinus5": 5.4
           },
           "lift": {
             "overall": {
-              "meanLift": 0.44,
-              "positiveRateLift": 7.6,
-              "maeDelta": 0.39,
-              "mfeDelta": 0.17
+              "meanLift": 0.02,
+              "positiveRateLift": -2.2,
+              "maeDelta": -0.2,
+              "mfeDelta": 0.3
             },
             "recent": {
-              "meanLift": 0.99,
-              "positiveRateLift": 11.1,
-              "maeDelta": 0.83,
-              "mfeDelta": 0.55
+              "meanLift": 0.14,
+              "positiveRateLift": -3.1,
+              "maeDelta": -0.06,
+              "mfeDelta": 0.31
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 12,
-              "recent": 4
-            },
-            "recentMeanGap": 3.12,
-            "recentPositiveRateGap": 7.6,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         },
         "10": {
-          "label": "Historically Favorable",
-          "analogLevel": "State Family",
-          "analogKey": "Mixed | Advance",
-          "confidence": "Moderate",
+          "label": "Mixed / Near Baseline",
+          "analogLevel": "Exact State",
+          "analogKey": "Mixed | Weakening",
+          "confidence": "High",
           "sample": {
-            "overall": 150,
-            "recent": 46
+            "overall": 317,
+            "recent": 96
           },
           "stateOverall": {
-            "n": 150,
-            "mean": 1.28,
-            "median": null,
-            "positiveRate": 65.3,
-            "avgMAE": -1.57,
-            "avgMFE": 3.04,
-            "hitPlus5": 23.4,
-            "hitMinus5": 12
+            "n": 317,
+            "mean": 0.8,
+            "median": 1.31,
+            "positiveRate": 62.1,
+            "avgMAE": -2.55,
+            "avgMFE": 3.03,
+            "hitPlus5": 23.7,
+            "hitMinus5": 22.1
           },
           "stateRecent": {
-            "n": 46,
-            "mean": 1.66,
-            "median": null,
-            "positiveRate": 58.7,
-            "avgMAE": -1.13,
-            "avgMFE": 3.18,
-            "hitPlus5": 23.9,
-            "hitMinus5": 10.8
+            "n": 96,
+            "mean": -0.02,
+            "median": 0.55,
+            "positiveRate": 55.2,
+            "avgMAE": -2.52,
+            "avgMFE": 2.43,
+            "hitPlus5": 17.7,
+            "hitMinus5": 22.9
           },
           "baselineOverall": {
-            "n": 2272,
+            "n": 2273,
             "mean": 0.72,
             "median": 1.24,
             "positiveRate": 62.7,
@@ -844,72 +813,63 @@
           "baselineRecent": {
             "n": 682,
             "mean": 0.63,
-            "median": 0.8,
-            "positiveRate": 58.5,
-            "avgMAE": -2.17,
+            "median": 0.79,
+            "positiveRate": 58.4,
+            "avgMAE": -2.18,
             "avgMFE": 2.52,
             "hitPlus5": 14.5,
-            "hitMinus5": 16.3
+            "hitMinus5": 16.4
           },
           "lift": {
             "overall": {
-              "meanLift": 0.56,
-              "positiveRateLift": 2.6,
-              "maeDelta": 0.63,
-              "mfeDelta": 0.3
+              "meanLift": 0.08,
+              "positiveRateLift": -0.6,
+              "maeDelta": -0.35,
+              "mfeDelta": 0.29
             },
             "recent": {
-              "meanLift": 1.03,
-              "positiveRateLift": 0.2,
-              "maeDelta": 1.04,
-              "mfeDelta": 0.66
+              "meanLift": -0.65,
+              "positiveRateLift": -3.2,
+              "maeDelta": -0.34,
+              "mfeDelta": -0.09
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 12,
-              "recent": 4
-            },
-            "recentMeanGap": 1.79,
-            "recentPositiveRateGap": 16.3,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         },
         "20": {
-          "label": "Historically Favorable",
-          "analogLevel": "State Family",
-          "analogKey": "Mixed | Advance",
-          "confidence": "Moderate",
+          "label": "Long-term Favorable · Recent Weaker",
+          "analogLevel": "Exact State",
+          "analogKey": "Mixed | Weakening",
+          "confidence": "High",
           "sample": {
-            "overall": 150,
-            "recent": 46
+            "overall": 317,
+            "recent": 96
           },
           "stateOverall": {
-            "n": 150,
-            "mean": 1.82,
-            "median": null,
-            "positiveRate": 72,
-            "avgMAE": -2.57,
-            "avgMFE": 4.59,
-            "hitPlus5": 42,
-            "hitMinus5": 20.7
+            "n": 317,
+            "mean": 1.5,
+            "median": 2.67,
+            "positiveRate": 65.3,
+            "avgMAE": -3.73,
+            "avgMFE": 4.57,
+            "hitPlus5": 43.5,
+            "hitMinus5": 30.9
           },
           "stateRecent": {
-            "n": 46,
-            "mean": 3.63,
-            "median": null,
-            "positiveRate": 78.3,
-            "avgMAE": -1.53,
-            "avgMFE": 4.68,
-            "hitPlus5": 39.1,
-            "hitMinus5": 17.4
+            "n": 96,
+            "mean": 0.31,
+            "median": 0.97,
+            "positiveRate": 58.3,
+            "avgMAE": -4.04,
+            "avgMFE": 3.33,
+            "hitPlus5": 28.1,
+            "hitMinus5": 38.5
           },
           "baselineOverall": {
-            "n": 2272,
+            "n": 2273,
             "mean": 1.46,
             "median": 2.1,
-            "positiveRate": 64.6,
+            "positiveRate": 64.5,
             "avgMAE": -3.41,
             "avgMFE": 4.4,
             "hitPlus5": 38.8,
@@ -923,41 +883,32 @@
             "avgMAE": -3.4,
             "avgMFE": 4.01,
             "hitPlus5": 32.3,
-            "hitMinus5": 27.9
+            "hitMinus5": 28
           },
           "lift": {
             "overall": {
-              "meanLift": 0.36,
-              "positiveRateLift": 7.4,
-              "maeDelta": 0.84,
-              "mfeDelta": 0.19
+              "meanLift": 0.04,
+              "positiveRateLift": 0.8,
+              "maeDelta": -0.32,
+              "mfeDelta": 0.17
             },
             "recent": {
-              "meanLift": 2.3,
-              "positiveRateLift": 15.4,
-              "maeDelta": 1.87,
-              "mfeDelta": 0.67
+              "meanLift": -1.02,
+              "positiveRateLift": -4.6,
+              "maeDelta": -0.64,
+              "mfeDelta": -0.68
             }
           },
-          "specificSetup": {
-            "sample": {
-              "overall": 12,
-              "recent": 4
-            },
-            "recentMeanGap": 2.78,
-            "recentPositiveRateGap": 21.7,
-            "warning": false,
-            "note": null
-          }
+          "specificSetup": null
         }
       },
-      "outlook": "Current analogs have historically outperformed this market's baseline across the tested horizons.",
-      "watchNext": "bullish continuation above 27747.08 · trend warning near 27093.05 · structure risk below 27176.03.",
+      "outlook": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.",
+      "watchNext": "bullish continuation above 27747.08 · trend warning near 27087.89 · structure risk below 27176.03.",
       "levels": {
         "support": 27176.03,
         "resistance": 27747.08,
         "bullishTrigger": 27747.08,
-        "warningLevel": 27093.05,
+        "warningLevel": 27087.89,
         "bearishTrigger": 27176.03
       },
       "current": {
@@ -966,31 +917,31 @@
         "name": "Nasdaq-100",
         "group": "Equity Index",
         "version": "market-pulse-v0.1-2026-09-26",
-        "asOf": "2026-12-30",
+        "asOf": "2026-12-31",
         "currency": "USD",
         "exchange": "NIM",
-        "price": 27555.18,
+        "price": 27264.36,
         "returns": {
-          "d1": -0.72,
-          "d5": 0.1,
-          "d20": 0.11,
-          "d60": -11.33,
-          "d120": -7.61
+          "d1": -1.06,
+          "d5": -2.16,
+          "d20": -0.38,
+          "d60": -12.68,
+          "d120": -6.83
         },
         "trend": {
           "daily": "Mixed",
           "weekly": "Mixed",
-          "ma20": 27093.05,
-          "ma50": 27545.64,
-          "ma200": 28347.01,
-          "dist20": 1.71,
-          "dist50": 0.03,
-          "dist200": -2.79
+          "ma20": 27087.89,
+          "ma50": 27501.12,
+          "ma200": 28359.43,
+          "dist20": 0.65,
+          "dist50": -0.86,
+          "dist200": -3.86
         },
         "momentum": {
-          "rsi14": 52.2,
-          "momentumShift": -6.9,
-          "atr14Pct": 2.1
+          "rsi14": 49.2,
+          "momentumShift": -8.3,
+          "atr14Pct": 2
         },
         "structure": {
           "swingTrend": "Structure improving",
@@ -1002,35 +953,35 @@
           "localLow": 25725.86
         },
         "range": {
-          "pullback20": -1.6,
-          "pullback60": -11.75,
-          "pullback252": -11.75,
-          "rebound20": 7.1,
-          "rebound60": 10.09
+          "pullback20": -2.64,
+          "pullback60": -12.5,
+          "pullback252": -12.68,
+          "rebound20": 5.97,
+          "rebound60": 8.93
         },
         "levels": {
           "support": 27176.03,
           "resistance": 27747.08,
           "bullishTrigger": 27747.08,
-          "warningLevel": 27093.05,
+          "warningLevel": 27087.89,
           "bearishTrigger": 27176.03
         },
         "descriptiveState": {
-          "state": "Trend Weakening",
-          "tone": "Caution",
+          "state": "Recovery Attempt",
+          "tone": "Improving",
           "regime": "Mixed",
-          "condition": "Positive Momentum",
+          "condition": "Weakening",
           "reasons": [
-            "20D +0.1%",
+            "20D -0.4%",
             "Swing structure improving"
           ]
         },
         "freshness": {
           "status": "fresh",
-          "latestCompletedSession": "2026-12-30",
-          "expectedCompletedSession": "2026-12-30",
+          "latestCompletedSession": "2026-12-31",
+          "expectedCompletedSession": "2026-12-31",
           "partialBarExcluded": false,
-          "assessedAt": "2026-12-31T01:48:39.911Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     },
@@ -1046,7 +997,7 @@
         "latestCompletedSession": "2026-12-30",
         "expectedCompletedSession": "2026-12-30",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-31T13:10:03.019Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
       "regime": "Strong Bear",
       "condition": "Weakening",
@@ -1084,7 +1035,7 @@
           },
           "baselineOverall": {
             "n": 2274,
-            "mean": 0.26,
+            "mean": 0.27,
             "median": 0.31,
             "positiveRate": 56.9,
             "avgMAE": -0.93,
@@ -1097,14 +1048,14 @@
             "mean": 0.45,
             "median": 0.6,
             "positiveRate": 59.7,
-            "avgMAE": -1.2,
-            "avgMFE": 1.75,
+            "avgMAE": -1.19,
+            "avgMFE": 1.76,
             "hitPlus5": 7.9,
             "hitMinus5": 5.3
           },
           "lift": {
             "overall": {
-              "meanLift": -0.09,
+              "meanLift": -0.1,
               "positiveRateLift": 0.7,
               "maeDelta": -0.22,
               "mfeDelta": -0.04
@@ -1112,8 +1063,8 @@
             "recent": {
               "meanLift": -0.44,
               "positiveRateLift": -1.8,
-              "maeDelta": -0.94,
-              "mfeDelta": -0.05
+              "maeDelta": -0.95,
+              "mfeDelta": -0.06
             }
           },
           "specificSetup": null
@@ -1150,7 +1101,7 @@
           "baselineOverall": {
             "n": 2274,
             "mean": 0.52,
-            "median": 0.32,
+            "median": 0.33,
             "positiveRate": 55.5,
             "avgMAE": -1.55,
             "avgMFE": 2.19,
@@ -1224,12 +1175,12 @@
           },
           "baselineRecent": {
             "n": 683,
-            "mean": 1.64,
+            "mean": 1.62,
             "median": 1.85,
-            "positiveRate": 61.1,
+            "positiveRate": 60.9,
             "avgMAE": -2.93,
-            "avgMFE": 4.99,
-            "hitPlus5": 43.3,
+            "avgMFE": 4.98,
+            "hitPlus5": 43.2,
             "hitMinus5": 21.7
           },
           "lift": {
@@ -1240,10 +1191,10 @@
               "mfeDelta": -0.32
             },
             "recent": {
-              "meanLift": -0.83,
-              "positiveRateLift": -8.5,
+              "meanLift": -0.81,
+              "positiveRateLift": -8.3,
               "maeDelta": -2.15,
-              "mfeDelta": 0.3
+              "mfeDelta": 0.31
             }
           },
           "specificSetup": null
@@ -1328,7 +1279,7 @@
           "latestCompletedSession": "2026-12-30",
           "expectedCompletedSession": "2026-12-30",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-31T13:10:03.019Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     },
@@ -1344,7 +1295,7 @@
         "latestCompletedSession": "2026-12-30",
         "expectedCompletedSession": "2026-12-30",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-31T13:10:03.019Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
       "regime": "Strong Bear",
       "condition": "Weakening",
@@ -1357,34 +1308,34 @@
           "analogKey": "Strong Bear | Weakening",
           "confidence": "Moderate",
           "sample": {
-            "overall": 169,
-            "recent": 51
+            "overall": 170,
+            "recent": 52
           },
           "stateOverall": {
-            "n": 169,
-            "mean": 0.63,
-            "median": 0.57,
-            "positiveRate": 57.4,
-            "avgMAE": -1.8,
-            "avgMFE": 2.33,
-            "hitPlus5": 18.9,
-            "hitMinus5": 16
+            "n": 170,
+            "mean": 0.66,
+            "median": 0.58,
+            "positiveRate": 57.6,
+            "avgMAE": -1.77,
+            "avgMFE": 2.36,
+            "hitPlus5": 19.4,
+            "hitMinus5": 15.9
           },
           "stateRecent": {
-            "n": 51,
-            "mean": 1.46,
-            "median": 3.4,
-            "positiveRate": 66.7,
-            "avgMAE": -2.85,
-            "avgMFE": 3.88,
-            "hitPlus5": 41.2,
-            "hitMinus5": 29.4
+            "n": 52,
+            "mean": 1.52,
+            "median": 3.41,
+            "positiveRate": 67.3,
+            "avgMAE": -2.73,
+            "avgMFE": 3.95,
+            "hitPlus5": 42.3,
+            "hitMinus5": 28.8
           },
           "baselineOverall": {
             "n": 2273,
             "mean": 0.34,
-            "median": 0.23,
-            "positiveRate": 52.8,
+            "median": 0.24,
+            "positiveRate": 52.9,
             "avgMAE": -1.88,
             "avgMFE": 2.35,
             "hitPlus5": 16.5,
@@ -1392,26 +1343,26 @@
           },
           "baselineRecent": {
             "n": 682,
-            "mean": 0.64,
-            "median": 0.59,
-            "positiveRate": 55.3,
+            "mean": 0.65,
+            "median": 0.61,
+            "positiveRate": 55.4,
             "avgMAE": -2.37,
-            "avgMFE": 3.29,
-            "hitPlus5": 26.7,
+            "avgMFE": 3.3,
+            "hitPlus5": 26.8,
             "hitMinus5": 19.1
           },
           "lift": {
             "overall": {
-              "meanLift": 0.29,
-              "positiveRateLift": 4.6,
-              "maeDelta": 0.08,
-              "mfeDelta": -0.02
+              "meanLift": 0.32,
+              "positiveRateLift": 4.7,
+              "maeDelta": 0.11,
+              "mfeDelta": 0.01
             },
             "recent": {
-              "meanLift": 0.82,
-              "positiveRateLift": 11.4,
-              "maeDelta": -0.48,
-              "mfeDelta": 0.59
+              "meanLift": 0.87,
+              "positiveRateLift": 11.9,
+              "maeDelta": -0.36,
+              "mfeDelta": 0.65
             }
           },
           "specificSetup": null
@@ -1422,61 +1373,61 @@
           "analogKey": "Strong Bear | Weakening",
           "confidence": "Moderate",
           "sample": {
-            "overall": 169,
-            "recent": 51
+            "overall": 170,
+            "recent": 52
           },
           "stateOverall": {
-            "n": 169,
+            "n": 170,
             "mean": 0.76,
-            "median": 0.52,
-            "positiveRate": 53.8,
-            "avgMAE": -3.09,
-            "avgMFE": 3.88,
-            "hitPlus5": 32.5,
-            "hitMinus5": 26.6
+            "median": 0.51,
+            "positiveRate": 54.1,
+            "avgMAE": -3.08,
+            "avgMFE": 3.9,
+            "hitPlus5": 32.9,
+            "hitMinus5": 26.5
           },
           "stateRecent": {
-            "n": 51,
-            "mean": 1.39,
-            "median": 2.06,
-            "positiveRate": 64.7,
-            "avgMAE": -4.33,
-            "avgMFE": 5.84,
-            "hitPlus5": 54.9,
-            "hitMinus5": 37.3
+            "n": 52,
+            "mean": 1.37,
+            "median": 2.05,
+            "positiveRate": 65.4,
+            "avgMAE": -4.3,
+            "avgMFE": 5.87,
+            "hitPlus5": 55.8,
+            "hitMinus5": 36.5
           },
           "baselineOverall": {
             "n": 2273,
             "mean": 0.65,
-            "median": 0.28,
+            "median": 0.29,
             "positiveRate": 52.8,
             "avgMAE": -3.18,
-            "avgMFE": 4.08,
-            "hitPlus5": 31.8,
+            "avgMFE": 4.09,
+            "hitPlus5": 31.9,
             "hitMinus5": 25
           },
           "baselineRecent": {
             "n": 682,
             "mean": 1.23,
             "median": 0.89,
-            "positiveRate": 55.6,
+            "positiveRate": 55.7,
             "avgMAE": -3.96,
-            "avgMFE": 5.75,
-            "hitPlus5": 45.3,
+            "avgMFE": 5.76,
+            "hitPlus5": 45.5,
             "hitMinus5": 32.6
           },
           "lift": {
             "overall": {
               "meanLift": 0.11,
-              "positiveRateLift": 1,
-              "maeDelta": 0.09,
-              "mfeDelta": -0.2
+              "positiveRateLift": 1.3,
+              "maeDelta": 0.1,
+              "mfeDelta": -0.19
             },
             "recent": {
-              "meanLift": 0.16,
-              "positiveRateLift": 9.1,
-              "maeDelta": -0.37,
-              "mfeDelta": 0.09
+              "meanLift": 0.14,
+              "positiveRateLift": 9.7,
+              "maeDelta": -0.34,
+              "mfeDelta": 0.11
             }
           },
           "specificSetup": null
@@ -1487,28 +1438,28 @@
           "analogKey": "Strong Bear | Weakening",
           "confidence": "Moderate",
           "sample": {
-            "overall": 169,
-            "recent": 51
+            "overall": 170,
+            "recent": 52
           },
           "stateOverall": {
-            "n": 169,
-            "mean": 1.11,
-            "median": 2.84,
-            "positiveRate": 59.2,
-            "avgMAE": -4.94,
+            "n": 170,
+            "mean": 1.07,
+            "median": 2.63,
+            "positiveRate": 58.8,
+            "avgMAE": -4.95,
             "avgMFE": 6.28,
-            "hitPlus5": 53.3,
-            "hitMinus5": 33.7
+            "hitPlus5": 53.5,
+            "hitMinus5": 34.1
           },
           "stateRecent": {
-            "n": 51,
-            "mean": -0.43,
-            "median": 4.25,
-            "positiveRate": 58.8,
-            "avgMAE": -7.69,
-            "avgMFE": 7.94,
-            "hitPlus5": 64.7,
-            "hitMinus5": 41.2
+            "n": 52,
+            "mean": -0.53,
+            "median": 4.21,
+            "positiveRate": 57.7,
+            "avgMAE": -7.66,
+            "avgMFE": 7.93,
+            "hitPlus5": 65.4,
+            "hitMinus5": 42.3
           },
           "baselineOverall": {
             "n": 2273,
@@ -1516,31 +1467,31 @@
             "median": 0.46,
             "positiveRate": 52.5,
             "avgMAE": -4.87,
-            "avgMFE": 6.8,
-            "hitPlus5": 47.7,
+            "avgMFE": 6.81,
+            "hitPlus5": 47.8,
             "hitMinus5": 36.9
           },
           "baselineRecent": {
             "n": 682,
-            "mean": 2.22,
-            "median": 1.81,
-            "positiveRate": 57.9,
-            "avgMAE": -5.96,
-            "avgMFE": 9.66,
+            "mean": 2.19,
+            "median": 1.79,
+            "positiveRate": 57.8,
+            "avgMAE": -5.97,
+            "avgMFE": 9.65,
             "hitPlus5": 62.9,
-            "hitMinus5": 41.3
+            "hitMinus5": 41.5
           },
           "lift": {
             "overall": {
-              "meanLift": -0.19,
-              "positiveRateLift": 6.7,
-              "maeDelta": -0.07,
-              "mfeDelta": -0.52
+              "meanLift": -0.23,
+              "positiveRateLift": 6.3,
+              "maeDelta": -0.08,
+              "mfeDelta": -0.53
             },
             "recent": {
-              "meanLift": -2.65,
-              "positiveRateLift": 0.9,
-              "maeDelta": -1.73,
+              "meanLift": -2.72,
+              "positiveRateLift": -0.1,
+              "maeDelta": -1.69,
               "mfeDelta": -1.72
             }
           },
@@ -1626,7 +1577,7 @@
           "latestCompletedSession": "2026-12-30",
           "expectedCompletedSession": "2026-12-30",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-31T13:10:03.019Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     },
@@ -1638,11 +1589,11 @@
       "asOf": "2026-12-30",
       "price": 49938.2,
       "freshness": {
-        "status": "fresh",
+        "status": "stale",
         "latestCompletedSession": "2026-12-30",
-        "expectedCompletedSession": "2026-12-30",
+        "expectedCompletedSession": "2026-12-31",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-31T23:44:56.612Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
       "regime": "Bear",
       "condition": "Breakout / Near High",
@@ -1680,12 +1631,12 @@
           },
           "baselineOverall": {
             "n": 3411,
-            "mean": 0.69,
+            "mean": 0.68,
             "median": 0.25,
-            "positiveRate": 52.5,
+            "positiveRate": 52.4,
             "avgMAE": -2.89,
             "avgMFE": 3.69,
-            "hitPlus5": 29.8,
+            "hitPlus5": 29.7,
             "hitMinus5": 24.7
           },
           "baselineRecent": {
@@ -1696,12 +1647,12 @@
             "avgMAE": -2.44,
             "avgMFE": 2.55,
             "hitPlus5": 20.7,
-            "hitMinus5": 19.3
+            "hitMinus5": 19.4
           },
           "lift": {
             "overall": {
-              "meanLift": -0.73,
-              "positiveRateLift": -2,
+              "meanLift": -0.72,
+              "positiveRateLift": -1.9,
               "maeDelta": -0.44,
               "mfeDelta": -0.52
             },
@@ -1754,36 +1705,36 @@
           },
           "baselineOverall": {
             "n": 3411,
-            "mean": 1.37,
-            "median": 0.57,
+            "mean": 1.36,
+            "median": 0.55,
             "positiveRate": 53.2,
             "avgMAE": -4.96,
-            "avgMFE": 6.51,
-            "hitPlus5": 44.7,
+            "avgMFE": 6.5,
+            "hitPlus5": 44.6,
             "hitMinus5": 38.2
           },
           "baselineRecent": {
             "n": 1024,
-            "mean": 0.15,
+            "mean": 0.13,
             "median": -0.08,
-            "positiveRate": 49.3,
+            "positiveRate": 49.2,
             "avgMAE": -4.21,
-            "avgMFE": 4.33,
-            "hitPlus5": 35.5,
-            "hitMinus5": 35.7
+            "avgMFE": 4.31,
+            "hitPlus5": 35.4,
+            "hitMinus5": 35.8
           },
           "lift": {
             "overall": {
-              "meanLift": -1,
+              "meanLift": -0.99,
               "positiveRateLift": -3.7,
               "maeDelta": -0.66,
-              "mfeDelta": -0.73
+              "mfeDelta": -0.72
             },
             "recent": {
-              "meanLift": -0.76,
-              "positiveRateLift": -0.1,
+              "meanLift": -0.74,
+              "positiveRateLift": 0,
               "maeDelta": -1.54,
-              "mfeDelta": 0.16
+              "mfeDelta": 0.18
             }
           },
           "specificSetup": {
@@ -1834,17 +1785,17 @@
             "avgMAE": -7.78,
             "avgMFE": 11.11,
             "hitPlus5": 58.9,
-            "hitMinus5": 51.3
+            "hitMinus5": 51.4
           },
           "baselineRecent": {
             "n": 1024,
-            "mean": 0.19,
+            "mean": 0.16,
             "median": -0.56,
             "positiveRate": 47.8,
             "avgMAE": -6.74,
-            "avgMFE": 6.83,
+            "avgMFE": 6.8,
             "hitPlus5": 50.2,
-            "hitMinus5": 50.4
+            "hitMinus5": 50.5
           },
           "lift": {
             "overall": {
@@ -1854,10 +1805,10 @@
               "mfeDelta": -1.69
             },
             "recent": {
-              "meanLift": -1.35,
+              "meanLift": -1.32,
               "positiveRateLift": -1.1,
               "maeDelta": -2.05,
-              "mfeDelta": 0.04
+              "mfeDelta": 0.07
             }
           },
           "specificSetup": {
@@ -1946,11 +1897,17 @@
           ]
         },
         "freshness": {
-          "status": "fresh",
+          "status": "stale",
           "latestCompletedSession": "2026-12-30",
-          "expectedCompletedSession": "2026-12-30",
+          "expectedCompletedSession": "2026-12-31",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-31T23:44:56.612Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
+        },
+        "sourceRefresh": {
+          "method": "yahoo-completed-crypto-window-v1",
+          "status": "failed",
+          "reason": "recent_crypto_window: completed sessions still missing or unordered",
+          "checkedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     },
@@ -1962,11 +1919,11 @@
       "asOf": "2026-12-30",
       "price": 1594.56,
       "freshness": {
-        "status": "fresh",
+        "status": "stale",
         "latestCompletedSession": "2026-12-30",
-        "expectedCompletedSession": "2026-12-30",
+        "expectedCompletedSession": "2026-12-31",
         "partialBarExcluded": true,
-        "assessedAt": "2026-12-31T23:44:56.612Z"
+        "assessedAt": "2027-01-01T01:58:12.984Z"
       },
       "regime": "Bear",
       "condition": "Breakout / Near High",
@@ -2003,9 +1960,9 @@
             "hitMinus5": 36.8
           },
           "baselineOverall": {
-            "n": 3098,
+            "n": 3099,
             "mean": 0.61,
-            "median": 0.22,
+            "median": 0.21,
             "positiveRate": 51.4,
             "avgMAE": -3.7,
             "avgMFE": 4.43,
@@ -2014,9 +1971,9 @@
           },
           "baselineRecent": {
             "n": 930,
-            "mean": -0.21,
-            "median": -0.57,
-            "positiveRate": 45.9,
+            "mean": -0.22,
+            "median": -0.58,
+            "positiveRate": 45.8,
             "avgMAE": -3.56,
             "avgMFE": 3.38,
             "hitPlus5": 30.6,
@@ -2030,8 +1987,8 @@
               "mfeDelta": -0.08
             },
             "recent": {
-              "meanLift": -1.8,
-              "positiveRateLift": -2,
+              "meanLift": -1.79,
+              "positiveRateLift": -1.9,
               "maeDelta": -1.21,
               "mfeDelta": -0.62
             }
@@ -2077,36 +2034,36 @@
             "hitMinus5": 56.8
           },
           "baselineOverall": {
-            "n": 3098,
+            "n": 3099,
             "mean": 1.29,
-            "median": 0.46,
-            "positiveRate": 51.7,
+            "median": 0.47,
+            "positiveRate": 51.8,
             "avgMAE": -6.28,
             "avgMFE": 7.83,
             "hitPlus5": 51.5,
-            "hitMinus5": 45.5
+            "hitMinus5": 45.6
           },
           "baselineRecent": {
             "n": 930,
-            "mean": -0.42,
+            "mean": -0.41,
             "median": -1.17,
             "positiveRate": 44.2,
-            "avgMAE": -6.13,
+            "avgMAE": -6.14,
             "avgMFE": 5.86,
-            "hitPlus5": 44.6,
-            "hitMinus5": 46.9
+            "hitPlus5": 44.7,
+            "hitMinus5": 47
           },
           "lift": {
             "overall": {
               "meanLift": -0.76,
-              "positiveRateLift": -3.1,
+              "positiveRateLift": -3.2,
               "maeDelta": -0.73,
               "mfeDelta": -0.15
             },
             "recent": {
-              "meanLift": -2.58,
+              "meanLift": -2.59,
               "positiveRateLift": -2.9,
-              "maeDelta": -2.54,
+              "maeDelta": -2.53,
               "mfeDelta": -0.38
             }
           },
@@ -2151,9 +2108,9 @@
             "hitMinus5": 69.7
           },
           "baselineOverall": {
-            "n": 3098,
+            "n": 3099,
             "mean": 2.8,
-            "median": -0.09,
+            "median": -0.08,
             "positiveRate": 49.6,
             "avgMAE": -9.83,
             "avgMFE": 13.35,
@@ -2162,12 +2119,12 @@
           },
           "baselineRecent": {
             "n": 930,
-            "mean": -0.63,
-            "median": -2.49,
-            "positiveRate": 42.8,
+            "mean": -0.61,
+            "median": -2.46,
+            "positiveRate": 42.9,
             "avgMAE": -9.93,
-            "avgMFE": 9.5,
-            "hitPlus5": 55.9,
+            "avgMFE": 9.51,
+            "hitPlus5": 56,
             "hitMinus5": 63.8
           },
           "lift": {
@@ -2178,10 +2135,10 @@
               "mfeDelta": -0.11
             },
             "recent": {
-              "meanLift": -2.98,
-              "positiveRateLift": -4.1,
+              "meanLift": -3,
+              "positiveRateLift": -4.2,
               "maeDelta": -3.41,
-              "mfeDelta": 0.24
+              "mfeDelta": 0.23
             }
           },
           "specificSetup": {
@@ -2270,11 +2227,17 @@
           ]
         },
         "freshness": {
-          "status": "fresh",
+          "status": "stale",
           "latestCompletedSession": "2026-12-30",
-          "expectedCompletedSession": "2026-12-30",
+          "expectedCompletedSession": "2026-12-31",
           "partialBarExcluded": true,
-          "assessedAt": "2026-12-31T23:44:56.612Z"
+          "assessedAt": "2027-01-01T01:58:12.984Z"
+        },
+        "sourceRefresh": {
+          "method": "yahoo-completed-crypto-window-v1",
+          "status": "failed",
+          "reason": "recent_crypto_window: completed sessions still missing or unordered",
+          "checkedAt": "2027-01-01T01:58:12.984Z"
         }
       }
     }
