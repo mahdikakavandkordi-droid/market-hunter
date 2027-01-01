@@ -1,5 +1,5 @@
 # Trend Breakout V1 — us-75
-Generated: 2027-01-01T08:46:15.063Z; mode: forward_shadow.
+Generated: 2027-01-01T17:39:34.414Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 75; failed fetch/review symbols 0.
 Open 32; pending 9; closed 139; lifecycle reviews 41.
 Realized equity $1030.63; marked equity $971.93; mark quality fresh.
