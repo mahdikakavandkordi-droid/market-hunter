@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:26:55.348Z",
+  "generatedAt": "2027-01-01T12:43:17.876Z",
   "status": "PASS",
   "decision": "Daily Market Report v0.2 is defensible for research use: deterministic summary from frozen Market Pulse evidence, explicit mixed timestamps, 7-market coverage, cross-market divergences, scenario watch levels, horizon evidence metadata, Hunter context, JSON + Markdown outputs, and Home rendering.",
   "checks": [
@@ -58,13 +58,13 @@
           "name": "Gold",
           "regime": "Strong Bear",
           "condition": "Weakening",
-          "text": "Gold: bullish continuation above 3677.6 · trend warning near 3689.77 · structure risk below 3502.9.",
+          "text": "Gold: bullish continuation above 3677.6 · trend warning near 3685.63 · structure risk below 3581.6.",
           "levels": {
-            "support": 3502.9,
+            "support": 3581.6,
             "resistance": 3677.6,
             "bullishTrigger": 3677.6,
-            "warningLevel": 3689.77,
-            "bearishTrigger": 3502.9
+            "warningLevel": 3685.63,
+            "bearishTrigger": 3581.6
           }
         },
         {
@@ -116,22 +116,22 @@
       "pass": true,
       "detail": {
         "asOf": {
-          "earliest": "2026-12-30",
+          "earliest": "2026-12-31",
           "latest": "2026-12-31",
-          "mixedDates": true,
+          "mixedDates": false,
           "byMarket": {
             "TSX": "2026-12-31",
             "SP500": "2026-12-31",
             "NASDAQ100": "2026-12-31",
-            "GOLD": "2026-12-30",
-            "SILVER": "2026-12-30",
+            "GOLD": "2026-12-31",
+            "SILVER": "2026-12-31",
             "BTC": "2026-12-31",
             "ETH": "2026-12-31"
           }
         },
         "summary": [
-          "Mixed cross-market environment. Precious metals are currently in a weakening short-term phase.",
-          "Completed-session dates differ by instrument: TSX 2026-12-31 · SP500 2026-12-31 · NASDAQ100 2026-12-31 · GOLD 2026-12-30 · SILVER 2026-12-30 · BTC 2026-12-31 · ETH 2026-12-31.",
+          "Mixed cross-market environment.",
+          "All tracked markets are aligned to 2026-12-31.",
           "The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets."
         ]
       }
@@ -229,16 +229,16 @@
       "name": "pulse_report_not_older_than_source",
       "pass": true,
       "detail": {
-        "pulseGeneratedAt": "2027-01-01T08:26:55.266Z",
-        "sourceGeneratedAt": "2027-01-01T08:26:55.207Z"
+        "pulseGeneratedAt": "2027-01-01T12:43:17.797Z",
+        "sourceGeneratedAt": "2027-01-01T12:43:17.736Z"
       }
     },
     {
       "name": "daily_report_not_older_than_inputs",
       "pass": true,
       "detail": {
-        "dailyGeneratedAt": "2027-01-01T08:26:55.309Z",
-        "pulseGeneratedAt": "2027-01-01T08:26:55.266Z",
+        "dailyGeneratedAt": "2027-01-01T12:43:17.838Z",
+        "pulseGeneratedAt": "2027-01-01T12:43:17.797Z",
         "hunterGeneratedAt": "2027-01-01T01:58:50.490Z"
       }
     },
@@ -593,7 +593,7 @@
     {
       "name": "GOLD_watch_next_present",
       "pass": true,
-      "detail": "bullish continuation above 3677.6 · trend warning near 3689.77 · structure risk below 3502.9."
+      "detail": "bullish continuation above 3677.6 · trend warning near 3685.63 · structure risk below 3581.6."
     },
     {
       "name": "GOLD_evidence_5_10_20",
@@ -687,70 +687,70 @@
       "pass": true,
       "detail": {
         "regime": "Strong Bear",
-        "condition": "Weakening"
+        "condition": "Breakout / Near High"
       }
     },
     {
       "name": "SILVER_framing_present",
       "pass": true,
-      "detail": "Historical analogs supportive"
+      "detail": "Two-sided / evidence mixed"
     },
     {
       "name": "SILVER_outlook_present",
       "pass": true,
-      "detail": "Short-term structure is soft, but similar recent analogs have still produced positive forward returns. This is better framed as a damaged or uncertain setup than a clean bearish call."
+      "detail": "Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast."
     },
     {
       "name": "SILVER_watch_next_present",
       "pass": true,
-      "detail": "bullish continuation above 42.44 · trend warning near 43 · structure risk below 40.05."
+      "detail": "bullish continuation above 43.32 · trend warning near 42.91 · structure risk below 42."
     },
     {
       "name": "SILVER_evidence_5_10_20",
       "pass": true,
       "detail": {
         "sessions5": "Supportive",
-        "sessions10": "Supportive",
+        "sessions10": "Mixed",
         "sessions20": "Mixed",
         "confidence": [
-          "Moderate",
-          "Moderate",
-          "Moderate"
+          "High",
+          "High",
+          "High"
         ],
         "analogLevels": [
-          "Exact State",
-          "Exact State",
-          "Exact State"
+          "Regime",
+          "Regime",
+          "Regime"
         ],
         "horizons": {
           "5": {
             "tone": "Supportive",
             "label": "Historically Favorable",
-            "confidence": "Moderate",
-            "analogLevel": "Exact State",
+            "confidence": "High",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 170,
-              "recent": 52
+              "overall": 248,
+              "recent": 75
             }
           },
           "10": {
-            "tone": "Supportive",
-            "label": "Historically Favorable",
-            "confidence": "Moderate",
-            "analogLevel": "Exact State",
+            "tone": "Mixed",
+            "label": "Mixed / Near Baseline",
+            "confidence": "High",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 170,
-              "recent": 52
+              "overall": 248,
+              "recent": 75
             }
           },
           "20": {
             "tone": "Mixed",
             "label": "Mixed / Near Baseline",
-            "confidence": "Moderate",
-            "analogLevel": "Exact State",
+            "confidence": "High",
+            "analogLevel": "Regime",
             "sample": {
-              "overall": 170,
-              "recent": 52
+              "overall": 248,
+              "recent": 75
             }
           }
         }
@@ -763,31 +763,31 @@
         "5": {
           "tone": "Supportive",
           "label": "Historically Favorable",
-          "confidence": "Moderate",
-          "analogLevel": "Exact State",
+          "confidence": "High",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 170,
-            "recent": 52
+            "overall": 248,
+            "recent": 75
           }
         },
         "10": {
-          "tone": "Supportive",
-          "label": "Historically Favorable",
-          "confidence": "Moderate",
-          "analogLevel": "Exact State",
+          "tone": "Mixed",
+          "label": "Mixed / Near Baseline",
+          "confidence": "High",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 170,
-            "recent": 52
+            "overall": 248,
+            "recent": 75
           }
         },
         "20": {
           "tone": "Mixed",
           "label": "Mixed / Near Baseline",
-          "confidence": "Moderate",
-          "analogLevel": "Exact State",
+          "confidence": "High",
+          "analogLevel": "Regime",
           "sample": {
-            "overall": 170,
-            "recent": 52
+            "overall": 248,
+            "recent": 75
           }
         }
       }
@@ -1015,7 +1015,7 @@
     {
       "name": "markdown_title",
       "pass": true,
-      "detail": "# Market Hunter — Daily Market Report\n\n**As of:** 2026-12-30 to 2026-12-31 (TSX "
+      "detail": "# Market Hunter — Daily Market Report\n\n**As of:** 2026-12-31\n\n## Executive read\n"
     },
     {
       "name": "markdown_all_markets",
