@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — metals-5 — Corrected Evidence v2
 
-Mode: stock; generated 2026-12-31T06:08:44.261Z; start 2026-10-01; universe 5.
+Mode: stock; generated 2027-01-01T06:43:26.240Z; start 2026-10-01; universe 5.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1093.21; return 9.3%; realized-event max DD -0.0%.
-Marked equity $1097.76; return 9.8%; observed marked max DD -1.2%; quality fresh.
+Marked equity $1095.46; return 9.5%; observed marked max DD -1.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:48.473Z; first complete marked-equity observation 2026-10-04T14:55:48.473Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,7 +23,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark time | Mark status | Unrealized P/L |
 |---|---:|---:|---|---|---:|
-| GLD | Short | 331.460 | 322.240 | 2026-12-30T21:30:00.000Z | fresh | $4.55 |
+| GLD | Short | 331.460 | 326.910 | 2026-12-31T21:30:00.000Z | fresh | $2.24 |
 
 ## Evidence integrity
 
