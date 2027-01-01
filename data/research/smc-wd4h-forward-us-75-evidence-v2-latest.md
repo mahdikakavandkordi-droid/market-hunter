@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — us-75 — Corrected Evidence v2
 
-Generated: 2026-12-31T03:55:00.044Z; forward start: 2026-10-01; universe: 75.
+Generated: 2027-01-01T04:05:24.265Z; forward start: 2026-10-01; universe: 75.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -14,7 +14,7 @@ Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commi
 ## Realized vs marked paper account
 
 Realized-only equity $1003.43; return 0.3%; realized-event max DD -4.0%.
-Marked equity $983.72; return -1.6%; observed marked max DD -3.0%; quality fresh.
+Marked equity $984.43; return -1.6%; observed marked max DD -3.0%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:54.783Z; first complete marked-equity observation 2026-10-04T14:55:54.783Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,15 +23,15 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| AXP | Short | 315.700 | 301.460 | fresh | $10.91 |
-| TGT | Long | 170.655 | 158.380 | fresh | $-9.33 |
-| AVGO | Short | 306.990 | 393.410 | fresh | $-13.63 |
-| LOW | Long | 231.395 | 215.450 | fresh | $-7.66 |
+| AXP | Short | 315.700 | 298.800 | fresh | $12.95 |
+| TGT | Long | 170.655 | 157.010 | fresh | $-10.37 |
+| AVGO | Short | 306.990 | 386.710 | fresh | $-12.57 |
+| LOW | Long | 231.395 | 212.660 | fresh | $-9.01 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 1; prospective 11; reconstructed 68; pending 1.
-This run discrepancies 67; prior not re-observed 19; candle/data diagnostics 302.
+Legacy provenance unknown 1; prospective 11; reconstructed 73; pending 1.
+This run discrepancies 67; prior not re-observed 19; candle/data diagnostics 301.
 
 ### Performance by evidence provenance
 

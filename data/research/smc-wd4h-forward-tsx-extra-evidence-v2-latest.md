@@ -1,20 +1,20 @@
 # SMC W-D-4H Forward — tsx-extra — Corrected Evidence v2
 
-Generated: 2026-12-31T03:54:34.724Z; forward start: 2026-10-01; universe: 37.
+Generated: 2027-01-01T04:05:01.097Z; forward start: 2026-10-01; universe: 37.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
 | Metric | Raw | +0.05R cost |
 |---|---:|---:|
-| Closed trades | 40 | 40 |
-| Win rate | 47.5% | 47.5% |
-| PF | 2.012 | 1.760 |
-| Avg R | 0.281 | 0.231 |
+| Closed trades | 41 | 41 |
+| Win rate | 46.3% | 46.3% |
+| PF | 1.846 | 1.620 |
+| Avg R | 0.249 | 0.199 |
 
 ## Realized vs marked paper account
 
-Realized-only equity $1038.07; return 3.8%; realized-event max DD -3.0%.
-Marked equity $1041.32; return 4.1%; observed marked max DD -3.2%; quality fresh.
+Realized-only equity $1033.73; return 3.4%; realized-event max DD -3.0%.
+Marked equity $1029.19; return 2.9%; observed marked max DD -3.2%; quality fresh.
 Marked-series coverage begins 2026-10-04T14:55:45.085Z; first complete marked-equity observation 2026-10-04T14:55:45.085Z; no historical intraday marked DD is implied.
 Missing/invalid marks: none; stale marks: none.
 Cost accounting: 0.05R is charged once when a trade settles; open marked equity does not assume or double-charge a future exit cost.
@@ -23,19 +23,20 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 
 | Symbol | Dir | Entry | Mark | Mark status | Unrealized P/L |
 |---|---:|---:|---:|---|---:|
-| STN.TO | Long | 130.500 | 131.670 | fresh | $2.30 |
-| BAM.TO | Long | 74.270 | 74.540 | fresh | $0.95 |
+| STN.TO | Long | 130.500 | 130.940 | fresh | $0.87 |
+| BAM.TO | Long | 74.270 | 73.320 | fresh | $-3.34 |
+| CCO.TO | Short | 94.560 | 95.350 | fresh | $-2.07 |
 
 ## Evidence integrity
 
-Legacy provenance unknown 2; prospective 7; reconstructed 35; pending 5.
-This run discrepancies 18; prior not re-observed 9; candle/data diagnostics 35.
+Legacy provenance unknown 2; prospective 9; reconstructed 35; pending 3.
+This run discrepancies 8; prior not re-observed 11; candle/data diagnostics 35.
 
 ### Performance by evidence provenance
 
 | Evidence class | Closed | Win rate | Avg R after 0.05R cost | PF after 0.05R cost |
 |---|---:|---:|---:|---:|
-| prospective | 7 | 42.9% | 0.541 | 3.656 |
+| prospective | 8 | 37.5% | 0.342 | 2.105 |
 | reconstructed | 31 | 48.4% | 0.127 | 1.384 |
 | legacy unprovenanced | 2 | 50.0% | 0.748 | 4.290 |
 
@@ -43,7 +44,7 @@ This run discrepancies 18; prior not re-observed 9; candle/data diagnostics 35.
 
 | Bucket | Closed | Win rate | Avg R after cost | PF after cost |
 |---|---:|---:|---:|---:|
-| high | 16 | 43.8% | 0.192 | 1.676 |
+| high | 17 | 41.2% | 0.119 | 1.361 |
 | medium | 19 | 52.6% | 0.377 | 2.608 |
 | low | 5 | 40.0% | -0.201 | 0.681 |
 | unavailable | 0 | n/a | n/a | n/a |
