@@ -1,5 +1,5 @@
 # Trend Breakout V1 — crypto-15
-Generated: 2026-12-31T18:56:26.172Z; mode: forward_shadow.
+Generated: 2027-01-01T00:52:59.545Z; mode: forward_shadow.
 Forward start: 2026-10-04T19:55:57.808303+00:00; universe 15; failed fetch/review symbols 0.
 Open 2; pending 0; closed 147; lifecycle reviews 0.
 Realized equity $922.99; marked equity $922.99; mark quality fresh.
@@ -15,7 +15,7 @@ Realized equity $922.99; marked equity $922.99; mark quality fresh.
 
 ## Positions
 
-- SHIB-USD: Short open; entry 0.0000030500000320898835; current stop 0.0000031321429300338162; provenance prospective; gap none
+- SHIB-USD: Short open; entry 0.0000030500000320898835; current stop 0.000003116428631853653; provenance prospective; gap none
 - XLM-USD: Short open; entry 0.10968399792909622; current stop 0.11250177824071475; provenance prospective; gap none
 
 ## Common-window comparison
