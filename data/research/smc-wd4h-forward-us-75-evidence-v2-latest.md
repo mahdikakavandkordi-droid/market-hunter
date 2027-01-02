@@ -1,6 +1,6 @@
 # SMC W-D-4H Forward — us-75 — Corrected Evidence v2
 
-Generated: 2027-01-01T04:05:24.265Z; forward start: 2026-10-01; universe: 75.
+Generated: 2027-01-02T03:43:37.445Z; forward start: 2026-10-01; universe: 75.
 
 Frozen strategy rules are unchanged. Pre-audit v1 is preserved at research commit 1523e4adde5f3be5ff3d08a36fa79f1ba06d5c28.
 
@@ -31,7 +31,7 @@ Cost accounting: 0.05R is charged once when a trade settles; open marked equity 
 ## Evidence integrity
 
 Legacy provenance unknown 1; prospective 11; reconstructed 73; pending 1.
-This run discrepancies 67; prior not re-observed 19; candle/data diagnostics 301.
+This run discrepancies 67; prior not re-observed 19; candle/data diagnostics 300.
 
 ### Performance by evidence provenance
 
