@@ -1,19 +1,19 @@
 {
   "version": "daily-market-report-v0.2-2026-09-26",
-  "generatedAt": "2027-01-02T06:10:33.509Z",
+  "generatedAt": "2027-01-02T07:46:48.880Z",
   "status": "research",
   "asOf": {
     "earliest": "2026-12-31",
-    "latest": "2026-12-31",
-    "mixedDates": false,
+    "latest": "2027-01-01",
+    "mixedDates": true,
     "byMarket": {
       "TSX": "2026-12-31",
       "SP500": "2026-12-31",
       "NASDAQ100": "2026-12-31",
       "GOLD": "2026-12-31",
       "SILVER": "2026-12-31",
-      "BTC": "2026-12-31",
-      "ETH": "2026-12-31"
+      "BTC": "2027-01-01",
+      "ETH": "2027-01-01"
     }
   },
   "freshness": {
@@ -54,22 +54,22 @@
         "assessedAt": "2027-01-02T02:05:33.205Z"
       },
       "BTC": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-31",
+        "status": "fresh",
+        "latestCompletedSession": "2027-01-01",
         "expectedCompletedSession": "2027-01-01",
         "partialBarExcluded": true,
-        "assessedAt": "2027-01-02T06:10:32.792Z"
+        "assessedAt": "2027-01-02T07:46:48.460Z"
       },
       "ETH": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-31",
+        "status": "fresh",
+        "latestCompletedSession": "2027-01-01",
         "expectedCompletedSession": "2027-01-01",
         "partialBarExcluded": true,
-        "assessedAt": "2027-01-02T06:10:32.792Z"
+        "assessedAt": "2027-01-02T07:46:48.460Z"
       }
     },
     "source": {
-      "attemptedAt": "2027-01-02T06:10:32.792Z",
+      "attemptedAt": "2027-01-02T07:46:48.460Z",
       "mode": "targeted",
       "targetKeys": [
         "BTC",
@@ -78,10 +78,10 @@
       "failures": []
     }
   },
-  "headline": "Current cross-market assessment is incomplete; some inputs require an update.",
+  "headline": "Mixed cross-market environment.",
   "executiveSummary": [
-    "Current cross-market assessment is incomplete; some inputs require an update.",
-    "All tracked markets are aligned to 2026-12-31.",
+    "Mixed cross-market environment.",
+    "Completed-session dates differ by instrument: TSX 2026-12-31 · SP500 2026-12-31 · NASDAQ100 2026-12-31 · GOLD 2026-12-31 · SILVER 2026-12-31 · BTC 2027-01-01 · ETH 2027-01-01.",
     "The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets."
   ],
   "groups": [
@@ -141,33 +141,38 @@
     },
     {
       "label": "Crypto",
-      "state": "Update required",
-      "detail": "Current assessment unavailable; one or more completed-session inputs are not verified fresh.",
+      "state": "Weakening",
+      "detail": "Most tracked markets in this group show weakening short-term conditions.",
       "markets": [
         {
           "key": "BTC",
           "name": "Bitcoin",
           "regime": "Bear",
-          "condition": "Positive Momentum",
-          "d5": 0.05,
-          "d20": 5.1
+          "condition": "Weakening",
+          "d5": -3.84,
+          "d20": -0.54
         },
         {
           "key": "ETH",
           "name": "Ethereum",
           "regime": "Bear",
-          "condition": "Breakout / Near High",
-          "d5": 1.24,
-          "d20": 10.28
+          "condition": "Weakening",
+          "d5": -1.83,
+          "d20": 6.25
         }
       ]
     }
   ],
   "keyDevelopments": [
     {
+      "market": "BTC",
+      "severity": "Watch",
+      "text": "Bitcoin: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now."
+    },
+    {
       "market": "ETH",
-      "severity": "Context",
-      "text": "Ethereum: trend is strong near highs, but historical follow-through is not automatically stronger than baseline."
+      "severity": "Watch",
+      "text": "Ethereum: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now."
     },
     {
       "market": "GOLD",
@@ -183,26 +188,35 @@
       "market": "SP500",
       "severity": "Watch",
       "text": "S&P 500: short-term structure is weakening; reclaim/hold levels matter more than the long-term label right now."
-    },
-    {
-      "market": "SILVER",
-      "severity": "Context",
-      "text": "Silver: trend is strong near highs, but historical follow-through is not automatically stronger than baseline."
     }
   ],
   "keyDivergences": [],
   "watchNext": [
     {
+      "market": "BTC",
+      "name": "Bitcoin",
+      "regime": "Bear",
+      "condition": "Weakening",
+      "text": "Bitcoin: bullish continuation above 47420.43 · trend warning near 47329.21 · structure risk below 45646.02.",
+      "levels": {
+        "support": 45646.02,
+        "resistance": 47420.43,
+        "bullishTrigger": 47420.43,
+        "warningLevel": 47329.21,
+        "bearishTrigger": 45646.02
+      }
+    },
+    {
       "market": "ETH",
       "name": "Ethereum",
       "regime": "Bear",
-      "condition": "Breakout / Near High",
-      "text": "Ethereum: bullish continuation above 1623.67 · trend warning near 1513.11 · structure risk below 1538.6.",
+      "condition": "Weakening",
+      "text": "Ethereum: bullish continuation above 1588.08 · trend warning near 1517.66 · structure risk below 1538.6.",
       "levels": {
         "support": 1538.6,
-        "resistance": 1623.67,
-        "bullishTrigger": 1623.67,
-        "warningLevel": 1513.11,
+        "resistance": 1588.08,
+        "bullishTrigger": 1588.08,
+        "warningLevel": 1517.66,
         "bearishTrigger": 1538.6
       }
     },
@@ -246,20 +260,6 @@
         "bullishTrigger": 7287.51,
         "warningLevel": 7239.48,
         "bearishTrigger": 6970.11
-      }
-    },
-    {
-      "market": "BTC",
-      "name": "Bitcoin",
-      "regime": "Bear",
-      "condition": "Positive Momentum",
-      "text": "Bitcoin: bullish continuation above 50651.16 · trend warning near 47342.02 · structure risk below 45646.02.",
-      "levels": {
-        "support": 45646.02,
-        "resistance": 50651.16,
-        "bullishTrigger": 50651.16,
-        "warningLevel": 47342.02,
-        "bearishTrigger": 45646.02
       }
     }
   ],
@@ -672,108 +672,27 @@
     {
       "key": "BTC",
       "name": "Bitcoin",
-      "asOf": "2026-12-31",
-      "price": 49323.19,
+      "asOf": "2027-01-01",
+      "price": 47345.85,
       "regime": "Bear",
-      "condition": "Positive Momentum",
+      "condition": "Weakening",
       "freshness": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-31",
+        "status": "fresh",
+        "latestCompletedSession": "2027-01-01",
         "expectedCompletedSession": "2027-01-01",
         "partialBarExcluded": true,
-        "assessedAt": "2027-01-02T06:10:32.792Z"
+        "assessedAt": "2027-01-02T07:46:48.460Z"
       },
       "returns": {
-        "d1": -1.23,
-        "d5": 0.05,
-        "d20": 5.1,
-        "d60": -36.97,
-        "d120": -36.19
-      },
-      "framing": "Two-sided / evidence mixed",
-      "evidence": {
-        "sessions5": "Mixed",
-        "sessions10": "Mixed",
-        "sessions20": "Cautious",
-        "confidence": [
-          "High",
-          "High",
-          "High"
-        ],
-        "analogLevels": [
-          "Regime",
-          "Regime",
-          "Regime"
-        ],
-        "horizons": {
-          "5": {
-            "tone": "Mixed",
-            "label": "Mixed / Near Baseline",
-            "confidence": "High",
-            "analogLevel": "Regime",
-            "sample": {
-              "overall": 649,
-              "recent": 195
-            }
-          },
-          "10": {
-            "tone": "Mixed",
-            "label": "Mixed / Near Baseline",
-            "confidence": "High",
-            "analogLevel": "Regime",
-            "sample": {
-              "overall": 649,
-              "recent": 195
-            }
-          },
-          "20": {
-            "tone": "Cautious",
-            "label": "Historically Weaker",
-            "confidence": "High",
-            "analogLevel": "Regime",
-            "sample": {
-              "overall": 649,
-              "recent": 195
-            }
-          }
-        }
-      },
-      "outlook": "Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast.",
-      "watchNext": "bullish continuation above 50651.16 · trend warning near 47342.02 · structure risk below 45646.02.",
-      "levels": {
-        "support": 45646.02,
-        "resistance": 50651.16,
-        "bullishTrigger": 50651.16,
-        "warningLevel": 47342.02,
-        "bearishTrigger": 45646.02
-      },
-      "specificSetupWarning": null,
-      "attentionScore": 1.5
-    },
-    {
-      "key": "ETH",
-      "name": "Ethereum",
-      "asOf": "2026-12-31",
-      "price": 1597.61,
-      "regime": "Bear",
-      "condition": "Breakout / Near High",
-      "freshness": {
-        "status": "stale",
-        "latestCompletedSession": "2026-12-31",
-        "expectedCompletedSession": "2027-01-01",
-        "partialBarExcluded": true,
-        "assessedAt": "2027-01-02T06:10:32.792Z"
-      },
-      "returns": {
-        "d1": 0.19,
-        "d5": 1.24,
-        "d20": 10.28,
-        "d60": -29.72,
-        "d120": -33.2
+        "d1": -4.01,
+        "d5": -3.84,
+        "d20": -0.54,
+        "d60": -38.25,
+        "d120": -41.74
       },
       "framing": "Historical analogs cautious",
       "evidence": {
-        "sessions5": "Cautious",
+        "sessions5": "Mixed",
         "sessions10": "Cautious",
         "sessions20": "Cautious",
         "confidence": [
@@ -782,61 +701,142 @@
           "High"
         ],
         "analogLevels": [
-          "Regime",
-          "Regime",
-          "Regime"
+          "Exact State",
+          "Exact State",
+          "Exact State"
         ],
         "horizons": {
           "5": {
-            "tone": "Cautious",
-            "label": "Historically Weaker",
+            "tone": "Mixed",
+            "label": "Mixed / Near Baseline",
             "confidence": "High",
-            "analogLevel": "Regime",
+            "analogLevel": "Exact State",
             "sample": {
-              "overall": 516,
-              "recent": 155
+              "overall": 298,
+              "recent": 90
             }
           },
           "10": {
             "tone": "Cautious",
             "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Regime",
+            "analogLevel": "Exact State",
             "sample": {
-              "overall": 516,
-              "recent": 155
+              "overall": 298,
+              "recent": 90
             }
           },
           "20": {
             "tone": "Cautious",
             "label": "Historically Weaker",
             "confidence": "High",
-            "analogLevel": "Regime",
+            "analogLevel": "Exact State",
             "sample": {
-              "overall": 516,
-              "recent": 155
+              "overall": 298,
+              "recent": 90
             }
           }
         }
       },
-      "outlook": "Current analogs have historically underperformed this market's baseline across the tested horizons.",
-      "watchNext": "bullish continuation above 1623.67 · trend warning near 1513.11 · structure risk below 1538.6.",
+      "outlook": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.",
+      "watchNext": "bullish continuation above 47420.43 · trend warning near 47329.21 · structure risk below 45646.02.",
+      "levels": {
+        "support": 45646.02,
+        "resistance": 47420.43,
+        "bullishTrigger": 47420.43,
+        "warningLevel": 47329.21,
+        "bearishTrigger": 45646.02
+      },
+      "specificSetupWarning": null,
+      "attentionScore": 5
+    },
+    {
+      "key": "ETH",
+      "name": "Ethereum",
+      "asOf": "2027-01-01",
+      "price": 1548.76,
+      "regime": "Bear",
+      "condition": "Weakening",
+      "freshness": {
+        "status": "fresh",
+        "latestCompletedSession": "2027-01-01",
+        "expectedCompletedSession": "2027-01-01",
+        "partialBarExcluded": true,
+        "assessedAt": "2027-01-02T07:46:48.460Z"
+      },
+      "returns": {
+        "d1": -3.06,
+        "d5": -1.83,
+        "d20": 6.25,
+        "d60": -31.13,
+        "d120": -38.25
+      },
+      "framing": "Historical analogs cautious",
+      "evidence": {
+        "sessions5": "Cautious",
+        "sessions10": "Cautious",
+        "sessions20": "Mixed",
+        "confidence": [
+          "High",
+          "High",
+          "High"
+        ],
+        "analogLevels": [
+          "Exact State",
+          "Exact State",
+          "Exact State"
+        ],
+        "horizons": {
+          "5": {
+            "tone": "Cautious",
+            "label": "Historically Weaker",
+            "confidence": "High",
+            "analogLevel": "Exact State",
+            "sample": {
+              "overall": 208,
+              "recent": 63
+            }
+          },
+          "10": {
+            "tone": "Cautious",
+            "label": "Historically Weaker",
+            "confidence": "High",
+            "analogLevel": "Exact State",
+            "sample": {
+              "overall": 208,
+              "recent": 63
+            }
+          },
+          "20": {
+            "tone": "Mixed",
+            "label": "Mixed / Near Baseline",
+            "confidence": "High",
+            "analogLevel": "Exact State",
+            "sample": {
+              "overall": 208,
+              "recent": 63
+            }
+          }
+        }
+      },
+      "outlook": "Short-term structure is soft and recent analogs have underperformed baseline. Risk remains elevated until the market reclaims nearby trend levels.",
+      "watchNext": "bullish continuation above 1588.08 · trend warning near 1517.66 · structure risk below 1538.6.",
       "levels": {
         "support": 1538.6,
-        "resistance": 1623.67,
-        "bullishTrigger": 1623.67,
-        "warningLevel": 1513.11,
+        "resistance": 1588.08,
+        "bullishTrigger": 1588.08,
+        "warningLevel": 1517.66,
         "bearishTrigger": 1538.6
       },
       "specificSetupWarning": null,
-      "attentionScore": 5.5
+      "attentionScore": 5
     }
   ],
   "highestAttention": [
+    "BTC",
     "ETH",
     "GOLD",
-    "NASDAQ100",
-    "SP500"
+    "NASDAQ100"
   ],
   "hunterContext": {
     "generatedAt": "2027-01-02T02:06:11.536Z",
