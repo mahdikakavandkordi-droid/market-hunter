@@ -4,7 +4,7 @@
 
 ## Executive read
 
-- Mixed cross-market environment.
+- Current cross-market assessment is incomplete; some inputs require an update.
 - All tracked markets are aligned to 2026-12-31.
 - The report separates primary trend from short-term condition and uses historically validated analogs for 5, 10 and 20 market sessions. It does not produce price targets.
 
@@ -20,7 +20,7 @@
 
 - **Equities: Weakening** — Most tracked markets in this group show weakening short-term conditions.
 - **Metals: Weakening** — Most tracked markets in this group show weakening short-term conditions.
-- **Crypto: Mixed** — Signals are mixed across the tracked markets.
+- **Crypto: Update required** — Current assessment unavailable; one or more completed-session inputs are not verified fresh.
 
 ## Key divergences
 
@@ -30,9 +30,9 @@
 
 - **Ethereum:** bullish continuation above 1623.67 · trend warning near 1513.11 · structure risk below 1538.6.
 - **Gold:** bullish continuation above 3677.6 · trend warning near 3685.63 · structure risk below 3581.6.
-- **Bitcoin:** bullish continuation above 50651.16 · trend warning near 47342.02 · structure risk below 45646.02.
 - **Nasdaq-100:** bullish continuation above 27747.08 · trend warning near 27087.89 · structure risk below 27176.03.
 - **S&P 500:** bullish continuation above 7287.51 · trend warning near 7239.48 · structure risk below 6970.11.
+- **Bitcoin:** bullish continuation above 50651.16 · trend warning near 47342.02 · structure risk below 45646.02.
 
 ## Market detail
 
@@ -79,8 +79,8 @@
 ### Bitcoin
 - **State:** Bear / Positive Momentum
 - **Returns:** 1D -1.2% · 5D +0.1% · 20D +5.1% · 60D -37%
-- **Historical read:** 5 sessions: Mixed · 10: Cautious · 20: Cautious
-- **Framing:** Historical analogs cautious
+- **Historical read:** 5 sessions: Mixed · 10: Mixed · 20: Cautious
+- **Framing:** Two-sided / evidence mixed
 - **Outlook:** Historical analogs are mixed across horizons, so scenario levels matter more than a single directional forecast.
 - **Watch next:** bullish continuation above 50651.16 · trend warning near 47342.02 · structure risk below 45646.02.
 
@@ -101,7 +101,7 @@ Final shortlist: 6 charts. 11 additional validated stage picks remain in the bac
 2. TKO.TO — Recovery
 3. SHOP.TO — Attractive Growth
 4. CPX.TO — Established Move
-5. BTO.TO — Early Watch
+5. DPM.TO — Early Watch
 6. CS.TO — Recovery
 
 ---
